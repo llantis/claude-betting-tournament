@@ -1,81 +1,81 @@
 {
   "opus-high": {
-    "bankroll": 1.0,
-    "riding": 1.0,
+    "bankroll": 0.0,
+    "riding": 0.0,
     "last": "loss",
-    "next_stake": 1.0,
+    "next_stake": 0.0,
     "peak": 2.0,
-    "settled_bets": 1,
-    "out": false,
-    "out_date": null
+    "settled_bets": 2,
+    "out": true,
+    "out_date": "2026-11-28"
   },
   "opus-low": {
-    "bankroll": 1.0,
-    "riding": 1.0,
-    "last": "loss",
-    "next_stake": 1.0,
+    "bankroll": 1.83,
+    "riding": 0.92,
+    "last": "win",
+    "next_stake": 0.92,
     "peak": 2.0,
-    "settled_bets": 1,
+    "settled_bets": 2,
     "out": false,
     "out_date": null
   },
   "sonnet-high": {
-    "bankroll": 1.0,
-    "riding": 1.0,
+    "bankroll": 0.0,
+    "riding": 0.0,
     "last": "loss",
-    "next_stake": 1.0,
+    "next_stake": 0.0,
     "peak": 2.0,
-    "settled_bets": 1,
-    "out": false,
-    "out_date": null
+    "settled_bets": 2,
+    "out": true,
+    "out_date": "2026-11-28"
   },
   "sonnet-low": {
-    "bankroll": 2.98,
+    "bankroll": 1.49,
     "riding": 1.49,
-    "last": "win",
+    "last": "loss",
     "next_stake": 1.49,
     "peak": 2.98,
-    "settled_bets": 1,
+    "settled_bets": 2,
     "out": false,
     "out_date": null
   },
   "haiku-high": {
-    "bankroll": 3.14,
+    "bankroll": 1.57,
     "riding": 1.57,
-    "last": "win",
+    "last": "loss",
     "next_stake": 1.57,
     "peak": 3.14,
-    "settled_bets": 1,
+    "settled_bets": 2,
     "out": false,
     "out_date": null
   },
   "haiku-low": {
-    "bankroll": 1.0,
-    "riding": 1.0,
+    "bankroll": 0.0,
+    "riding": 0.0,
     "last": "loss",
-    "next_stake": 1.0,
+    "next_stake": 0.0,
     "peak": 2.0,
-    "settled_bets": 1,
-    "out": false,
-    "out_date": null
+    "settled_bets": 2,
+    "out": true,
+    "out_date": "2026-11-28"
   },
   "fable-high": {
+    "bankroll": 0.0,
+    "riding": 0.0,
+    "last": "loss",
+    "next_stake": 0.0,
+    "peak": 2.0,
+    "settled_bets": 2,
+    "out": true,
+    "out_date": "2026-11-28"
+  },
+  "fable-low": {
     "bankroll": 1.0,
     "riding": 1.0,
     "last": "loss",
     "next_stake": 1.0,
     "peak": 2.0,
-    "settled_bets": 1,
-    "out": false,
-    "out_date": null
-  },
-  "fable-low": {
-    "bankroll": 2.0,
-    "riding": 1.0,
-    "last": "start",
-    "next_stake": 1.0,
-    "peak": 2.0,
-    "settled_bets": 1,
+    "settled_bets": 2,
     "out": false,
     "out_date": null
   }

@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-11-29",
+      "player": "fable-low",
+      "model": "fable",
+      "effort": "low",
+      "sport": "americanfootball_nfl",
+      "matchup": "Las Vegas Raiders @ Cleveland Browns",
+      "game_id": "eaa993c3d62d6b5aeb6142cdd7862fd5",
+      "commence_time": "2026-11-30T01:20:00Z",
+      "option_id": "G20-SPREAD-HOME",
+      "pick": "Cleveland Browns -6",
+      "price_decimal": 1.92,
+      "price_american": "-109",
+      "stake": 1.0,
+      "confidence": 0.49,
+      "reason": "Browns -6 at 1.92 vs Raiders +6 at 1.91: no-vig 49.9%, confidence equals no-vig less push chance, no claimed edge. Research: Raiders have three DTs and G Powers-Johnson out, Bowers questionable, rookie QB Mendoza starting; Browns only miss Barnett and the line moved from -4.5 to -6 toward Cleveland,",
+      "placed_at": "2026-11-29T10:42:03Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

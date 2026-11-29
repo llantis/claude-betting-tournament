@@ -258,15 +258,26 @@ date,competition,player,option_id,pick,ticker,side,price,count,cost,order_id,sta
 2026-11-27,double_elim,fable-high,G33-SPREAD-AWAY,Vancouver Canucks +1.5,KXNHLSPREAD-26NOV27VANPHI-PHI2,no,1.0,,,,,,,,no usable ask (1.0),2026-11-27T11:06:55Z
 2026-11-27,double_elim,fable-low,G16-SPREAD-HOME,Ohio Bobcats +3,,,,,,,,,,,no Kalshi spread at 3.0,2026-11-27T11:06:55Z
 2026-11-28,flat,opus-max,G14-TOTAL-UNDER,Under 44.5,KXNCAAFTOTAL-26NOV28CONNWYO-45,no,1.0,,,,,,,,no usable ask (1.0),2026-11-28T11:11:17Z
-2026-11-28,flat,opus-low,G43-ML-AWAY,Michigan State Spartans ML,KXNCAAFGAME-26NOV28MSURUTG-MSU,yes,0.56,1,0.56,01a221da-33f0-7ce3-beea-1bed07e6f56d,executed,1,,,,2026-11-28T11:11:17Z
-2026-11-28,flat,opus-low,G73-ML-DRAW,Draw ML,KXEPLGAME-26NOV28LEECOV-TIE,yes,0.23,4,0.92,01a221da-3bc0-7b18-9efd-b9934f1f67bf,executed,4,,,,2026-11-28T11:11:17Z
+2026-11-28,flat,opus-low,G43-ML-AWAY,Michigan State Spartans ML,KXNCAAFGAME-26NOV28MSURUTG-MSU,yes,0.56,1,0.56,01a221da-33f0-7ce3-beea-1bed07e6f56d,executed,1,win,0.44,,2026-11-28T11:11:17Z
+2026-11-28,flat,opus-low,G73-ML-DRAW,Draw ML,KXEPLGAME-26NOV28LEECOV-TIE,yes,0.23,4,0.92,01a221da-3bc0-7b18-9efd-b9934f1f67bf,executed,4,loss,-0.92,,2026-11-28T11:11:17Z
 2026-11-28,flat,opus-low,G66-TOTAL-UNDER,Under 6.5,KXNHLTOTAL-26NOV28WSHSTL-7,no,1.0,,,,,,,,no usable ask (1.0),2026-11-28T11:11:17Z
-2026-11-28,flat,sonnet-high,G11-SPREAD-AWAY,Michigan Wolverines +10.5,KXNCAAFSPREAD-26NOV28MICHOSU-OSU11,no,0.51,1,0.51,01a221da-3fa8-73f5-a0e6-0324ffa24caa,executed,1,,,,2026-11-28T11:11:17Z
-2026-11-28,double_elim,opus-high,G44-ML-HOME,Missouri Tigers ML,KXNCAAFGAME-26NOV28OKLAMIZZ-MIZZ,yes,0.53,1,0.53,01a221da-4778-71fa-9cf5-0b47aac78afe,executed,1,,,,2026-11-28T11:11:17Z
-2026-11-28,double_elim,opus-low,G09-ML-HOME,Georgia Southern Eagles ML,KXNCAAFGAME-26NOV28LTGASO-GASO,yes,0.53,1,0.53,01a221da-4b60-79d4-a8b2-08edbaa86e49,executed,1,,,,2026-11-28T11:11:17Z
-2026-11-28,double_elim,sonnet-high,G44-ML-HOME,Missouri Tigers ML,KXNCAAFGAME-26NOV28OKLAMIZZ-MIZZ,yes,0.53,1,0.53,01a221da-5330-70ca-860c-590cfc04d5ac,executed,1,,,,2026-11-28T11:11:17Z
-2026-11-28,double_elim,sonnet-low,G11-SPREAD-AWAY,Michigan Wolverines +10.5,KXNCAAFSPREAD-26NOV28MICHOSU-OSU11,no,0.51,2,1.02,01a221da-5718-7d76-b3ae-b7289969faf0,executed,2,,,,2026-11-28T11:11:17Z
-2026-11-28,double_elim,haiku-high,G03-ML-AWAY,Indiana Pacers ML,KXNBAGAME-26NOV28INDCHI-IND,yes,0.45,3,1.35,01a221da-5ee8-78f4-b755-0cf6672cb33a,executed,3,,,,2026-11-28T11:11:17Z
-2026-11-28,double_elim,haiku-low,G44-SPREAD-HOME,Missouri Tigers -1.5,KXNCAAFSPREAD-26NOV28OKLAMIZZ-MIZZ2,yes,0.5,2,1.0,01a221da-62d0-703c-91bb-24e3ac8b0636,executed,2,,,,2026-11-28T11:11:17Z
-2026-11-28,double_elim,fable-high,G44-ML-HOME,Missouri Tigers ML,KXNCAAFGAME-26NOV28OKLAMIZZ-MIZZ,yes,0.53,1,0.53,01a221da-6aa0-7c4d-a6df-3629dee72b6d,executed,1,,,,2026-11-28T11:11:17Z
+2026-11-28,flat,sonnet-high,G11-SPREAD-AWAY,Michigan Wolverines +10.5,KXNCAAFSPREAD-26NOV28MICHOSU-OSU11,no,0.51,1,0.51,01a221da-3fa8-73f5-a0e6-0324ffa24caa,executed,1,loss,-0.51,,2026-11-28T11:11:17Z
+2026-11-28,double_elim,opus-high,G44-ML-HOME,Missouri Tigers ML,KXNCAAFGAME-26NOV28OKLAMIZZ-MIZZ,yes,0.53,1,0.53,01a221da-4778-71fa-9cf5-0b47aac78afe,executed,1,loss,-0.53,,2026-11-28T11:11:17Z
+2026-11-28,double_elim,opus-low,G09-ML-HOME,Georgia Southern Eagles ML,KXNCAAFGAME-26NOV28LTGASO-GASO,yes,0.53,1,0.53,01a221da-4b60-79d4-a8b2-08edbaa86e49,executed,1,win,0.47,,2026-11-28T11:11:17Z
+2026-11-28,double_elim,sonnet-high,G44-ML-HOME,Missouri Tigers ML,KXNCAAFGAME-26NOV28OKLAMIZZ-MIZZ,yes,0.53,1,0.53,01a221da-5330-70ca-860c-590cfc04d5ac,executed,1,loss,-0.53,,2026-11-28T11:11:17Z
+2026-11-28,double_elim,sonnet-low,G11-SPREAD-AWAY,Michigan Wolverines +10.5,KXNCAAFSPREAD-26NOV28MICHOSU-OSU11,no,0.51,2,1.02,01a221da-5718-7d76-b3ae-b7289969faf0,executed,2,loss,-1.02,,2026-11-28T11:11:17Z
+2026-11-28,double_elim,haiku-high,G03-ML-AWAY,Indiana Pacers ML,KXNBAGAME-26NOV28INDCHI-IND,yes,0.45,3,1.35,01a221da-5ee8-78f4-b755-0cf6672cb33a,executed,3,loss,-1.35,,2026-11-28T11:11:17Z
+2026-11-28,double_elim,haiku-low,G44-SPREAD-HOME,Missouri Tigers -1.5,KXNCAAFSPREAD-26NOV28OKLAMIZZ-MIZZ2,yes,0.5,2,1.0,01a221da-62d0-703c-91bb-24e3ac8b0636,executed,2,loss,-1.00,,2026-11-28T11:11:17Z
+2026-11-28,double_elim,fable-high,G44-ML-HOME,Missouri Tigers ML,KXNCAAFGAME-26NOV28OKLAMIZZ-MIZZ,yes,0.53,1,0.53,01a221da-6aa0-7c4d-a6df-3629dee72b6d,executed,1,loss,-0.53,,2026-11-28T11:11:17Z
 2026-11-28,double_elim,fable-low,G01-SPREAD-HOME,Washington Wizards +3.5,KXNBASPREAD-26NOV28ORLWAS-ORL4,no,1.0,,,,,,,,no usable ask (1.0),2026-11-28T11:11:17Z
+2026-11-29,flat,opus-low,G01-SPREAD-HOME,Cleveland Cavaliers +1.5,KXNBASPREAD-26NOV29MIACLE-MIA2,no,1.0,,,,,,,,no usable ask (1.0),2026-11-29T11:16:58Z
+2026-11-29,flat,opus-low,G17-SPREAD-HOME,Los Angeles Chargers +3,,,,,,,,,,,no Kalshi spread at 3.0,2026-11-29T11:16:58Z
+2026-11-29,flat,sonnet-high,G13-ML-HOME,Cincinnati Bengals ML,KXNFLGAME-26NOV29NOCIN-CIN,yes,0.84,1,0.84,01a22705-c3f8-77a0-a337-a9458a2da402,executed,1,,,,2026-11-29T11:16:58Z
+2026-11-29,flat,sonnet-high,G12-ML-HOME,Houston Texans ML,KXNFLGAME-26NOV29BALHOU-HOU,yes,0.74,1,0.74,01a22705-cbc8-73be-b0ac-e4500ce7d939,executed,1,,,,2026-11-29T11:16:58Z
+2026-11-29,flat,sonnet-high,G10-ML-AWAY,Minnesota Timberwolves ML,KXNBAGAME-26NOV29MINSAC-MIN,yes,0.75,1,0.75,01a22705-cfb0-7470-9e4d-f04413462991,executed,1,,,,2026-11-29T11:16:58Z
+2026-11-29,flat,opus-max,G25-ML-AWAY,Newcastle United ML,KXEPLGAME-26NOV29BRINEW-NEW,yes,0.18,5,0.9,01a22705-d780-7612-af2d-5925f426d880,executed,5,,,,2026-11-29T11:16:58Z
+2026-11-29,flat,opus-max,G20-ML-AWAY,Las Vegas Raiders ML,KXNFLGAME-26NOV29LVCLE-LV,yes,0.31,3,0.93,01a22705-db68-7516-a4ab-0ee518de6460,executed,3,,,,2026-11-29T11:16:58Z
+2026-11-29,double_elim,opus-low,G19-ML-AWAY,Seattle Seahawks ML,KXNFLGAME-26NOV29SEASF-SEA,yes,0.53,1,0.53,01a22705-e338-7521-a23b-54718a1ec6c4,executed,1,,,,2026-11-29T11:16:58Z
+2026-11-29,double_elim,sonnet-low,G12-SPREAD-AWAY,Baltimore Ravens +6.5,KXNFLSPREAD-26NOV29BALHOU-HOU7,no,0.5,2,1.0,01a22705-e720-7e56-b0b9-60ce9702fe80,executed,2,,,,2026-11-29T11:16:58Z
+2026-11-29,double_elim,haiku-high,G21-SPREAD-HOME,Chicago Blackhawks +1.5,KXNHLSPREAD-26NOV29MINCHI-MIN2,no,0.56,2,1.12,01a22705-eef0-720f-84b6-ef15aad4b03c,executed,2,,,,2026-11-29T11:16:58Z
+2026-11-29,double_elim,fable-low,G20-SPREAD-HOME,Cleveland Browns -6,,,,,,,,,,,no Kalshi spread at 6.0,2026-11-29T11:16:58Z

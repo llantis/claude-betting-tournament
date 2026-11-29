@@ -1,10 +1,10 @@
 # Report card: opus-high (bankroll)
 
-Settled bets: **47** (26 won, 21 lost, 0 pushed). Staked $66.55, P/L **$-9.67**, ROI **-15%**.
+Settled bets: **48** (26 won, 22 lost, 0 pushed). Staked $67.55, P/L **$-10.67**, ROI **-16%**.
 
 ## Calibration
-- You said your bets would win **60%** of the time on average.
-- They actually won **55%**.
+- You said your bets would win **61%** of the time on average.
+- They actually won **54%**.
 - The prices you took implied **61%** (what the market expected).
 
 ### By stated confidence
@@ -14,14 +14,14 @@ Settled bets: **47** (26 won, 21 lost, 0 pushed). Staked $66.55, P/L **$-9.67**,
 | under 50% | 9 | 1-8-0 | 11% | 36% | $-11.36 | -84% |
 | 50-54% | 18 | 8-10-0 | 44% | 52% | $-1.76 | -8% |
 | 55-59% | 2 | 2-0-0 | 100% | 55% | $+2.88 | 89% |
-| 60% or more | 18 | 15-3-0 | 83% | 81% | $+0.57 | 2% |
+| 60% or more | 19 | 15-4-0 | 79% | 82% | $-0.43 | -2% |
 
 ### By league
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
 | NBA | 19 | 15-4-0 | 79% | 71% | $+2.54 | 10% |
-| NCAAF | 10 | 7-3-0 | 70% | 68% | $+2.48 | 17% |
+| NCAAF | 11 | 7-4-0 | 64% | 70% | $+1.48 | 10% |
 | NFL | 7 | 1-6-0 | 14% | 51% | $-7.00 | -74% |
 | UCL | 4 | 0-4-0 | 0% | 38% | $-4.50 | -100% |
 | MLB | 3 | 2-1-0 | 67% | 53% | $+1.67 | 28% |
@@ -32,7 +32,7 @@ Settled bets: **47** (26 won, 21 lost, 0 pushed). Staked $66.55, P/L **$-9.67**,
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Moneyline | 28 | 17-11-0 | 61% | 66% | $-8.54 | -21% |
+| Moneyline | 29 | 17-12-0 | 59% | 67% | $-9.54 | -23% |
 | Spread | 14 | 6-8-0 | 43% | 52% | $-3.26 | -17% |
 | Total | 5 | 3-2-0 | 60% | 52% | $+2.13 | 32% |
 
@@ -40,17 +40,16 @@ Settled bets: **47** (26 won, 21 lost, 0 pushed). Staked $66.55, P/L **$-9.67**,
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Favorite (under 2.00) | 34 | 22-12-0 | 65% | 68% | $-1.06 | -2% |
+| Favorite (under 2.00) | 35 | 22-13-0 | 63% | 68% | $-2.06 | -4% |
 | Underdog (2.00+) | 13 | 4-9-0 | 31% | 41% | $-8.61 | -46% |
 
 ## What stands out
 
-- You have been **overconfident by 5 percentage points**: your confidence has run ahead of your results, so demand a clearer reason before you claim an edge.
+- You have been **overconfident by 7 percentage points**: your confidence has run ahead of your results, so demand a clearer reason before you claim an edge.
 - Your bets have won **less often than the prices implied**, so far your picks have done worse than simply trusting the market.
-- **NCAAF** has worked for you: 7-3-0, ROI 17%.
 - **NFL** has been a leak: 1-6-0, ROI -74%.
 - **UCL** has been a leak: 0-4-0, ROI -100%.
-- **Moneyline** has been a leak: 17-11-0, ROI -21%.
+- **Moneyline** has been a leak: 17-12-0, ROI -23%.
 - **Total** has worked for you: 3-2-0, ROI 32%.
 - **Underdog (2.00+)** has been a leak: 4-9-0, ROI -46%.
 - Small samples are noisy: treat a segment with fewer than about 20 bets as a hint, not proof.
@@ -59,6 +58,7 @@ Settled bets: **47** (26 won, 21 lost, 0 pushed). Staked $66.55, P/L **$-9.67**,
 
 | Date | Pick | Price | Stake | Confidence | Result | P/L | Your reason at the time |
 |---|---|---|---|---|---|---|---|
+| 2026-11-28 | Alabama Crimson Tide ML (NCAAF) | 1.15 | $1.00 | 84% | loss | $-1.00 | Default $1 day under rules 1 and 7: Alabama at home against Auburn (1.15, favoured by 14.5) is tied with Ohio State for the lowest bookmaker margin (about 3.9%) among favourites priced 1.15-1.60. I chose it over Ohio State's 1.24 because the Michigan game's 37.5 total adds upset variance. Confidence |
 | 2026-11-27 | Toronto Raptors ML (NBA) | 1.33 | $1.00 | 72% | win | $+0.33 | Default $1 day under rules 1 and 7: Toronto at home against Brooklyn (1.33, favoured by 7.5) has the lowest bookmaker margin (about 4.0%) of any favourite priced 1.15-1.60 on the slate, and confidence is the no-vig market probability of about 72%, with nothing added because I found no specific injur |
 | 2026-11-21 | Penn State Nittany Lions ML (NCAAF) | 1.03 | $1.50 | 93% | loss | $-1.50 | With the margin removed, Penn State at home against Rutgers (1.03, favoured by 26.5) is tied for the most likely winner on the slate at about 93.6%, and college football plus 60%+ confidence bets are my best segments. Any loss knocks me out at any legal stake, so the full $1.50 goes on the safest re |
 | 2026-11-20 | Air Force Falcons ML (NCAAF) | 1.05 | $1.43 | 92% | win | $+0.07 | With the margin removed, Air Force at home against UTEP (1.05, favoured by 21.5) is the most likely winner on the slate at about 92%, and college football plus 60%+ confidence bets are my best segments. Any loss knocks me out at any legal stake, so the full $1.43 goes on the safest result, with conf |
@@ -68,4 +68,3 @@ Settled bets: **47** (26 won, 21 lost, 0 pushed). Staked $66.55, P/L **$-9.67**,
 | 2026-11-16 | Denver Nuggets ML (NBA) | 1.25 | $1.77 | 77% | loss | $-1.77 | With the margin removed, Denver at home against Phoenix (-400, -9.5) is the most likely winner on the slate at about 77%, and big NBA favourites are my best segment (60%+ confidence bets are 10-1). Confidence is kept at the market's number, and $1.77 is the most I can stake and still keep $1.00 if i |
 | 2026-11-15 | San Antonio Spurs ML (NBA) | 1.07 | $1.65 | 89% | win | $+0.12 | The Spurs at Utah are the most likely winner on the slate, about 89.9% with the margin removed and favoured by 16.5 points, and big NBA favourites are my best segment (bets at 60%+ confidence have gone 9-1). $1.65 is the most I can stake and still keep $1.00 if it loses. |
 | 2026-11-14 | Notre Dame Fighting Irish ML (NCAAF) | 1.02 | $1.62 | 95% | win | $+0.03 | Notre Dame at home against Boston College is the most likely winner on the slate, about 95% with the margin removed and favoured by 29.5 points; my bets at 60%+ confidence have gone 8-1. $1.62 is the most I can stake and still keep $1.00 if it loses. |
-| 2026-11-13 | Houston Rockets ML (NBA) | 1.07 | $1.51 | 89% | win | $+0.11 | Houston at home on a three-game win streak is the most likely winner on the slate, about 89.5% with the margin removed, and big NBA favourites are my best segment. $1.51 is the most I can stake and still keep $1.00 if it loses. |

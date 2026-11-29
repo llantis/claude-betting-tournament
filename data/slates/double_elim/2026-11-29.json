@@ -1,0 +1,1486 @@
+{
+  "date": "2026-11-29",
+  "snapshot_at": "2026-11-29T10:35:38Z",
+  "min_price_decimal": 1.8,
+  "games": [
+    {
+      "game_id": "G01",
+      "event_id": "4bd283b56c39833be76560b01ffa13a4",
+      "sport": "basketball_nba",
+      "commence_time": "2026-11-29T20:40:00Z",
+      "home": "Cleveland Cavaliers",
+      "away": "Miami Heat",
+      "matchup": "Miami Heat @ Cleveland Cavaliers",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G01-ML-HOME",
+          "market": "h2h",
+          "side": "home",
+          "point": null,
+          "label": "Cleveland Cavaliers ML",
+          "price_decimal": 1.97,
+          "price_american": "-103"
+        },
+        {
+          "id": "G01-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "Miami Heat ML",
+          "price_decimal": 1.87,
+          "price_american": "-115"
+        },
+        {
+          "id": "G01-SPREAD-HOME",
+          "market": "spreads",
+          "side": "home",
+          "point": 1.5,
+          "label": "Cleveland Cavaliers +1.5",
+          "price_decimal": 1.88,
+          "price_american": "-114"
+        },
+        {
+          "id": "G01-SPREAD-AWAY",
+          "market": "spreads",
+          "side": "away",
+          "point": -1.5,
+          "label": "Miami Heat -1.5",
+          "price_decimal": 1.94,
+          "price_american": "-106"
+        },
+        {
+          "id": "G01-TOTAL-OVER",
+          "market": "totals",
+          "side": "over",
+          "point": 239.5,
+          "label": "Over 239.5",
+          "price_decimal": 1.87,
+          "price_american": "-115"
+        },
+        {
+          "id": "G01-TOTAL-UNDER",
+          "market": "totals",
+          "side": "under",
+          "point": 239.5,
+          "label": "Under 239.5",
+          "price_decimal": 1.94,
+          "price_american": "-106"
+        }
+      ]
+    },
+    {
+      "game_id": "G02",
+      "event_id": "ebe57bacdd38a77e9b672e58528b0fce",
+      "sport": "basketball_nba",
+      "commence_time": "2026-11-29T21:10:00Z",
+      "home": "San Antonio Spurs",
+      "away": "Boston Celtics",
+      "matchup": "Boston Celtics @ San Antonio Spurs",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G02-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "Boston Celtics ML",
+          "price_decimal": 2.64,
+          "price_american": "+164"
+        },
+        {
+          "id": "G02-SPREAD-AWAY",
+          "market": "spreads",
+          "side": "away",
+          "point": 4.5,
+          "label": "Boston Celtics +4.5",
+          "price_decimal": 1.93,
+          "price_american": "-108"
+        },
+        {
+          "id": "G02-SPREAD-HOME",
+          "market": "spreads",
+          "side": "home",
+          "point": -4.5,
+          "label": "San Antonio Spurs -4.5",
+          "price_decimal": 1.89,
+          "price_american": "-112"
+        },
+        {
+          "id": "G02-TOTAL-OVER",
+          "market": "totals",
+          "side": "over",
+          "point": 213.5,
+          "label": "Over 213.5",
+          "price_decimal": 1.95,
+          "price_american": "-105"
+        },
+        {
+          "id": "G02-TOTAL-UNDER",
+          "market": "totals",
+          "side": "under",
+          "point": 213.5,
+          "label": "Under 213.5",
+          "price_decimal": 1.87,
+          "price_american": "-115"
+        }
+      ]
+    },
+    {
+      "game_id": "G03",
+      "event_id": "26e59e2a8b2f6c27e65521cc6c575071",
+      "sport": "basketball_nba",
+      "commence_time": "2026-11-29T21:10:00Z",
+      "home": "Memphis Grizzlies",
+      "away": "Los Angeles Lakers",
+      "matchup": "Los Angeles Lakers @ Memphis Grizzlies",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G03-ML-HOME",
+          "market": "h2h",
+          "side": "home",
+          "point": null,
+          "label": "Memphis Grizzlies ML",
+          "price_decimal": 2.46,
+          "price_american": "+146"
+        },
+        {
+          "id": "G03-SPREAD-AWAY",
+          "market": "spreads",
+          "side": "away",
+          "point": -3.5,
+          "label": "Los Angeles Lakers -3.5",
+          "price_decimal": 1.88,
+          "price_american": "-114"
+        },
+        {
+          "id": "G03-SPREAD-HOME",
+          "market": "spreads",
+          "side": "home",
+          "point": 3.5,
+          "label": "Memphis Grizzlies +3.5",
+          "price_decimal": 1.94,
+          "price_american": "-106"
+        },
+        {
+          "id": "G03-TOTAL-OVER",
+          "market": "totals",
+          "side": "over",
+          "point": 228.5,
+          "label": "Over 228.5",
+          "price_decimal": 1.91,
+          "price_american": "-110"
+        },
+        {
+          "id": "G03-TOTAL-UNDER",
+          "market": "totals",
+          "side": "under",
+          "point": 228.5,
+          "label": "Under 228.5",
+          "price_decimal": 1.91,
+          "price_american": "-110"
+        }
+      ]
+    },
+    {
+      "game_id": "G04",
+      "event_id": "74d9e88c1fd92a4ac2080638ff6609f8",
+      "sport": "basketball_nba",
+      "commence_time": "2026-11-29T22:10:00Z",
+      "home": "Utah Jazz",
+      "away": "Phoenix Suns",
+      "matchup": "Phoenix Suns @ Utah Jazz",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G04-ML-HOME",
+          "market": "h2h",
+          "side": "home",
+          "point": null,
+          "label": "Utah Jazz ML",
+          "price_decimal": 2.69,
+          "price_american": "+169"
+        },
+        {
+          "id": "G04-SPREAD-AWAY",
+          "market": "spreads",
+          "side": "away",
+          "point": -4.5,
+          "label": "Phoenix Suns -4.5",
+          "price_decimal": 1.88,
+          "price_american": "-114"
+        },
+        {
+          "id": "G04-SPREAD-HOME",
+          "market": "spreads",
+          "side": "home",
+          "point": 4.5,
+          "label": "Utah Jazz +4.5",
+          "price_decimal": 1.94,
+          "price_american": "-106"
+        },
+        {
+          "id": "G04-TOTAL-OVER",
+          "market": "totals",
+          "side": "over",
+          "point": 222.5,
+          "label": "Over 222.5",
+          "price_decimal": 1.93,
+          "price_american": "-108"
+        },
+        {
+          "id": "G04-TOTAL-UNDER",
+          "market": "totals",
+          "side": "under",
+          "point": 222.5,
+          "label": "Under 222.5",
+          "price_decimal": 1.89,
+          "price_american": "-112"
+        }
+      ]
+    },
+    {
+      "game_id": "G05",
+      "event_id": "9e8c8437d6a8b9db51a082a9005f28a1",
+      "sport": "basketball_nba",
+      "commence_time": "2026-11-29T23:10:00Z",
+      "home": "New York Knicks",
+      "away": "Atlanta Hawks",
+      "matchup": "Atlanta Hawks @ New York Knicks",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G05-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "Atlanta Hawks ML",
+          "price_decimal": 2.96,
+          "price_american": "+196"
+        },
+        {
+          "id": "G05-SPREAD-AWAY",
+          "market": "spreads",
+          "side": "away",
+          "point": 5.5,
+          "label": "Atlanta Hawks +5.5",
+          "price_decimal": 1.97,
+          "price_american": "-103"
+        },
+        {
+          "id": "G05-SPREAD-HOME",
+          "market": "spreads",
+          "side": "home",
+          "point": -5.5,
+          "label": "New York Knicks -5.5",
+          "price_decimal": 1.85,
+          "price_american": "-118"
+        },
+        {
+          "id": "G05-TOTAL-OVER",
+          "market": "totals",
+          "side": "over",
+          "point": 217.5,
+          "label": "Over 217.5",
+          "price_decimal": 1.93,
+          "price_american": "-108"
+        },
+        {
+          "id": "G05-TOTAL-UNDER",
+          "market": "totals",
+          "side": "under",
+          "point": 217.5,
+          "label": "Under 217.5",
+          "price_decimal": 1.89,
+          "price_american": "-112"
+        }
+      ]
+    },
+    {
+      "game_id": "G06",
+      "event_id": "f66a6f648547af78d03e6650d6d7ccc6",
+      "sport": "basketball_nba",
+      "commence_time": "2026-11-29T23:10:00Z",
+      "home": "Toronto Raptors",
+      "away": "Denver Nuggets",
+      "matchup": "Denver Nuggets @ Toronto Raptors",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G06-ML-HOME",
+          "market": "h2h",
+          "side": "home",
+          "point": null,
+          "label": "Toronto Raptors ML",
+          "price_decimal": 2.42,
+          "price_american": "+142"
+        },
+        {
+          "id": "G06-SPREAD-AWAY",
+          "market": "spreads",
+          "side": "away",
+          "point": -3.5,
+          "label": "Denver Nuggets -3.5",
+          "price_decimal": 1.91,
+          "price_american": "-110"
+        },
+        {
+          "id": "G06-SPREAD-HOME",
+          "market": "spreads",
+          "side": "home",
+          "point": 3.5,
+          "label": "Toronto Raptors +3.5",
+          "price_decimal": 1.91,
+          "price_american": "-110"
+        },
+        {
+          "id": "G06-TOTAL-OVER",
+          "market": "totals",
+          "side": "over",
+          "point": 223.5,
+          "label": "Over 223.5",
+          "price_decimal": 1.89,
+          "price_american": "-112"
+        },
+        {
+          "id": "G06-TOTAL-UNDER",
+          "market": "totals",
+          "side": "under",
+          "point": 223.5,
+          "label": "Under 223.5",
+          "price_decimal": 1.93,
+          "price_american": "-108"
+        }
+      ]
+    },
+    {
+      "game_id": "G07",
+      "event_id": "7410d74e93358cbc8124db3fb9af2e53",
+      "sport": "basketball_nba",
+      "commence_time": "2026-11-29T23:10:00Z",
+      "home": "Detroit Pistons",
+      "away": "Orlando Magic",
+      "matchup": "Orlando Magic @ Detroit Pistons",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G07-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "Orlando Magic ML",
+          "price_decimal": 2.64,
+          "price_american": "+164"
+        },
+        {
+          "id": "G07-SPREAD-HOME",
+          "market": "spreads",
+          "side": "home",
+          "point": -4.5,
+          "label": "Detroit Pistons -4.5",
+          "price_decimal": 1.91,
+          "price_american": "-110"
+        },
+        {
+          "id": "G07-SPREAD-AWAY",
+          "market": "spreads",
+          "side": "away",
+          "point": 4.5,
+          "label": "Orlando Magic +4.5",
+          "price_decimal": 1.91,
+          "price_american": "-110"
+        },
+        {
+          "id": "G07-TOTAL-OVER",
+          "market": "totals",
+          "side": "over",
+          "point": 208.5,
+          "label": "Over 208.5",
+          "price_decimal": 1.91,
+          "price_american": "-110"
+        },
+        {
+          "id": "G07-TOTAL-UNDER",
+          "market": "totals",
+          "side": "under",
+          "point": 208.5,
+          "label": "Under 208.5",
+          "price_decimal": 1.91,
+          "price_american": "-110"
+        }
+      ]
+    },
+    {
+      "game_id": "G08",
+      "event_id": "5aeadcadff3284becae4c7279bd252ec",
+      "sport": "basketball_nba",
+      "commence_time": "2026-11-29T23:10:00Z",
+      "home": "Portland Trail Blazers",
+      "away": "New Orleans Pelicans",
+      "matchup": "New Orleans Pelicans @ Portland Trail Blazers",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G08-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "New Orleans Pelicans ML",
+          "price_decimal": 4.51,
+          "price_american": "+351"
+        },
+        {
+          "id": "G08-SPREAD-AWAY",
+          "market": "spreads",
+          "side": "away",
+          "point": 10.5,
+          "label": "New Orleans Pelicans +10.5",
+          "price_decimal": 1.87,
+          "price_american": "-115"
+        },
+        {
+          "id": "G08-SPREAD-HOME",
+          "market": "spreads",
+          "side": "home",
+          "point": -10.5,
+          "label": "Portland Trail Blazers -10.5",
+          "price_decimal": 1.95,
+          "price_american": "-105"
+        },
+        {
+          "id": "G08-TOTAL-OVER",
+          "market": "totals",
+          "side": "over",
+          "point": 229.5,
+          "label": "Over 229.5",
+          "price_decimal": 1.89,
+          "price_american": "-112"
+        },
+        {
+          "id": "G08-TOTAL-UNDER",
+          "market": "totals",
+          "side": "under",
+          "point": 229.5,
+          "label": "Under 229.5",
+          "price_decimal": 1.93,
+          "price_american": "-108"
+        }
+      ]
+    },
+    {
+      "game_id": "G09",
+      "event_id": "077041bb6b66ea722682979bcf86f66e",
+      "sport": "basketball_nba",
+      "commence_time": "2026-11-30T01:40:00Z",
+      "home": "Golden State Warriors",
+      "away": "Los Angeles Clippers",
+      "matchup": "Los Angeles Clippers @ Golden State Warriors",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G09-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "Los Angeles Clippers ML",
+          "price_decimal": 2.25,
+          "price_american": "+125"
+        },
+        {
+          "id": "G09-SPREAD-HOME",
+          "market": "spreads",
+          "side": "home",
+          "point": -2.5,
+          "label": "Golden State Warriors -2.5",
+          "price_decimal": 1.88,
+          "price_american": "-114"
+        },
+        {
+          "id": "G09-SPREAD-AWAY",
+          "market": "spreads",
+          "side": "away",
+          "point": 2.5,
+          "label": "Los Angeles Clippers +2.5",
+          "price_decimal": 1.94,
+          "price_american": "-106"
+        },
+        {
+          "id": "G09-TOTAL-OVER",
+          "market": "totals",
+          "side": "over",
+          "point": 216.5,
+          "label": "Over 216.5",
+          "price_decimal": 1.95,
+          "price_american": "-105"
+        },
+        {
+          "id": "G09-TOTAL-UNDER",
+          "market": "totals",
+          "side": "under",
+          "point": 216.5,
+          "label": "Under 216.5",
+          "price_decimal": 1.87,
+          "price_american": "-115"
+        }
+      ]
+    },
+    {
+      "game_id": "G10",
+      "event_id": "99e180a053ac5458a110ad902fa0dd6e",
+      "sport": "basketball_nba",
+      "commence_time": "2026-11-30T02:10:00Z",
+      "home": "Sacramento Kings",
+      "away": "Minnesota Timberwolves",
+      "matchup": "Minnesota Timberwolves @ Sacramento Kings",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G10-ML-HOME",
+          "market": "h2h",
+          "side": "home",
+          "point": null,
+          "label": "Sacramento Kings ML",
+          "price_decimal": 3.61,
+          "price_american": "+261"
+        },
+        {
+          "id": "G10-SPREAD-AWAY",
+          "market": "spreads",
+          "side": "away",
+          "point": -7.5,
+          "label": "Minnesota Timberwolves -7.5",
+          "price_decimal": 1.87,
+          "price_american": "-115"
+        },
+        {
+          "id": "G10-SPREAD-HOME",
+          "market": "spreads",
+          "side": "home",
+          "point": 7.5,
+          "label": "Sacramento Kings +7.5",
+          "price_decimal": 1.95,
+          "price_american": "-105"
+        },
+        {
+          "id": "G10-TOTAL-OVER",
+          "market": "totals",
+          "side": "over",
+          "point": 220.5,
+          "label": "Over 220.5",
+          "price_decimal": 1.91,
+          "price_american": "-110"
+        },
+        {
+          "id": "G10-TOTAL-UNDER",
+          "market": "totals",
+          "side": "under",
+          "point": 220.5,
+          "label": "Under 220.5",
+          "price_decimal": 1.91,
+          "price_american": "-110"
+        }
+      ]
+    },
+    {
+      "game_id": "G11",
+      "event_id": "6a05021bdb6bab24b9bb381ffff10f0c",
+      "sport": "americanfootball_nfl",
+      "commence_time": "2026-11-29T18:00:00Z",
+      "home": "Minnesota Vikings",
+      "away": "Atlanta Falcons",
+      "matchup": "Atlanta Falcons @ Minnesota Vikings",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G11-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "Atlanta Falcons ML",
+          "price_decimal": 3.36,
+          "price_american": "+236"
+        },
+        {
+          "id": "G11-SPREAD-AWAY",
+          "market": "spreads",
+          "side": "away",
+          "point": 6.5,
+          "label": "Atlanta Falcons +6.5",
+          "price_decimal": 1.95,
+          "price_american": "-105"
+        },
+        {
+          "id": "G11-SPREAD-HOME",
+          "market": "spreads",
+          "side": "home",
+          "point": -6.5,
+          "label": "Minnesota Vikings -6.5",
+          "price_decimal": 1.88,
+          "price_american": "-114"
+        },
+        {
+          "id": "G11-TOTAL-OVER",
+          "market": "totals",
+          "side": "over",
+          "point": 41.5,
+          "label": "Over 41.5",
+          "price_decimal": 1.92,
+          "price_american": "-109"
+        },
+        {
+          "id": "G11-TOTAL-UNDER",
+          "market": "totals",
+          "side": "under",
+          "point": 41.5,
+          "label": "Under 41.5",
+          "price_decimal": 1.91,
+          "price_american": "-110"
+        }
+      ]
+    },
+    {
+      "game_id": "G12",
+      "event_id": "60d0c074801985c1062795362a24200e",
+      "sport": "americanfootball_nfl",
+      "commence_time": "2026-11-29T18:00:00Z",
+      "home": "Houston Texans",
+      "away": "Baltimore Ravens",
+      "matchup": "Baltimore Ravens @ Houston Texans",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G12-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "Baltimore Ravens ML",
+          "price_decimal": 3.65,
+          "price_american": "+265"
+        },
+        {
+          "id": "G12-SPREAD-AWAY",
+          "market": "spreads",
+          "side": "away",
+          "point": 6.5,
+          "label": "Baltimore Ravens +6.5",
+          "price_decimal": 1.95,
+          "price_american": "-105"
+        },
+        {
+          "id": "G12-SPREAD-HOME",
+          "market": "spreads",
+          "side": "home",
+          "point": -6.5,
+          "label": "Houston Texans -6.5",
+          "price_decimal": 1.88,
+          "price_american": "-114"
+        },
+        {
+          "id": "G12-TOTAL-OVER",
+          "market": "totals",
+          "side": "over",
+          "point": 47.5,
+          "label": "Over 47.5",
+          "price_decimal": 1.94,
+          "price_american": "-106"
+        },
+        {
+          "id": "G12-TOTAL-UNDER",
+          "market": "totals",
+          "side": "under",
+          "point": 47.5,
+          "label": "Under 47.5",
+          "price_decimal": 1.88,
+          "price_american": "-114"
+        }
+      ]
+    },
+    {
+      "game_id": "G13",
+      "event_id": "f7d3ae7a8fe2438cef7d7d7bc67e31db",
+      "sport": "americanfootball_nfl",
+      "commence_time": "2026-11-29T18:00:00Z",
+      "home": "Cincinnati Bengals",
+      "away": "New Orleans Saints",
+      "matchup": "New Orleans Saints @ Cincinnati Bengals",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G13-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "New Orleans Saints ML",
+          "price_decimal": 5.2,
+          "price_american": "+420"
+        },
+        {
+          "id": "G13-SPREAD-HOME",
+          "market": "spreads",
+          "side": "home",
+          "point": -9.5,
+          "label": "Cincinnati Bengals -9.5",
+          "price_decimal": 1.91,
+          "price_american": "-110"
+        },
+        {
+          "id": "G13-SPREAD-AWAY",
+          "market": "spreads",
+          "side": "away",
+          "point": 9.5,
+          "label": "New Orleans Saints +9.5",
+          "price_decimal": 1.92,
+          "price_american": "-109"
+        },
+        {
+          "id": "G13-TOTAL-OVER",
+          "market": "totals",
+          "side": "over",
+          "point": 47.5,
+          "label": "Over 47.5",
+          "price_decimal": 1.86,
+          "price_american": "-116"
+        },
+        {
+          "id": "G13-TOTAL-UNDER",
+          "market": "totals",
+          "side": "under",
+          "point": 47.5,
+          "label": "Under 47.5",
+          "price_decimal": 1.96,
+          "price_american": "-104"
+        }
+      ]
+    },
+    {
+      "game_id": "G14",
+      "event_id": "e9da808e36e1b7475698a57465ad4519",
+      "sport": "americanfootball_nfl",
+      "commence_time": "2026-11-29T18:00:00Z",
+      "home": "Indianapolis Colts",
+      "away": "New York Giants",
+      "matchup": "New York Giants @ Indianapolis Colts",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G14-ML-HOME",
+          "market": "h2h",
+          "side": "home",
+          "point": null,
+          "label": "Indianapolis Colts ML",
+          "price_decimal": 3.05,
+          "price_american": "+205"
+        },
+        {
+          "id": "G14-SPREAD-HOME",
+          "market": "spreads",
+          "side": "home",
+          "point": 4.5,
+          "label": "Indianapolis Colts +4.5",
+          "price_decimal": 1.95,
+          "price_american": "-105"
+        },
+        {
+          "id": "G14-SPREAD-AWAY",
+          "market": "spreads",
+          "side": "away",
+          "point": -4.5,
+          "label": "New York Giants -4.5",
+          "price_decimal": 1.87,
+          "price_american": "-115"
+        },
+        {
+          "id": "G14-TOTAL-OVER",
+          "market": "totals",
+          "side": "over",
+          "point": 41.5,
+          "label": "Over 41.5",
+          "price_decimal": 1.9,
+          "price_american": "-111"
+        },
+        {
+          "id": "G14-TOTAL-UNDER",
+          "market": "totals",
+          "side": "under",
+          "point": 41.5,
+          "label": "Under 41.5",
+          "price_decimal": 1.93,
+          "price_american": "-108"
+        }
+      ]
+    },
+    {
+      "game_id": "G15",
+      "event_id": "81a8fee5b649a3ad5ad59e9528f2f376",
+      "sport": "americanfootball_nfl",
+      "commence_time": "2026-11-29T18:00:00Z",
+      "home": "Jacksonville Jaguars",
+      "away": "Tennessee Titans",
+      "matchup": "Tennessee Titans @ Jacksonville Jaguars",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G15-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "Tennessee Titans ML",
+          "price_decimal": 6.96,
+          "price_american": "+596"
+        },
+        {
+          "id": "G15-SPREAD-HOME",
+          "market": "spreads",
+          "side": "home",
+          "point": -13.5,
+          "label": "Jacksonville Jaguars -13.5",
+          "price_decimal": 1.93,
+          "price_american": "-108"
+        },
+        {
+          "id": "G15-SPREAD-AWAY",
+          "market": "spreads",
+          "side": "away",
+          "point": 13.5,
+          "label": "Tennessee Titans +13.5",
+          "price_decimal": 1.9,
+          "price_american": "-111"
+        },
+        {
+          "id": "G15-TOTAL-OVER",
+          "market": "totals",
+          "side": "over",
+          "point": 48.5,
+          "label": "Over 48.5",
+          "price_decimal": 1.95,
+          "price_american": "-105"
+        },
+        {
+          "id": "G15-TOTAL-UNDER",
+          "market": "totals",
+          "side": "under",
+          "point": 48.5,
+          "label": "Under 48.5",
+          "price_decimal": 1.87,
+          "price_american": "-115"
+        }
+      ]
+    },
+    {
+      "game_id": "G16",
+      "event_id": "5ea0e3ea5944b0ad5169f21c0787b331",
+      "sport": "americanfootball_nfl",
+      "commence_time": "2026-11-29T18:00:00Z",
+      "home": "Miami Dolphins",
+      "away": "New York Jets",
+      "matchup": "New York Jets @ Miami Dolphins",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G16-ML-HOME",
+          "market": "h2h",
+          "side": "home",
+          "point": null,
+          "label": "Miami Dolphins ML",
+          "price_decimal": 3.28,
+          "price_american": "+228"
+        },
+        {
+          "id": "G16-SPREAD-HOME",
+          "market": "spreads",
+          "side": "home",
+          "point": 6.0,
+          "label": "Miami Dolphins +6",
+          "price_decimal": 1.91,
+          "price_american": "-110"
+        },
+        {
+          "id": "G16-SPREAD-AWAY",
+          "market": "spreads",
+          "side": "away",
+          "point": -6.0,
+          "label": "New York Jets -6",
+          "price_decimal": 1.92,
+          "price_american": "-109"
+        },
+        {
+          "id": "G16-TOTAL-OVER",
+          "market": "totals",
+          "side": "over",
+          "point": 40.5,
+          "label": "Over 40.5",
+          "price_decimal": 1.98,
+          "price_american": "-102"
+        },
+        {
+          "id": "G16-TOTAL-UNDER",
+          "market": "totals",
+          "side": "under",
+          "point": 40.5,
+          "label": "Under 40.5",
+          "price_decimal": 1.85,
+          "price_american": "-118"
+        }
+      ]
+    },
+    {
+      "game_id": "G17",
+      "event_id": "c64ceba13ede564e8658693e3171e7f9",
+      "sport": "americanfootball_nfl",
+      "commence_time": "2026-11-29T21:05:00Z",
+      "home": "Los Angeles Chargers",
+      "away": "New England Patriots",
+      "matchup": "New England Patriots @ Los Angeles Chargers",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G17-ML-HOME",
+          "market": "h2h",
+          "side": "home",
+          "point": null,
+          "label": "Los Angeles Chargers ML",
+          "price_decimal": 2.46,
+          "price_american": "+146"
+        },
+        {
+          "id": "G17-SPREAD-HOME",
+          "market": "spreads",
+          "side": "home",
+          "point": 3.0,
+          "label": "Los Angeles Chargers +3",
+          "price_decimal": 1.99,
+          "price_american": "-101"
+        },
+        {
+          "id": "G17-SPREAD-AWAY",
+          "market": "spreads",
+          "side": "away",
+          "point": -3.0,
+          "label": "New England Patriots -3",
+          "price_decimal": 1.85,
+          "price_american": "-118"
+        },
+        {
+          "id": "G17-TOTAL-OVER",
+          "market": "totals",
+          "side": "over",
+          "point": 35.5,
+          "label": "Over 35.5",
+          "price_decimal": 1.96,
+          "price_american": "-104"
+        },
+        {
+          "id": "G17-TOTAL-UNDER",
+          "market": "totals",
+          "side": "under",
+          "point": 35.5,
+          "label": "Under 35.5",
+          "price_decimal": 1.86,
+          "price_american": "-116"
+        }
+      ]
+    },
+    {
+      "game_id": "G18",
+      "event_id": "69a1dbe9de3d3212c3a7a55be5d204ab",
+      "sport": "americanfootball_nfl",
+      "commence_time": "2026-11-29T21:25:00Z",
+      "home": "Arizona Cardinals",
+      "away": "Washington Commanders",
+      "matchup": "Washington Commanders @ Arizona Cardinals",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G18-ML-HOME",
+          "market": "h2h",
+          "side": "home",
+          "point": null,
+          "label": "Arizona Cardinals ML",
+          "price_decimal": 3.65,
+          "price_american": "+265"
+        },
+        {
+          "id": "G18-SPREAD-HOME",
+          "market": "spreads",
+          "side": "home",
+          "point": 6.5,
+          "label": "Arizona Cardinals +6.5",
+          "price_decimal": 1.94,
+          "price_american": "-106"
+        },
+        {
+          "id": "G18-SPREAD-AWAY",
+          "market": "spreads",
+          "side": "away",
+          "point": -6.5,
+          "label": "Washington Commanders -6.5",
+          "price_decimal": 1.88,
+          "price_american": "-114"
+        },
+        {
+          "id": "G18-TOTAL-OVER",
+          "market": "totals",
+          "side": "over",
+          "point": 41.5,
+          "label": "Over 41.5",
+          "price_decimal": 1.92,
+          "price_american": "-109"
+        },
+        {
+          "id": "G18-TOTAL-UNDER",
+          "market": "totals",
+          "side": "under",
+          "point": 41.5,
+          "label": "Under 41.5",
+          "price_decimal": 1.91,
+          "price_american": "-110"
+        }
+      ]
+    },
+    {
+      "game_id": "G19",
+      "event_id": "d68dced0b26726890b9c79bd19a5ffe5",
+      "sport": "americanfootball_nfl",
+      "commence_time": "2026-11-29T21:25:00Z",
+      "home": "San Francisco 49ers",
+      "away": "Seattle Seahawks",
+      "matchup": "Seattle Seahawks @ San Francisco 49ers",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G19-ML-HOME",
+          "market": "h2h",
+          "side": "home",
+          "point": null,
+          "label": "San Francisco 49ers ML",
+          "price_decimal": 2.04,
+          "price_american": "+104"
+        },
+        {
+          "id": "G19-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "Seattle Seahawks ML",
+          "price_decimal": 1.81,
+          "price_american": "-123"
+        },
+        {
+          "id": "G19-SPREAD-HOME",
+          "market": "spreads",
+          "side": "home",
+          "point": 1.5,
+          "label": "San Francisco 49ers +1.5",
+          "price_decimal": 1.9,
+          "price_american": "-111"
+        },
+        {
+          "id": "G19-SPREAD-AWAY",
+          "market": "spreads",
+          "side": "away",
+          "point": -1.5,
+          "label": "Seattle Seahawks -1.5",
+          "price_decimal": 1.93,
+          "price_american": "-108"
+        },
+        {
+          "id": "G19-TOTAL-OVER",
+          "market": "totals",
+          "side": "over",
+          "point": 41.5,
+          "label": "Over 41.5",
+          "price_decimal": 1.97,
+          "price_american": "-103"
+        },
+        {
+          "id": "G19-TOTAL-UNDER",
+          "market": "totals",
+          "side": "under",
+          "point": 41.5,
+          "label": "Under 41.5",
+          "price_decimal": 1.86,
+          "price_american": "-116"
+        }
+      ]
+    },
+    {
+      "game_id": "G20",
+      "event_id": "eaa993c3d62d6b5aeb6142cdd7862fd5",
+      "sport": "americanfootball_nfl",
+      "commence_time": "2026-11-30T01:20:00Z",
+      "home": "Cleveland Browns",
+      "away": "Las Vegas Raiders",
+      "matchup": "Las Vegas Raiders @ Cleveland Browns",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G20-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "Las Vegas Raiders ML",
+          "price_decimal": 3.34,
+          "price_american": "+234"
+        },
+        {
+          "id": "G20-SPREAD-HOME",
+          "market": "spreads",
+          "side": "home",
+          "point": -6.0,
+          "label": "Cleveland Browns -6",
+          "price_decimal": 1.92,
+          "price_american": "-109"
+        },
+        {
+          "id": "G20-SPREAD-AWAY",
+          "market": "spreads",
+          "side": "away",
+          "point": 6.0,
+          "label": "Las Vegas Raiders +6",
+          "price_decimal": 1.91,
+          "price_american": "-110"
+        },
+        {
+          "id": "G20-TOTAL-OVER",
+          "market": "totals",
+          "side": "over",
+          "point": 38.5,
+          "label": "Over 38.5",
+          "price_decimal": 1.92,
+          "price_american": "-109"
+        },
+        {
+          "id": "G20-TOTAL-UNDER",
+          "market": "totals",
+          "side": "under",
+          "point": 38.5,
+          "label": "Under 38.5",
+          "price_decimal": 1.91,
+          "price_american": "-110"
+        }
+      ]
+    },
+    {
+      "game_id": "G21",
+      "event_id": "2e9a7d84e410bdc748e3ae873274abe8",
+      "sport": "icehockey_nhl",
+      "commence_time": "2026-11-29T19:10:00Z",
+      "home": "Chicago Blackhawks",
+      "away": "Minnesota Wild",
+      "matchup": "Minnesota Wild @ Chicago Blackhawks",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G21-ML-HOME",
+          "market": "h2h",
+          "side": "home",
+          "point": null,
+          "label": "Chicago Blackhawks ML",
+          "price_decimal": 3.1,
+          "price_american": "+210"
+        },
+        {
+          "id": "G21-SPREAD-HOME",
+          "market": "spreads",
+          "side": "home",
+          "point": 1.5,
+          "label": "Chicago Blackhawks +1.5",
+          "price_decimal": 1.8,
+          "price_american": "-125"
+        },
+        {
+          "id": "G21-SPREAD-AWAY",
+          "market": "spreads",
+          "side": "away",
+          "point": -1.5,
+          "label": "Minnesota Wild -1.5",
+          "price_decimal": 2.05,
+          "price_american": "+105"
+        },
+        {
+          "id": "G21-TOTAL-UNDER",
+          "market": "totals",
+          "side": "under",
+          "point": 5.5,
+          "label": "Under 5.5",
+          "price_decimal": 2.2,
+          "price_american": "+120"
+        }
+      ]
+    },
+    {
+      "game_id": "G22",
+      "event_id": "181ab785c9c2ca31d695c5e51238f74e",
+      "sport": "icehockey_nhl",
+      "commence_time": "2026-11-29T22:00:00Z",
+      "home": "Boston Bruins",
+      "away": "Vancouver Canucks",
+      "matchup": "Vancouver Canucks @ Boston Bruins",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G22-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "Vancouver Canucks ML",
+          "price_decimal": 3.4,
+          "price_american": "+240"
+        },
+        {
+          "id": "G22-SPREAD-HOME",
+          "market": "spreads",
+          "side": "home",
+          "point": -1.5,
+          "label": "Boston Bruins -1.5",
+          "price_decimal": 1.85,
+          "price_american": "-118"
+        },
+        {
+          "id": "G22-SPREAD-AWAY",
+          "market": "spreads",
+          "side": "away",
+          "point": 1.5,
+          "label": "Vancouver Canucks +1.5",
+          "price_decimal": 1.98,
+          "price_american": "-102"
+        },
+        {
+          "id": "G22-TOTAL-OVER",
+          "market": "totals",
+          "side": "over",
+          "point": 6.5,
+          "label": "Over 6.5",
+          "price_decimal": 1.93,
+          "price_american": "-108"
+        },
+        {
+          "id": "G22-TOTAL-UNDER",
+          "market": "totals",
+          "side": "under",
+          "point": 6.5,
+          "label": "Under 6.5",
+          "price_decimal": 1.89,
+          "price_american": "-112"
+        }
+      ]
+    },
+    {
+      "game_id": "G23",
+      "event_id": "f45e9062c2f755b977c98d496c22697b",
+      "sport": "soccer_epl",
+      "commence_time": "2026-11-29T12:00:00Z",
+      "home": "Everton",
+      "away": "Liverpool",
+      "matchup": "Liverpool @ Everton",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G23-ML-HOME",
+          "market": "h2h",
+          "side": "home",
+          "point": null,
+          "label": "Everton ML",
+          "price_decimal": 4.7,
+          "price_american": "+370"
+        },
+        {
+          "id": "G23-ML-DRAW",
+          "market": "h2h",
+          "side": "draw",
+          "point": null,
+          "label": "Draw ML",
+          "price_decimal": 3.9,
+          "price_american": "+290"
+        }
+      ]
+    },
+    {
+      "game_id": "G24",
+      "event_id": "56ea91809ff11d3a67557a21b3371cb9",
+      "sport": "soccer_epl",
+      "commence_time": "2026-11-29T14:05:00Z",
+      "home": "Fulham",
+      "away": "Bournemouth",
+      "matchup": "Bournemouth @ Fulham",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G24-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "Bournemouth ML",
+          "price_decimal": 2.5,
+          "price_american": "+150"
+        },
+        {
+          "id": "G24-ML-HOME",
+          "market": "h2h",
+          "side": "home",
+          "point": null,
+          "label": "Fulham ML",
+          "price_decimal": 2.85,
+          "price_american": "+185"
+        },
+        {
+          "id": "G24-ML-DRAW",
+          "market": "h2h",
+          "side": "draw",
+          "point": null,
+          "label": "Draw ML",
+          "price_decimal": 3.4,
+          "price_american": "+240"
+        }
+      ]
+    },
+    {
+      "game_id": "G25",
+      "event_id": "e9c2b74ecaafd494e3b2d8521b52216a",
+      "sport": "soccer_epl",
+      "commence_time": "2026-11-29T14:05:00Z",
+      "home": "Brighton and Hove Albion",
+      "away": "Newcastle United",
+      "matchup": "Newcastle United @ Brighton and Hove Albion",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G25-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "Newcastle United ML",
+          "price_decimal": 6.0,
+          "price_american": "+500"
+        },
+        {
+          "id": "G25-ML-DRAW",
+          "market": "h2h",
+          "side": "draw",
+          "point": null,
+          "label": "Draw ML",
+          "price_decimal": 4.5,
+          "price_american": "+350"
+        }
+      ]
+    },
+    {
+      "game_id": "G26",
+      "event_id": "e12585885a7f135127f276b7f1ecdf89",
+      "sport": "soccer_epl",
+      "commence_time": "2026-11-29T14:05:00Z",
+      "home": "Crystal Palace",
+      "away": "Hull City",
+      "matchup": "Hull City @ Crystal Palace",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G26-ML-HOME",
+          "market": "h2h",
+          "side": "home",
+          "point": null,
+          "label": "Crystal Palace ML",
+          "price_decimal": 1.95,
+          "price_american": "-105"
+        },
+        {
+          "id": "G26-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "Hull City ML",
+          "price_decimal": 3.75,
+          "price_american": "+275"
+        },
+        {
+          "id": "G26-ML-DRAW",
+          "market": "h2h",
+          "side": "draw",
+          "point": null,
+          "label": "Draw ML",
+          "price_decimal": 3.75,
+          "price_american": "+275"
+        }
+      ]
+    },
+    {
+      "game_id": "G27",
+      "event_id": "09bb0ba9a9025d64fed410375c0c8f80",
+      "sport": "soccer_epl",
+      "commence_time": "2026-11-29T14:05:00Z",
+      "home": "Sunderland",
+      "away": "Tottenham Hotspur",
+      "matchup": "Tottenham Hotspur @ Sunderland",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G27-ML-HOME",
+          "market": "h2h",
+          "side": "home",
+          "point": null,
+          "label": "Sunderland ML",
+          "price_decimal": 4.0,
+          "price_american": "+300"
+        },
+        {
+          "id": "G27-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "Tottenham Hotspur ML",
+          "price_decimal": 1.95,
+          "price_american": "-105"
+        },
+        {
+          "id": "G27-ML-DRAW",
+          "market": "h2h",
+          "side": "draw",
+          "point": null,
+          "label": "Draw ML",
+          "price_decimal": 3.4,
+          "price_american": "+240"
+        }
+      ]
+    },
+    {
+      "game_id": "G28",
+      "event_id": "d20ede55e54ed7b55fdc36ca373727c0",
+      "sport": "soccer_epl",
+      "commence_time": "2026-11-29T16:30:00Z",
+      "home": "Arsenal",
+      "away": "Manchester City",
+      "matchup": "Manchester City @ Arsenal",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G28-ML-HOME",
+          "market": "h2h",
+          "side": "home",
+          "point": null,
+          "label": "Arsenal ML",
+          "price_decimal": 2.0,
+          "price_american": "+100"
+        },
+        {
+          "id": "G28-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "Manchester City ML",
+          "price_decimal": 3.55,
+          "price_american": "+255"
+        },
+        {
+          "id": "G28-ML-DRAW",
+          "market": "h2h",
+          "side": "draw",
+          "point": null,
+          "label": "Draw ML",
+          "price_decimal": 3.75,
+          "price_american": "+275"
+        }
+      ]
+    }
+  ]
+}

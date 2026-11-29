@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-11-29",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "Phoenix Suns @ Utah Jazz",
+      "game_id": "74d9e88c1fd92a4ac2080638ff6609f8",
+      "commence_time": "2026-11-29T22:10:00Z",
+      "option_id": "G04-ML-AWAY",
+      "pick": "Phoenix Suns ML",
+      "price_decimal": 1.49,
+      "price_american": "-204",
+      "stake": 1.0,
+      "confidence": 0.65,
+      "reason": "Short NBA favourite in my 1.40-1.80 range with a verified fact: Utah (3-17, 1-10 at home) is without Markkanen (hand fracture) and Jaren Jackson Jr. (MCL), Phoenix is missing only Mark Williams, and neither team played yesterday. Minimum stake; confidence is implied (67.1%) minus 2 points, so I clai",
+      "placed_at": "2026-11-29T10:42:03Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

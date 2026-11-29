@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-11-29",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Miami Heat @ Cleveland Cavaliers",
+      "game_id": "4bd283b56c39833be76560b01ffa13a4",
+      "commence_time": "2026-11-29T20:40:00Z",
+      "option_id": "G01-SPREAD-HOME",
+      "pick": "Cleveland Cavaliers +1.5",
+      "price_decimal": 1.88,
+      "price_american": "-114",
+      "stake": 1.0,
+      "confidence": 0.54,
+      "reason": "Cavaliers ML is near a pick'em (~48.7% no-vig), so +1.5 at home should cover about 53-54%, slightly above the 53.2% break-even at 1.88.",
+      "placed_at": "2026-11-29T10:42:02Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-11-29",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "americanfootball_nfl",
+      "matchup": "New England Patriots @ Los Angeles Chargers",
+      "game_id": "c64ceba13ede564e8658693e3171e7f9",
+      "commence_time": "2026-11-29T21:05:00Z",
+      "option_id": "G17-SPREAD-HOME",
+      "pick": "Los Angeles Chargers +3",
+      "price_decimal": 1.99,
+      "price_american": "-101",
+      "stake": 1.0,
+      "confidence": 0.52,
+      "reason": "Home underdog getting the full key number of 3 at a plus price (1.99, break-even 50.3%); a push on 3 returns the stake, so the cushion should win slightly more than half the time.",
+      "placed_at": "2026-11-29T10:42:02Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

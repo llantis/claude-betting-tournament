@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-11-29",
+      "player": "opus-max",
+      "model": "opus",
+      "effort": "max",
+      "sport": "soccer_epl",
+      "matchup": "Newcastle United @ Brighton and Hove Albion",
+      "game_id": "e9c2b74ecaafd494e3b2d8521b52216a",
+      "commence_time": "2026-11-29T14:05:00Z",
+      "option_id": "G25-ML-AWAY",
+      "pick": "Newcastle United ML",
+      "price_decimal": 6.0,
+      "price_american": "+500",
+      "stake": 1.0,
+      "confidence": 0.175,
+      "reason": "DraftKings' 6.0 is the best Newcastle price anywhere (1xBet 5.70, Betano 5.50, bet365 shortened from 6.5 to 5.25). The market moved after Brighton lost Mitoma, Ferguson, Tzimas and Yohanna, with O'Riley doubtful, Costinha suspended and a Thursday European game. No-vig consensus is about 17-18% vs 16",
+      "placed_at": "2026-11-29T11:16:50Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-11-29",
+      "player": "opus-max",
+      "model": "opus",
+      "effort": "max",
+      "sport": "americanfootball_nfl",
+      "matchup": "Las Vegas Raiders @ Cleveland Browns",
+      "game_id": "eaa993c3d62d6b5aeb6142cdd7862fd5",
+      "commence_time": "2026-11-30T01:20:00Z",
+      "option_id": "G20-ML-AWAY",
+      "pick": "Las Vegas Raiders ML",
+      "price_decimal": 3.34,
+      "price_american": "+234",
+      "stake": 1.0,
+      "confidence": 0.31,
+      "reason": "DraftKings is the outlier at Browns -6/-286 while every other book has -5.5 with the Raiders at +185 to +225 (no-vig about 30.5%). Cleveland is 6-4 with a -32 point differential and every win by 4 or fewer, so +234 slightly overpays vs 29.9% break-even.",
+      "placed_at": "2026-11-29T11:16:50Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

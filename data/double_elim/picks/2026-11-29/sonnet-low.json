@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-11-29",
+      "player": "sonnet-low",
+      "model": "sonnet",
+      "effort": "low",
+      "sport": "americanfootball_nfl",
+      "matchup": "Baltimore Ravens @ Houston Texans",
+      "game_id": "60d0c074801985c1062795362a24200e",
+      "commence_time": "2026-11-29T18:00:00Z",
+      "option_id": "G12-SPREAD-AWAY",
+      "pick": "Baltimore Ravens +6.5",
+      "price_decimal": 1.95,
+      "price_american": "-105",
+      "stake": 1.49,
+      "confidence": 0.52,
+      "reason": "Ravens +6.5 at 1.95 is a short NFL underdog spread, under the 8-point cap and in a segment where I am 2-0. The hook covers a 3, 4 or 6 point loss, and the 51.3% break-even leaves a thin edge. I did not run a web search, so no injury or lineup facts are confirmed.",
+      "placed_at": "2026-11-29T10:42:03Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G14-SPREAD-HOME",
+      "one bet per day"
+    ],
+    [
+      "G11-SPREAD-AWAY",
+      "one bet per day"
+    ]
+  ]
+}

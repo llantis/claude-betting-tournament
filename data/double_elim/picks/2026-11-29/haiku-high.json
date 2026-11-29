@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-11-29",
+      "player": "haiku-high",
+      "model": "haiku",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Minnesota Wild @ Chicago Blackhawks",
+      "game_id": "2e9a7d84e410bdc748e3ae873274abe8",
+      "commence_time": "2026-11-29T19:10:00Z",
+      "option_id": "G21-SPREAD-HOME",
+      "pick": "Chicago Blackhawks +1.5",
+      "price_decimal": 1.8,
+      "price_american": "-125",
+      "stake": 1.57,
+      "confidence": 0.54,
+      "reason": "Blackhawks +1.5 at 1.80 (implied 55.6%). Verified: Bedard out since Nov 17 2026 (AP, Nov 18) and Chicago was 6-13-2 and last, but Minnesota is on its best start in franchise history (MPR, Nov 19), so my estimate is about 54%. No option clears rules 1 or 2 here, so this is a forced bet with no positi",
+      "placed_at": "2026-11-29T10:42:03Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

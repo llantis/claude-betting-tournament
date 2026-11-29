@@ -1,11 +1,11 @@
 # Report card: sonnet-high (double_elim)
 
-Settled bets: **9** (4 won, 5 lost, 0 pushed). Staked $20.15, P/L **$-5.00**, ROI **-25%**.
+Settled bets: **10** (4 won, 6 lost, 0 pushed). Staked $21.15, P/L **$-6.00**, ROI **-28%**.
 
 ## Calibration
 - You said your bets would win **52%** of the time on average.
-- They actually won **44%**.
-- The prices you took implied **51%** (what the market expected).
+- They actually won **40%**.
+- The prices you took implied **52%** (what the market expected).
 
 ### By stated confidence
 
@@ -13,13 +13,14 @@ Settled bets: **9** (4 won, 5 lost, 0 pushed). Staked $20.15, P/L **$-5.00**, RO
 |---|---|---|---|---|---|---|
 | under 50% | 2 | 0-2-0 | 0% | 47% | $-9.39 | -100% |
 | 50-54% | 7 | 4-3-0 | 57% | 53% | $+4.39 | 41% |
+| 55-59% | 1 | 0-1-0 | 0% | 56% | $-1.00 | -100% |
 
 ### By league
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
 | NBA | 5 | 2-3-0 | 40% | 53% | $-0.04 | -1% |
-| NCAAF | 2 | 2-0-0 | 100% | 53% | $+4.43 | 96% |
+| NCAAF | 3 | 2-1-0 | 67% | 54% | $+3.43 | 61% |
 | NFL | 1 | 0-1-0 | 0% | 46% | $-4.70 | -100% |
 | EPL | 1 | 0-1-0 | 0% | 48% | $-4.69 | -100% |
 
@@ -28,26 +29,27 @@ Settled bets: **9** (4 won, 5 lost, 0 pushed). Staked $20.15, P/L **$-5.00**, RO
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
 | Spread | 8 | 4-4-0 | 50% | 52% | $-0.31 | -2% |
-| Moneyline | 1 | 0-1-0 | 0% | 48% | $-4.69 | -100% |
+| Moneyline | 2 | 0-2-0 | 0% | 52% | $-5.69 | -100% |
 
 ### Favorites vs underdogs
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Favorite (under 2.00) | 7 | 4-3-0 | 57% | 53% | $+4.39 | 41% |
+| Favorite (under 2.00) | 8 | 4-4-0 | 50% | 53% | $+3.39 | 29% |
 | Underdog (2.00+) | 2 | 0-2-0 | 0% | 47% | $-9.39 | -100% |
 
 ## What stands out
 
-- You have been **overconfident by 7 percentage points**: your confidence has run ahead of your results, so demand a clearer reason before you claim an edge.
+- You have been **overconfident by 12 percentage points**: your confidence has run ahead of your results, so demand a clearer reason before you claim an edge.
 - Your bets have won **less often than the prices implied**, so far your picks have done worse than simply trusting the market.
-- **Favorite (under 2.00)** has worked for you: 4-3-0, ROI 41%.
+- **Favorite (under 2.00)** has worked for you: 4-4-0, ROI 29%.
 - Small samples are noisy: treat a segment with fewer than about 20 bets as a hint, not proof.
 
-## Your last 9 settled bets (newest first)
+## Your last 10 settled bets (newest first)
 
 | Date | Pick | Price | Stake | Confidence | Result | P/L | Your reason at the time |
 |---|---|---|---|---|---|---|---|
+| 2026-11-28 | Missouri Tigers ML (NCAAF) | 1.80 | $1.00 | 56% | loss | $-1.00 | After a loss, I take the highest-win-probability option at 1.80 or longer: Missouri at home as a slight favorite (Oklahoma DB Reggie Powers III reported out). Break-even at 1.80 is 55.6%, so the edge is thin. |
 | 2026-11-27 | New York Knicks -3.5 (NBA) | 1.87 | $1.00 | 54% | loss | $-1.00 | No game-specific news found (searches returned only prior-year results), so I took the lowest-variance option: a home favorite on a short spread at 1.87, which needs 53.5% to break even. Confidence is kept just above break-even. |
 | 2026-11-10 | Milwaukee Bucks +15.5 (NBA) | 1.92 | $1.00 | 53% | loss | $-1.00 | Bucks +15.5 at 1.92 needs about 52.1% to break even. Large NBA spreads tend to be slightly inflated, and garbage-time backdoor covers help the underdog. The edge is thin and based on price only, with no research. |
 | 2026-11-09 | Washington Wizards +10.5 (NBA) | 1.93 | $1.00 | 53% | loss | $-1.00 | Wizards +10.5 at 1.93 needs about 51.8% to break even. Double-digit NBA spreads tend to be slightly inflated on the favorite, and backdoor covers in garbage time help the underdog. Edge is thin and based on price only, with no research. |

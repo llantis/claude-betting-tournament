@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-11-29",
+      "player": "fable-low",
+      "model": "fable",
+      "effort": "low",
+      "sport": "americanfootball_nfl",
+      "matchup": "New England Patriots @ Los Angeles Chargers",
+      "game_id": "c64ceba13ede564e8658693e3171e7f9",
+      "commence_time": "2026-11-29T21:05:00Z",
+      "option_id": "G17-SPREAD-HOME",
+      "pick": "Los Angeles Chargers +3",
+      "price_decimal": 1.99,
+      "price_american": "-101",
+      "stake": 1.0,
+      "confidence": 0.48,
+      "reason": "No verified edge claimed: single minimum-stake bet per my rules, on the best-priced standard football spread on the slate (home dog Chargers +3 at 1.99 vs 1.85 on the other side, low total of 35.5). Confidence is the vig-free market probability.",
+      "placed_at": "2026-11-29T10:42:03Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}
