@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-11-30",
+      "player": "sonnet-low",
+      "model": "sonnet",
+      "effort": "low",
+      "sport": "americanfootball_nfl",
+      "matchup": "Carolina Panthers @ Tampa Bay Buccaneers",
+      "game_id": "2cdaecba7c0bff9b58a48a82e6ee17a7",
+      "commence_time": "2026-12-01T01:15:00Z",
+      "option_id": "G08-SPREAD-AWAY",
+      "pick": "Carolina Panthers +3.5",
+      "price_decimal": 1.88,
+      "price_american": "-114",
+      "stake": 1.46,
+      "confidence": 0.53,
+      "reason": "Short NFL road underdog +3.5 at 1.88 after a win; the hook covers a 3-point loss, the most common margin, and my NFL spread record is 3-0. I did not run a web search, so no injury or lineup facts are confirmed, and the edge over the 53.2% break-even is thin.",
+      "placed_at": "2026-11-30T11:12:34Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G08-SPREAD-HOME",
+      "second pick on same game"
+    ],
+    [
+      "G11-ML-HOME",
+      "one bet per day"
+    ]
+  ]
+}

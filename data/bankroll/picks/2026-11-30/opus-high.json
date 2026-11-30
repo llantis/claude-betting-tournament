@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-11-30",
+      "player": "opus-high",
+      "model": "opus",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "Oklahoma City Thunder @ Brooklyn Nets",
+      "game_id": "c0731b6c03ea0b01b78ee4293d1f0b9c",
+      "commence_time": "2026-12-01T00:40:00Z",
+      "option_id": "G03-ML-AWAY",
+      "pick": "Oklahoma City Thunder ML",
+      "price_decimal": 1.31,
+      "price_american": "-323",
+      "stake": 1.0,
+      "confidence": 0.73,
+      "reason": "Default $1 day under rules 1 and 7: Oklahoma City at Brooklyn (1.31, favoured by 8.5) has the lowest bookmaker margin (about 4.0%) of any favourite priced 1.15-1.60 on the slate, and NBA is my best league. Confidence is the market's chance with the bookmaker's cut removed, about 73%, with nothing ad",
+      "placed_at": "2026-11-30T11:12:34Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-11-30",
+      "player": "haiku-medium",
+      "model": "haiku",
+      "effort": "medium",
+      "sport": "basketball_nba",
+      "matchup": "Oklahoma City Thunder @ Brooklyn Nets",
+      "game_id": "c0731b6c03ea0b01b78ee4293d1f0b9c",
+      "commence_time": "2026-12-01T00:40:00Z",
+      "option_id": "G03-SPREAD-AWAY",
+      "pick": "Oklahoma City Thunder -8.5",
+      "price_decimal": 1.87,
+      "price_american": "-115",
+      "stake": 1.0,
+      "confidence": 0.55,
+      "reason": "OKC -8.5 at 1.87 implies about 53.5%. Strong road favorite against Brooklyn, so I estimate the cover at about 55%. Edge is small and unverified against injury news.",
+      "placed_at": "2026-11-30T11:12:33Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

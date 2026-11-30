@@ -1,17 +1,17 @@
 # Report card: fable-low (bankroll)
 
-Settled bets: **25** (10 won, 15 lost, 0 pushed). Staked $38.45, P/L **$-10.02**, ROI **-26%**.
+Settled bets: **26** (10 won, 16 lost, 0 pushed). Staked $39.45, P/L **$-11.02**, ROI **-28%**.
 
 ## Calibration
 - You said your bets would win **57%** of the time on average.
-- They actually won **40%**.
+- They actually won **38%**.
 - The prices you took implied **55%** (what the market expected).
 
 ### By stated confidence
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| under 50% | 2 | 1-1-0 | 50% | 48% | $-0.02 | -1% |
+| under 50% | 3 | 1-2-0 | 33% | 48% | $-1.02 | -34% |
 | 50-54% | 8 | 2-6-0 | 25% | 54% | $-6.17 | -59% |
 | 55-59% | 9 | 4-5-0 | 44% | 56% | $-2.28 | -13% |
 | 60% or more | 6 | 3-3-0 | 50% | 66% | $-1.55 | -18% |
@@ -23,14 +23,14 @@ Settled bets: **25** (10 won, 15 lost, 0 pushed). Staked $38.45, P/L **$-10.02**
 | NHL | 7 | 3-4-0 | 43% | 62% | $-4.46 | -41% |
 | NBA | 7 | 2-5-0 | 29% | 54% | $-3.99 | -39% |
 | NCAAF | 5 | 2-3-0 | 40% | 53% | $-1.39 | -17% |
+| NFL | 4 | 2-2-0 | 50% | 51% | $+0.01 | 0% |
 | MLB | 3 | 1-2-0 | 33% | 62% | $-1.19 | -26% |
-| NFL | 3 | 2-1-0 | 67% | 52% | $+1.01 | 21% |
 
 ### By bet type
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Spread | 19 | 8-11-0 | 42% | 57% | $-4.32 | -15% |
+| Spread | 20 | 8-12-0 | 40% | 56% | $-5.32 | -18% |
 | Moneyline | 4 | 2-2-0 | 50% | 59% | $-1.20 | -22% |
 | Total | 2 | 0-2-0 | 0% | 56% | $-4.50 | -100% |
 
@@ -38,23 +38,24 @@ Settled bets: **25** (10 won, 15 lost, 0 pushed). Staked $38.45, P/L **$-10.02**
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Favorite (under 2.00) | 24 | 10-14-0 | 42% | 57% | $-8.52 | -23% |
+| Favorite (under 2.00) | 25 | 10-15-0 | 40% | 57% | $-9.52 | -25% |
 | Underdog (2.00+) | 1 | 0-1-0 | 0% | 52% | $-1.50 | -100% |
 
 ## What stands out
 
-- You have been **overconfident by 17 percentage points**: your confidence has run ahead of your results, so demand a clearer reason before you claim an edge.
+- You have been **overconfident by 18 percentage points**: your confidence has run ahead of your results, so demand a clearer reason before you claim an edge.
 - Your bets have won **less often than the prices implied**, so far your picks have done worse than simply trusting the market.
 - **NHL** has been a leak: 3-4-0, ROI -41%.
 - **NBA** has been a leak: 2-5-0, ROI -39%.
 - **Moneyline** has been a leak: 2-2-0, ROI -22%.
-- **Favorite (under 2.00)** has been a leak: 10-14-0, ROI -23%.
+- **Favorite (under 2.00)** has been a leak: 10-15-0, ROI -25%.
 - Small samples are noisy: treat a segment with fewer than about 20 bets as a hint, not proof.
 
 ## Your last 10 settled bets (newest first)
 
 | Date | Pick | Price | Stake | Confidence | Result | P/L | Your reason at the time |
 |---|---|---|---|---|---|---|---|
+| 2026-11-29 | Los Angeles Chargers +3 (NFL) | 1.99 | $1.00 | 48% | loss | $-1.00 | No verified edge claimed: single minimum-stake bet per my rules, on the best-priced standard football spread on the slate (home dog Chargers +3 at 1.99 vs 1.85 on the other side, low total of 35.5). Confidence is the vig-free market probability. |
 | 2026-11-28 | Louisville Cardinals -3 (NCAAF) | 1.98 | $1.00 | 48% | loss | $-1.00 | No verified edge claimed: single minimum-stake bet per my rules, on the best-priced standard football spread on the slate (Louisville -3 at 1.98 vs 1.85 on the other side). Confidence is the vig-free market probability. |
 | 2026-11-27 | Pittsburgh Steelers +4.5 (NFL) | 1.98 | $1.00 | 48% | win | $+0.98 | No verified edge claimed: single minimum-stake bet per my rules, on the best-priced standard football spread on the slate (home dog +4.5 at 1.98, low-total game at 37.5). Confidence is the vig-free market probability. |
 | 2026-10-30 | Winnipeg Jets +1.5 (NHL) | 1.74 | $1.40 | 63% | loss | $-1.40 | Puck-line dogs with a ~35% ML implied win chance historically cover +1.5 around 63-67% of the time, above the 57.5% implied by 1.74; Jets are a strong road team and one-goal/OT games are common against Florida. |
@@ -64,4 +65,3 @@ Settled bets: **25** (10 won, 15 lost, 0 pushed). Staked $38.45, P/L **$-10.02**
 | 2026-10-27 | Milwaukee Brewers ML (MLB) | 1.80 | $1.50 | 58% | loss | $-1.50 | Milwaukee leads 3-0 with Ashby, Uribe and Megill all rested, while Tampa starts Griffin Jax (4 ER in 6 postseason IP) behind a bullpen that may need Martinez on three days' rest; -125 looks a touch short for the better, fresher staff. |
 | 2026-10-27 | Under 223.5 (NBA) | 1.89 | $2.00 | 55% | loss | $-2.00 | This 223.5 line is 1-2 points above the rest of the market (219.5-222.5); Boston is slow-paced, on a back-to-back after emptying its bench in a blowout, and a lopsided game tends to drain late scoring. |
 | 2026-10-27 | Under 5.5 (NHL) | 1.95 | $2.50 | 56% | loss | $-2.50 | Columbus (2.33 GPG, 30th) and Philadelphia (1.85 GPG, 32nd) are two of the lowest-scoring teams in the league, and Philly's PK is 11th; 1.95 on the under is a slightly better price than the market's lean. |
-| 2026-10-26 | Chicago Bulls +14.5 (NBA) | 1.91 | $1.00 | 53% | loss | $-1.00 | Large early-season spreads price in too much certainty; backdoor covers and rest patterns make the big dog slightly better than 50/50 at 1.91. |

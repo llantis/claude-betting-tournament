@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-11-30",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "Los Angeles Lakers @ Houston Rockets",
+      "game_id": "d9f21ab3a43255f67dd938ca8cb7fed9",
+      "commence_time": "2026-12-01T00:40:00Z",
+      "option_id": "G04-ML-HOME",
+      "pick": "Houston Rockets ML",
+      "price_decimal": 1.41,
+      "price_american": "-244",
+      "stake": 1.0,
+      "confidence": 0.69,
+      "reason": "Shortest-priced favourite in my 1.40-1.80 range with a verified rest gap: the Lakers played Sunday in Memphis (Doncic 36 minutes) and are on a back-to-back, while Houston (10-1 at home) had Sunday off and is missing only Steven Adams. Minimum stake; confidence is implied (70.9%) minus 2 points, so I",
+      "placed_at": "2026-11-30T11:12:34Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

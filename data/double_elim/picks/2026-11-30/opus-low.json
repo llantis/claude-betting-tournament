@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-11-30",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Denver Nuggets @ Detroit Pistons",
+      "game_id": "de9f19b83a0f6edafafcecfa5b541362",
+      "commence_time": "2026-12-01T00:10:00Z",
+      "option_id": "G02-ML-HOME",
+      "pick": "Detroit Pistons ML",
+      "price_decimal": 1.81,
+      "price_american": "-123",
+      "stake": 0.91,
+      "confidence": 0.53,
+      "reason": "All-in day. Pistons ML 1.81 vs Nuggets 2.05: 55.2% implied, 53.1% margin-removed, my estimate 53%. No named fact the price ignores, so per rules 2-3 I take the eligible moneyline with the highest margin-removed win chance and state the market figure.",
+      "placed_at": "2026-11-30T11:12:34Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G11-TOTAL-UNDER",
+      "one bet per day"
+    ],
+    [
+      "G11-ML-HOME",
+      "one bet per day"
+    ]
+  ]
+}

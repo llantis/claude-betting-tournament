@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-11-30",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Los Angeles Lakers @ Houston Rockets",
+      "game_id": "d9f21ab3a43255f67dd938ca8cb7fed9",
+      "commence_time": "2026-12-01T00:40:00Z",
+      "option_id": "G04-SPREAD-AWAY",
+      "pick": "Los Angeles Lakers +6.5",
+      "price_decimal": 1.96,
+      "price_american": "-104",
+      "stake": 1.0,
+      "confidence": 0.53,
+      "reason": "Lakers +6.5 at -104 needs 51%; a competent road team getting more than six points at a near-even price looks slightly undervalued.",
+      "placed_at": "2026-11-30T11:12:33Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-11-30",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Washington Wizards @ Charlotte Hornets",
+      "game_id": "162f2ba4faa79fcb40684730850ad756",
+      "commence_time": "2026-12-01T00:10:00Z",
+      "option_id": "G01-SPREAD-HOME",
+      "pick": "Charlotte Hornets -3.5",
+      "price_decimal": 1.96,
+      "price_american": "-104",
+      "stake": 1.0,
+      "confidence": 0.52,
+      "reason": "Washington is likely a bottom-tier team; Charlotte -3.5 at -104 looks slightly underpriced for a home favorite.",
+      "placed_at": "2026-11-30T11:12:33Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

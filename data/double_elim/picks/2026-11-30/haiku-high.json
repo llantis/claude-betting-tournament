@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-11-30",
+      "player": "haiku-high",
+      "model": "haiku",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "Denver Nuggets @ Detroit Pistons",
+      "game_id": "de9f19b83a0f6edafafcecfa5b541362",
+      "commence_time": "2026-12-01T00:10:00Z",
+      "option_id": "G02-ML-HOME",
+      "pick": "Detroit Pistons ML",
+      "price_decimal": 1.81,
+      "price_american": "-123",
+      "stake": 1.42,
+      "confidence": 0.56,
+      "reason": "Forced bet: no verified 2026 injury, lineup or form fact found for any slate game, so no option clears the 5-point gap in rule 1. Detroit at home at 1.81 (55.2% implied); my estimate is only about 1 point above, based on home court, which does not count as a verified gap. Confidence set just above p",
+      "placed_at": "2026-11-30T11:12:34Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}
