@@ -1,11 +1,11 @@
 # Report card: haiku-high (double_elim)
 
-Settled bets: **8** (3 won, 5 lost, 0 pushed). Staked $10.07, P/L **$-3.17**, ROI **-31%**.
+Settled bets: **9** (4 won, 5 lost, 0 pushed). Staked $11.49, P/L **$-2.02**, ROI **-18%**.
 
 ## Calibration
-- You said your bets would win **49%** of the time on average.
-- They actually won **38%**.
-- The prices you took implied **48%** (what the market expected).
+- You said your bets would win **50%** of the time on average.
+- They actually won **44%**.
+- The prices you took implied **49%** (what the market expected).
 
 ### By stated confidence
 
@@ -13,42 +13,43 @@ Settled bets: **8** (3 won, 5 lost, 0 pushed). Staked $10.07, P/L **$-3.17**, RO
 |---|---|---|---|---|---|---|
 | under 50% | 4 | 1-3-0 | 25% | 44% | $-2.90 | -58% |
 | 50-54% | 2 | 1-1-0 | 50% | 54% | $+0.26 | 10% |
-| 55-59% | 2 | 1-1-0 | 50% | 56% | $-0.53 | -22% |
+| 55-59% | 3 | 2-1-0 | 67% | 56% | $+0.62 | 16% |
 
 ### By league
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| NBA | 4 | 1-3-0 | 25% | 53% | $-3.10 | -62% |
+| NBA | 5 | 2-3-0 | 40% | 54% | $-1.95 | -30% |
 | NHL | 4 | 2-2-0 | 50% | 46% | $-0.07 | -1% |
 
 ### By bet type
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Moneyline | 6 | 1-5-0 | 17% | 47% | $-5.36 | -71% |
+| Moneyline | 7 | 2-5-0 | 29% | 49% | $-4.21 | -47% |
 | Spread | 2 | 2-0-0 | 100% | 55% | $+2.19 | 85% |
 
 ### Favorites vs underdogs
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Favorite (under 2.00) | 4 | 2-2-0 | 50% | 55% | $-0.27 | -5% |
+| Favorite (under 2.00) | 5 | 3-2-0 | 60% | 55% | $+0.88 | 14% |
 | Underdog (2.00+) | 4 | 1-3-0 | 25% | 44% | $-2.90 | -58% |
 
 ## What stands out
 
-- You have been **overconfident by 12 percentage points**: your confidence has run ahead of your results, so demand a clearer reason before you claim an edge.
+- You have been **overconfident by 6 percentage points**: your confidence has run ahead of your results, so demand a clearer reason before you claim an edge.
 - Your bets have won **less often than the prices implied**, so far your picks have done worse than simply trusting the market.
-- **NBA** has been a leak: 1-3-0, ROI -62%.
-- **Moneyline** has been a leak: 1-5-0, ROI -71%.
+- **NBA** has been a leak: 2-3-0, ROI -30%.
+- **Moneyline** has been a leak: 2-5-0, ROI -47%.
 - **Underdog (2.00+)** has been a leak: 1-3-0, ROI -58%.
 - Small samples are noisy: treat a segment with fewer than about 20 bets as a hint, not proof.
 
-## Your last 8 settled bets (newest first)
+## Your last 9 settled bets (newest first)
 
 | Date | Pick | Price | Stake | Confidence | Result | P/L | Your reason at the time |
 |---|---|---|---|---|---|---|---|
+| 2026-11-30 | Detroit Pistons ML (NBA) | 1.81 | $1.42 | 56% | win | $+1.15 | Forced bet: no verified 2026 injury, lineup or form fact found for any slate game, so no option clears the 5-point gap in rule 1. Detroit at home at 1.81 (55.2% implied); my estimate is only about 1 point above, based on home court, which does not count as a verified gap. Confidence set just above p |
 | 2026-11-29 | Chicago Blackhawks +1.5 (NHL) | 1.80 | $1.57 | 54% | win | $+1.26 | Blackhawks +1.5 at 1.80 (implied 55.6%). Verified: Bedard out since Nov 17 2026 (AP, Nov 18) and Chicago was 6-13-2 and last, but Minnesota is on its best start in franchise history (MPR, Nov 19), so my estimate is about 54%. No option clears rules 1 or 2 here, so this is a forced bet with no positi |
 | 2026-11-28 | Indiana Pacers ML (NBA) | 2.20 | $1.57 | 46% | loss | $-1.57 | No verified edge found: searches returned no injury or lineup news for Nov 28 2026 games (only 2025 and March 2026 articles), so this is a no-edge forced bet at about implied probability (2.20 = 45.5%). Confidence is only about 0.5 points over the price, which breaks lesson rule 1 (5-point gap) and  |
 | 2026-11-27 | Winnipeg Jets ML (NHL) | 2.14 | $1.00 | 48% | win | $+1.14 | Winnipeg at NY Islanders, moneyline at 2.14 (implied 46.7%). Verified fact: Jets D Dylan DeMelo, about 19 minutes a night, is out 4-6 weeks with a lower-body injury from Nov 13 (TSN, Nov 19). Gap is only about 1 point and the injury is probably priced in, so confidence stays near implied. Below my u |

@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-01",
+      "player": "opus-max",
+      "model": "opus",
+      "effort": "max",
+      "sport": "basketball_nba",
+      "matchup": "Toronto Raptors @ Houston Rockets",
+      "game_id": "53f52d3ce935c2d20ea97b9fa1ee197d",
+      "commence_time": "2026-12-02T01:40:00Z",
+      "option_id": "G05-SPREAD-HOME",
+      "pick": "Houston Rockets -5.5",
+      "price_decimal": 1.89,
+      "price_american": "-112",
+      "stake": 1.0,
+      "confidence": 0.55,
+      "reason": "Houston (16-5, +9.6 MOV, 11-1 home) faces a Toronto team missing Kawhi Leonard and RJ Barrett; the line fell from -7.5 to -5.5 on back-to-back fears but has since moved back toward HOU (-6.5 at several books, DK -5.5 now -120), and ESPN BPI has HOU at 77% (about a 9-point spread).",
+      "placed_at": "2026-12-01T11:09:23Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-01",
+      "player": "opus-max",
+      "model": "opus",
+      "effort": "max",
+      "sport": "basketball_nba",
+      "matchup": "Minnesota Timberwolves @ Portland Trail Blazers",
+      "game_id": "88fb69b40d4a7179985fb13ef4952d2e",
+      "commence_time": "2026-12-02T04:10:00Z",
+      "option_id": "G08-SPREAD-AWAY",
+      "pick": "Minnesota Timberwolves +2.5",
+      "price_decimal": 1.95,
+      "price_american": "-105",
+      "stake": 1.0,
+      "confidence": 0.52,
+      "reason": "Minnesota has the better net rating (+9.8 vs +6.9) and beat Portland twice in November, while Portland is without Lillard and Avdija is at risk of sitting; the market has been moving toward MIN (POR -3.5 to -2.5/-1.5) and BPI makes it about POR -1.5, so +2.5 at -105 is a small edge.",
+      "placed_at": "2026-12-01T11:09:23Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

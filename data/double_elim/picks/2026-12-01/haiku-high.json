@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-01",
+      "player": "haiku-high",
+      "model": "haiku",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Colorado Avalanche @ Boston Bruins",
+      "game_id": "24951cb0c4ce9bbd312763a6c8752afe",
+      "commence_time": "2026-12-02T01:10:00Z",
+      "option_id": "G13-ML-HOME",
+      "pick": "Boston Bruins ML",
+      "price_decimal": 1.98,
+      "price_american": "-102",
+      "stake": 1.99,
+      "confidence": 0.51,
+      "reason": "Forced bet: no verified 2026 injury, lineup or form fact found for any slate game, so no option clears rule 1's 5-point gap. Boston ML at 1.98 (50.5% implied); my estimate is about 51%, roughly half a point over the price. Chosen as a favorite-side price because underdogs and moneylines have lost in",
+      "placed_at": "2026-12-01T11:09:24Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

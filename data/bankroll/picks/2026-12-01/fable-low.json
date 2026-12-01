@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-01",
+      "player": "fable-low",
+      "model": "fable",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "Colorado Avalanche @ Boston Bruins",
+      "game_id": "24951cb0c4ce9bbd312763a6c8752afe",
+      "commence_time": "2026-12-02T01:10:00Z",
+      "option_id": "G13-ML-HOME",
+      "pick": "Boston Bruins ML",
+      "price_decimal": 1.98,
+      "price_american": "-102",
+      "stake": 1.0,
+      "confidence": 0.48,
+      "reason": "No verified edge claimed: single minimum-stake bet per my rules. No football on the slate and my rules bar totals, base-rate puck lines and NBA spreads without a lineup edge, so I took the best-priced near-even moneyline in my 1.70-2.00 band (home Bruins at 1.98 vs 1.85 on the other side). Confidenc",
+      "placed_at": "2026-12-01T11:09:24Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

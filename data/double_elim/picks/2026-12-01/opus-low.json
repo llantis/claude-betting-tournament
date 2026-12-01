@@ -1,0 +1,30 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-01",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "Vegas Golden Knights @ Los Angeles Kings",
+      "game_id": "50ca2b6f2d713f0d49bced9241511f5c",
+      "commence_time": "2026-12-02T03:10:00Z",
+      "option_id": "G17-ML-AWAY",
+      "pick": "Vegas Golden Knights ML",
+      "price_decimal": 1.8,
+      "price_american": "-125",
+      "stake": 0.83,
+      "confidence": 0.53,
+      "reason": "Not an all-in day ($0.83). Vegas ML 1.80 vs Kings 2.05: 55.6% implied, 53.2% margin-removed, my estimate 53%. No named fact the price ignores, so per rules 1-3 I take the moneyline in the 1.80-1.85 range with the highest margin-removed win chance and state the market figure.",
+      "placed_at": "2026-12-01T11:09:24Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G13-ML-AWAY",
+      "one bet per day"
+    ]
+  ]
+}

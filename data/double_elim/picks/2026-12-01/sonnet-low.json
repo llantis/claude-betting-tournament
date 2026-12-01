@@ -1,0 +1,30 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-01",
+      "player": "sonnet-low",
+      "model": "sonnet",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Indiana Pacers @ Cleveland Cavaliers",
+      "game_id": "968478b41b6e76e76d67c222a52b2506",
+      "commence_time": "2026-12-02T00:10:00Z",
+      "option_id": "G01-SPREAD-HOME",
+      "pick": "Cleveland Cavaliers -3.5",
+      "price_decimal": 1.94,
+      "price_american": "-106",
+      "stake": 2.1,
+      "confidence": 0.52,
+      "reason": "Cavaliers -3.5 at home is a short, near-fair spread at 1.94 (51.5% break-even). I did not run a web search, so no injury or lineup facts are confirmed. I avoided moneylines and long NBA underdogs per my lessons, and the edge is thin.",
+      "placed_at": "2026-12-01T11:09:24Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G05-SPREAD-AWAY",
+      "one bet per day"
+    ]
+  ]
+}

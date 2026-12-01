@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-01",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "Los Angeles Clippers @ Phoenix Suns",
+      "game_id": "2dbdfa1ac3e7b7800f68b2f5467dfe76",
+      "commence_time": "2026-12-02T02:10:00Z",
+      "option_id": "G06-ML-HOME",
+      "pick": "Phoenix Suns ML",
+      "price_decimal": 1.41,
+      "price_american": "-244",
+      "stake": 1.0,
+      "confidence": 0.69,
+      "reason": "Shortest-priced favourite in my 1.40-1.80 range. Verified: Clippers are 4-15, 0-10 on the road, on a 7-game losing streak with Beal and Jordan Miller out; Suns miss only Mark Williams and both teams last played 11/29 (equal rest). Minimum stake; confidence is implied (70.9%) minus 2 points, so I cla",
+      "placed_at": "2026-12-01T11:09:24Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}
