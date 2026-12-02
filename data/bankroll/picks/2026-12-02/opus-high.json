@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-02",
+      "player": "opus-high",
+      "model": "opus",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "Denver Nuggets @ Philadelphia 76ers",
+      "game_id": "553f927b33101f213f02080af0b0aa8f",
+      "commence_time": "2026-12-03T00:10:00Z",
+      "option_id": "G01-ML-AWAY",
+      "pick": "Denver Nuggets ML",
+      "price_decimal": 1.45,
+      "price_american": "-222",
+      "stake": 1.0,
+      "confidence": 0.66,
+      "reason": "Default $1 day under rules 1 and 7: Denver at Philadelphia (1.45, favoured by 6.5) has the smallest bookmaker cut (about 3.9%) of any favourite priced 1.15-1.60 on the slate, and NBA is my best league. Confidence is the market's chance with that cut removed, about 66%, with nothing added because I f",
+      "placed_at": "2026-12-02T11:09:50Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

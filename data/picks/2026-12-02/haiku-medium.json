@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-02",
+      "player": "haiku-medium",
+      "model": "haiku",
+      "effort": "medium",
+      "sport": "icehockey_nhl",
+      "matchup": "Pittsburgh Penguins @ St Louis Blues",
+      "game_id": "8a7c76b3c978cbf6c99ae29602b9aae8",
+      "commence_time": "2026-12-03T01:10:00Z",
+      "option_id": "G13-SPREAD-AWAY",
+      "pick": "Pittsburgh Penguins +1.5",
+      "price_decimal": 1.46,
+      "price_american": "-217",
+      "stake": 1.0,
+      "confidence": 0.7,
+      "reason": "Pittsburgh +1.5 at 1.46 (break-even about 0.685). Their +114 moneyline implies about 47%, and adding the chance of losing by exactly one goal puts the cover near 0.70. Thin edge, no injury or form research done.",
+      "placed_at": "2026-12-02T11:09:50Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-02",
+      "player": "haiku-medium",
+      "model": "haiku",
+      "effort": "medium",
+      "sport": "icehockey_nhl",
+      "matchup": "Winnipeg Jets @ Utah Mammoth",
+      "game_id": "acc75cbc94e4d331aecc8fbaef409406",
+      "commence_time": "2026-12-03T02:40:00Z",
+      "option_id": "G14-SPREAD-AWAY",
+      "pick": "Winnipeg Jets +1.5",
+      "price_decimal": 1.44,
+      "price_american": "-227",
+      "stake": 1.0,
+      "confidence": 0.7,
+      "reason": "Winnipeg +1.5 at 1.44 (break-even about 0.694). Their +110 moneyline implies about 48%, and adding the chance of losing by exactly one goal puts the cover near 0.70. Marginal edge, no research done.",
+      "placed_at": "2026-12-02T11:09:50Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

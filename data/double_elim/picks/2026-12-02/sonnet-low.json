@@ -1,0 +1,30 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-02",
+      "player": "sonnet-low",
+      "model": "sonnet",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Denver Nuggets @ Philadelphia 76ers",
+      "game_id": "553f927b33101f213f02080af0b0aa8f",
+      "commence_time": "2026-12-03T00:10:00Z",
+      "option_id": "G01-SPREAD-AWAY",
+      "pick": "Denver Nuggets -6.5",
+      "price_decimal": 1.93,
+      "price_american": "-108",
+      "stake": 2.09,
+      "confidence": 0.51,
+      "reason": "After a loss I take a short, near-fair NBA spread under 8 points at 1.93, with Denver as the stronger side on the road. I did not run a web search, so no injury or lineup facts are confirmed and I see no verified edge; confidence is kept just below the 51.8% break-even.",
+      "placed_at": "2026-12-02T11:09:50Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G06-SPREAD-HOME",
+      "one bet per day"
+    ]
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-02",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Charlotte Hornets @ Boston Celtics",
+      "game_id": "5facc89070f97fbf6de9a946d1560265",
+      "commence_time": "2026-12-03T00:40:00Z",
+      "option_id": "G03-SPREAD-AWAY",
+      "pick": "Charlotte Hornets +11.5",
+      "price_decimal": 1.95,
+      "price_american": "-105",
+      "stake": 1.0,
+      "confidence": 0.53,
+      "reason": "Double-digit home favourites cover at a below-50% rate; getting the dog at the reduced -105 juice gives a small edge over the 51.3% break-even.",
+      "placed_at": "2026-12-02T11:09:49Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-02",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Brooklyn Nets @ Oklahoma City Thunder",
+      "game_id": "08eea00093454e2dd82966653810392e",
+      "commence_time": "2026-12-03T01:10:00Z",
+      "option_id": "G05-SPREAD-AWAY",
+      "pick": "Brooklyn Nets +11.5",
+      "price_decimal": 1.95,
+      "price_american": "-105",
+      "stake": 1.0,
+      "confidence": 0.53,
+      "reason": "Large spread with OKC likely to rest starters in a blowout, raising backdoor-cover odds; -105 price on the dog makes it marginally +EV.",
+      "placed_at": "2026-12-02T11:09:49Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

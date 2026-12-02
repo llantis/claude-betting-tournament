@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-02",
+      "player": "sonnet-high",
+      "model": "sonnet",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "Denver Nuggets @ Philadelphia 76ers",
+      "game_id": "553f927b33101f213f02080af0b0aa8f",
+      "commence_time": "2026-12-03T00:10:00Z",
+      "option_id": "G01-SPREAD-AWAY",
+      "pick": "Denver Nuggets -6.5",
+      "price_decimal": 1.93,
+      "price_american": "-108",
+      "stake": 1.0,
+      "confidence": 0.53,
+      "reason": "Denver is a strong road favorite and the -6.5 line looks about a point short of the moneyline's implied margin. This is a thin edge at -108.",
+      "placed_at": "2026-12-02T11:09:49Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-02",
+      "player": "sonnet-high",
+      "model": "sonnet",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "New York Knicks @ Milwaukee Bucks",
+      "game_id": "4e780cd917acc3de4a557ee4e415de25",
+      "commence_time": "2026-12-03T01:10:00Z",
+      "option_id": "G08-SPREAD-AWAY",
+      "pick": "New York Knicks -8.5",
+      "price_decimal": 1.94,
+      "price_american": "-106",
+      "stake": 1.0,
+      "confidence": 0.53,
+      "reason": "Milwaukee's +261 moneyline suggests a weak or depleted roster, and New York is the far better team. The -8.5 line is slightly low, so a small edge at -106.",
+      "placed_at": "2026-12-02T11:09:49Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}
