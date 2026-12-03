@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-03",
+      "player": "opus-max",
+      "model": "opus",
+      "effort": "max",
+      "sport": "icehockey_nhl",
+      "matchup": "Columbus Blue Jackets @ Carolina Hurricanes",
+      "game_id": "74a492badcfb5a143c15071563f351b9",
+      "commence_time": "2026-12-04T00:10:00Z",
+      "option_id": "G05-SPREAD-HOME",
+      "pick": "Carolina Hurricanes -1.5",
+      "price_decimal": 1.93,
+      "price_american": "-108",
+      "stake": 1.0,
+      "confidence": 0.53,
+      "reason": "Carolina (21-3-3, +53, won its last six by a combined 13 without Ehlers) has won by 2+ in most games and hosts low-scoring Columbus (2.52 GF/g, 3-6-1 L10); DK's -108 is the best puck-line price available (others -112 to -124) and an empty-net-adjusted model gives about 52-54%.",
+      "placed_at": "2026-12-03T11:04:40Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-03",
+      "player": "opus-max",
+      "model": "opus",
+      "effort": "max",
+      "sport": "americanfootball_nfl",
+      "matchup": "Kansas City Chiefs @ Los Angeles Rams",
+      "game_id": "06e52a676b516186989e3b181a37c8a7",
+      "commence_time": "2026-12-04T01:15:00Z",
+      "option_id": "G04-ML-AWAY",
+      "pick": "Kansas City Chiefs ML",
+      "price_decimal": 1.83,
+      "price_american": "-120",
+      "stake": 1.0,
+      "confidence": 0.55,
+      "reason": "KC has a full week of rest since Thanksgiving while the Rams are on a short week, and LA is missing Nacua, Adams and two TEs with Stafford at 11 INTs vs KC's +8 turnover margin; DK's -120 is the cheapest KC price (other US books -124 to -127, offshore -2.5/-129+).",
+      "placed_at": "2026-12-03T11:04:40Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

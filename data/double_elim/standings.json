@@ -10,14 +10,14 @@
     "out_date": "2026-11-28"
   },
   "opus-low": {
-    "bankroll": 0.82,
-    "riding": 0.82,
+    "bankroll": 0.0,
+    "riding": 0.0,
     "last": "loss",
-    "next_stake": 0.82,
+    "next_stake": 0.0,
     "peak": 2.0,
-    "settled_bets": 5,
-    "out": false,
-    "out_date": null
+    "settled_bets": 6,
+    "out": true,
+    "out_date": "2026-12-02"
   },
   "sonnet-high": {
     "bankroll": 0.0,
@@ -30,22 +30,22 @@
     "out_date": "2026-11-28"
   },
   "sonnet-low": {
-    "bankroll": 2.09,
-    "riding": 2.09,
+    "bankroll": 0.0,
+    "riding": 0.0,
     "last": "loss",
-    "next_stake": 2.09,
+    "next_stake": 0.0,
     "peak": 4.19,
-    "settled_bets": 5,
-    "out": false,
-    "out_date": null
+    "settled_bets": 6,
+    "out": true,
+    "out_date": "2026-12-02"
   },
   "haiku-high": {
-    "bankroll": 1.99,
-    "riding": 1.99,
-    "last": "loss",
-    "next_stake": 1.99,
+    "bankroll": 3.88,
+    "riding": 1.94,
+    "last": "win",
+    "next_stake": 1.94,
     "peak": 3.98,
-    "settled_bets": 5,
+    "settled_bets": 6,
     "out": false,
     "out_date": null
   },

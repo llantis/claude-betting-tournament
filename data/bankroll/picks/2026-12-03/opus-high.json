@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-03",
+      "player": "opus-high",
+      "model": "opus",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "Utah Jazz @ Portland Trail Blazers",
+      "game_id": "c2d0bca6e7481862bbe33b6af92850ed",
+      "commence_time": "2026-12-04T03:10:00Z",
+      "option_id": "G03-ML-HOME",
+      "pick": "Portland Trail Blazers ML",
+      "price_decimal": 1.25,
+      "price_american": "-400",
+      "stake": 1.0,
+      "confidence": 0.77,
+      "reason": "Default $1 day under rules 1 and 7: Portland at home against Utah (1.25) has the smallest bookmaker cut (about 3.9%) of any favourite priced 1.15-1.60, and NBA is my best league. Confidence is the market's chance with the cut removed, about 77%, with nothing added because I found no new injury or li",
+      "placed_at": "2026-12-03T11:04:40Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

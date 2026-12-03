@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-03",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "Washington Capitals @ Edmonton Oilers",
+      "game_id": "dd28115fbbeed2d203efbb2758f54bbe",
+      "commence_time": "2026-12-04T01:10:00Z",
+      "option_id": "G13-ML-HOME",
+      "pick": "Edmonton Oilers ML",
+      "price_decimal": 1.85,
+      "price_american": "-118",
+      "stake": 1.0,
+      "confidence": 0.56,
+      "reason": "Edmonton at home is priced near a coin flip (54% implied); their home strength and elite top line make them slightly better than that against Washington.",
+      "placed_at": "2026-12-03T11:04:40Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-03",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "Columbus Blue Jackets @ Carolina Hurricanes",
+      "game_id": "74a492badcfb5a143c15071563f351b9",
+      "commence_time": "2026-12-04T00:10:00Z",
+      "option_id": "G05-ML-HOME",
+      "pick": "Carolina Hurricanes ML",
+      "price_decimal": 1.32,
+      "price_american": "-312",
+      "stake": 1.0,
+      "confidence": 0.77,
+      "reason": "Carolina's shot-share dominance at home against a weaker Columbus side justifies slightly more than the 75.8% implied.",
+      "placed_at": "2026-12-03T11:04:40Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

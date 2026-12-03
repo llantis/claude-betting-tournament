@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-03",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Chicago Blackhawks @ Nashville Predators",
+      "game_id": "3c9c12dd09fa11bfd64e53f0d52dcb58",
+      "commence_time": "2026-12-04T01:10:00Z",
+      "option_id": "G12-ML-HOME",
+      "pick": "Nashville Predators ML",
+      "price_decimal": 1.46,
+      "price_american": "-217",
+      "stake": 1.0,
+      "confidence": 0.66,
+      "reason": "Shortest-priced favourite in my 1.40-1.80 range. Verified: Nashville 14-7-6 (+3 GD) hosts 12-14-2 Chicago (-27 GD, 4-8-1 away) who list Bedard, Kane and Byram on IR; Saros (.913) is listed against Knight (.896), and both teams last played 11/30 so there is no rest gap. Minimum stake; confidence is i",
+      "placed_at": "2026-12-03T11:04:40Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}
