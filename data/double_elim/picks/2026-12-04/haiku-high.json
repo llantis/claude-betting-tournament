@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-04",
+      "player": "haiku-high",
+      "model": "haiku",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "Philadelphia 76ers @ Atlanta Hawks",
+      "game_id": "9a5909940102f54ed4492ad19236373b",
+      "commence_time": "2026-12-05T00:10:00Z",
+      "option_id": "G01-ML-HOME",
+      "pick": "Atlanta Hawks ML",
+      "price_decimal": 1.99,
+      "price_american": "-101",
+      "stake": 1.94,
+      "confidence": 0.55,
+      "reason": "Hawks ML at 1.99 (50.3% implied) vs my estimate of 55%, a 4.7-point gap just under rule 1's 5-point bar. Verified only as stale Nov 19 and Nov 24 2026 facts: 76ers Maxey (foot), Brown (hamstring) and Embiid (illness); no Dec 4 injury report found, and home court is not counted.",
+      "placed_at": "2026-12-04T11:10:10Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

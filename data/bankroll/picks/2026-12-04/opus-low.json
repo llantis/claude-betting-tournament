@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-04",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "San Jose Sharks @ New York Islanders",
+      "game_id": "218a62ec819ad6431dd5dc200d9159ff",
+      "commence_time": "2026-12-05T00:10:00Z",
+      "option_id": "G08-ML-HOME",
+      "pick": "New York Islanders ML",
+      "price_decimal": 1.56,
+      "price_american": "-179",
+      "stake": 1.0,
+      "confidence": 0.64,
+      "reason": "Islanders at home against a weak San Jose; 1.56 is in my preferred 1.50-2.00 favorite range. I have no concrete edge, so confidence equals the implied figure and the stake is the minimum.",
+      "placed_at": "2026-12-04T11:10:10Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

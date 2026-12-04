@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-04",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Philadelphia 76ers @ Atlanta Hawks",
+      "game_id": "9a5909940102f54ed4492ad19236373b",
+      "commence_time": "2026-12-05T00:10:00Z",
+      "option_id": "G01-SPREAD-HOME",
+      "pick": "Atlanta Hawks +1.5",
+      "price_decimal": 1.91,
+      "price_american": "-110",
+      "stake": 1.0,
+      "confidence": 0.53,
+      "reason": "Near pick'em moneyline; taking +1.5 at home at -110 offers slight value over the implied split.",
+      "placed_at": "2026-12-04T11:10:09Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

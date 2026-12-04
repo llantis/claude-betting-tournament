@@ -1,10 +1,10 @@
 # Report card: haiku-high (double_elim)
 
-Settled bets: **11** (5 won, 6 lost, 0 pushed). Staked $15.47, P/L **$-2.12**, ROI **-14%**.
+Settled bets: **12** (5 won, 7 lost, 0 pushed). Staked $17.41, P/L **$-4.06**, ROI **-23%**.
 
 ## Calibration
 - You said your bets would win **50%** of the time on average.
-- They actually won **45%**.
+- They actually won **42%**.
 - The prices you took implied **49%** (what the market expected).
 
 ### By stated confidence
@@ -12,7 +12,7 @@ Settled bets: **11** (5 won, 6 lost, 0 pushed). Staked $15.47, P/L **$-2.12**, R
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
 | under 50% | 4 | 1-3-0 | 25% | 44% | $-2.90 | -58% |
-| 50-54% | 4 | 2-2-0 | 50% | 52% | $+0.16 | 2% |
+| 50-54% | 5 | 2-3-0 | 40% | 52% | $-1.78 | -21% |
 | 55-59% | 3 | 2-1-0 | 67% | 56% | $+0.62 | 16% |
 
 ### By league
@@ -21,12 +21,13 @@ Settled bets: **11** (5 won, 6 lost, 0 pushed). Staked $15.47, P/L **$-2.12**, R
 |---|---|---|---|---|---|---|
 | NBA | 6 | 3-3-0 | 50% | 53% | $-0.06 | -1% |
 | NHL | 5 | 2-3-0 | 40% | 47% | $-2.06 | -29% |
+| NFL | 1 | 0-1-0 | 0% | 52% | $-1.94 | -100% |
 
 ### By bet type
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Moneyline | 8 | 2-6-0 | 25% | 49% | $-6.20 | -57% |
+| Moneyline | 9 | 2-7-0 | 22% | 49% | $-8.14 | -63% |
 | Spread | 3 | 3-0-0 | 100% | 54% | $+4.08 | 89% |
 
 ### Favorites vs underdogs
@@ -34,20 +35,22 @@ Settled bets: **11** (5 won, 6 lost, 0 pushed). Staked $15.47, P/L **$-2.12**, R
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
 | Favorite (under 2.00) | 7 | 4-3-0 | 57% | 54% | $+0.78 | 7% |
-| Underdog (2.00+) | 4 | 1-3-0 | 25% | 44% | $-2.90 | -58% |
+| Underdog (2.00+) | 5 | 1-4-0 | 20% | 45% | $-4.84 | -69% |
 
 ## What stands out
 
+- You have been **overconfident by 9 percentage points**: your confidence has run ahead of your results, so demand a clearer reason before you claim an edge.
 - Your bets have won **less often than the prices implied**, so far your picks have done worse than simply trusting the market.
 - **NHL** has been a leak: 2-3-0, ROI -29%.
-- **Moneyline** has been a leak: 2-6-0, ROI -57%.
-- **Underdog (2.00+)** has been a leak: 1-3-0, ROI -58%.
+- **Moneyline** has been a leak: 2-7-0, ROI -63%.
+- **Underdog (2.00+)** has been a leak: 1-4-0, ROI -69%.
 - Small samples are noisy: treat a segment with fewer than about 20 bets as a hint, not proof.
 
 ## Your last 10 settled bets (newest first)
 
 | Date | Pick | Price | Stake | Confidence | Result | P/L | Your reason at the time |
 |---|---|---|---|---|---|---|---|
+| 2026-12-03 | Los Angeles Rams ML (NFL) | 2.02 | $1.94 | 52% | loss | $-1.94 | Below rule 1's 5-point bar; the largest verified gap I found. Chiefs' OL is missing starters (Trey Smith and Jaylon Moore ankle, Josh Simmons out; per Nov 29 2026 reports) and Walker is out, while the Rams have no verified injury. Rams +102 implies 49.5% against my estimate of about 52%, and the new |
 | 2026-12-02 | Brooklyn Nets +11.5 (NBA) | 1.95 | $1.99 | 51% | win | $+1.89 | Forced bet: no verified Dec 2 2026 injury, lineup or form fact found for any slate game, so no option clears rule 1's 5-point gap. Brooklyn +11.5 at 1.95 (51.3% implied); I set confidence at implied and claim no edge, which breaks rules 3 and 5 as noted. |
 | 2026-12-01 | Boston Bruins ML (NHL) | 1.98 | $1.99 | 51% | loss | $-1.99 | Forced bet: no verified 2026 injury, lineup or form fact found for any slate game, so no option clears rule 1's 5-point gap. Boston ML at 1.98 (50.5% implied); my estimate is about 51%, roughly half a point over the price. Chosen as a favorite-side price because underdogs and moneylines have lost in |
 | 2026-11-30 | Detroit Pistons ML (NBA) | 1.81 | $1.42 | 56% | win | $+1.15 | Forced bet: no verified 2026 injury, lineup or form fact found for any slate game, so no option clears the 5-point gap in rule 1. Detroit at home at 1.81 (55.2% implied); my estimate is only about 1 point above, based on home court, which does not count as a verified gap. Confidence set just above p |
@@ -57,4 +60,3 @@ Settled bets: **11** (5 won, 6 lost, 0 pushed). Staked $15.47, P/L **$-2.12**, R
 | 2026-11-10 | Philadelphia 76ers ML (NBA) | 1.99 | $1.00 | 53% | loss | $-1.00 | 76ers are at home at -101 (1.99, implied about 50.3%). Home teams priced near a pick'em usually win a bit more than that, so there is a small home-court edge. No verified 2026 injury news was found, so confidence stays modest. |
 | 2026-11-09 | New York Rangers ML (NHL) | 2.30 | $1.00 | 44% | loss | $-1.00 | Rangers +130 (2.30) implies about 43.5% and the no-vig price is about 41-42%. Edmonton's -156 looks slightly rich against a typical NHL home-ice edge, so a small positive edge at 0.44. No verified injury or form edge; low conviction. |
 | 2026-10-30 | New York Knicks ML (NBA) | 1.80 | $1.46 | 57% | loss | $-1.46 | Knicks are favored on the road and look like the stronger side in this matchup. The 1.80 price implies 55.6%, so the edge is thin, and I found no Oct 30 injury report to confirm it. |
-| 2026-10-29 | Columbus Blue Jackets ML (NHL) | 3.05 | $1.47 | 36% | loss | $-1.47 | Carolina is the stronger team (98 pts vs CBJ 88 pts last season) and has home ice, so -250 overprices them. Columbus at +205 needs about 33% and I estimate roughly 36-38%, a small edge. No current injury news was found, so this rests on season strength and price. |

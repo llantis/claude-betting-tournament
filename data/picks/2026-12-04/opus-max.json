@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-04",
+      "player": "opus-max",
+      "model": "opus",
+      "effort": "max",
+      "sport": "americanfootball_ncaaf",
+      "matchup": "San Diego State Aztecs @ Boise State Broncos",
+      "game_id": "a91ec7ebf1a48ebc073c185bcc4feff5",
+      "commence_time": "2026-12-05T01:00:00Z",
+      "option_id": "G05-TOTAL-UNDER",
+      "pick": "Under 57.5",
+      "price_decimal": 1.91,
+      "price_american": "-110",
+      "stake": 1.0,
+      "confidence": 0.55,
+      "reason": "The forecast at Albertsons Stadium is NW 15-16 mph wind gusting to about 28 mph at 41F; college games with 15+ mph wind have gone under the closing total about 57-59% of the time, and this total has sat at 57.5 since open (Kalshi still about 50/50). Both offenses are slow, San Diego State's passing ",
+      "placed_at": "2026-12-04T11:10:09Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

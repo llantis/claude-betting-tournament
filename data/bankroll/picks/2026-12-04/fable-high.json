@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-04",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Seattle Kraken @ Anaheim Ducks",
+      "game_id": "e3f669dd03b3990212177a5202480869",
+      "commence_time": "2026-12-05T03:10:00Z",
+      "option_id": "G11-ML-HOME",
+      "pick": "Anaheim Ducks ML",
+      "price_decimal": 1.52,
+      "price_american": "-192",
+      "stake": 1.0,
+      "confidence": 0.64,
+      "reason": "Favourite in my 1.40-1.80 range with a verified rest gap: Seattle played at home vs Dallas last night and travels on a back-to-back, while Anaheim has been off since 12/1; Dostal is the expected starter. I skipped the shorter-priced Buffalo (1.49) because it is itself on a road back-to-back with its",
+      "placed_at": "2026-12-04T11:10:10Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}
