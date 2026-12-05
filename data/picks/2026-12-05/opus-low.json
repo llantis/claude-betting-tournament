@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-05",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "Detroit Red Wings @ Boston Bruins",
+      "game_id": "52ae2e941683c481406b9de58cd3baa3",
+      "commence_time": "2026-12-05T18:10:00Z",
+      "option_id": "G08-TOTAL-UNDER",
+      "pick": "Under 5.5",
+      "price_decimal": 2.1,
+      "price_american": "+110",
+      "stake": 1.0,
+      "confidence": 0.49,
+      "reason": "Plus-money NHL under at 2.10 implies 47.6%; the line looks shaded toward the over, so the under is a small edge.",
+      "placed_at": "2026-12-05T11:36:10Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-05",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "Florida Panthers @ Montr\u00e9al Canadiens",
+      "game_id": "7ddbb0a2ef1564cbfd54e9ce2e535aab",
+      "commence_time": "2026-12-05T18:10:00Z",
+      "option_id": "G09-ML-HOME",
+      "pick": "Montr\u00e9al Canadiens ML",
+      "price_decimal": 1.89,
+      "price_american": "-112",
+      "stake": 1.0,
+      "confidence": 0.54,
+      "reason": "Near pick'em where Montreal's home ice is worth slightly more than the 52.9% implied by 1.89.",
+      "placed_at": "2026-12-05T11:36:10Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

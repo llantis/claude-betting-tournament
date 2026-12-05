@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-05",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Philadelphia Flyers @ Minnesota Wild",
+      "game_id": "445739ead4aa8b65c0b90c9f6d47b0c6",
+      "commence_time": "2026-12-06T01:10:00Z",
+      "option_id": "G17-ML-HOME",
+      "pick": "Minnesota Wild ML",
+      "price_decimal": 1.43,
+      "price_american": "-233",
+      "stake": 1.0,
+      "confidence": 0.68,
+      "reason": "Shortest-priced favourite in my 1.40-1.80 range. Verified via NHL API: Wild 20-5-6 (+37 GD) host 10-15-6 Flyers (-25 GD, three straight losses); Wallstedt (18-3-5, .915) against Flyers goalies at .888/.880, and both teams last played 12/3 so there is no rest gap. Minimum stake; confidence is implied",
+      "placed_at": "2026-12-05T11:36:10Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

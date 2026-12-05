@@ -2,10 +2,10 @@
 
 | # | Player | Model | Effort | Record (W-L-P) | Open | P/L | ROI | Brier | Kalshi orders | Kalshi P/L |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | opus-low | opus | low | 56-47-1 | 1 | $+6.24 | +6.0% | 0.252 | 35 | $+5.49 |
-| 2 | opus-max | opus | max | 35-49-0 | 1 | $-6.80 | -8.1% | 0.261 | 28 | $+6.20 |
-| 3 | haiku-medium | haiku | medium | 21-26-0 | 3 | $-9.43 | -20.1% | 0.254 | 12 | $-3.19 |
-| 4 | sonnet-high | sonnet | high | 47-50-0 | 3 | $-18.93 | -19.5% | 0.259 | 32 | $-4.38 |
+| 1 | opus-low | opus | low | 57-47-1 | 2 | $+7.15 | +6.8% | 0.251 | 35 | $+5.98 |
+| 2 | opus-max | opus | max | 36-49-0 | 0 | $-5.89 | -6.9% | 0.261 | 28 | $+6.20 |
+| 3 | haiku-medium | haiku | medium | 22-28-0 | 4 | $-10.52 | -21.0% | 0.264 | 12 | $-4.52 |
+| 4 | sonnet-high | sonnet | high | 48-52-0 | 2 | $-19.93 | -19.9% | 0.260 | 32 | $-4.38 |
 
 Brier = mean squared error of stated confidence vs outcome (lower is better; 0.25 = coin flip).
 Kalshi columns: orders mirrored to Kalshi demo; fees not included.

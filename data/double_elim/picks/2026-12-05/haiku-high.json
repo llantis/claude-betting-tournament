@@ -1,0 +1,30 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-05",
+      "player": "haiku-high",
+      "model": "haiku",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Utah Mammoth @ Los Angeles Kings",
+      "game_id": "4c584428a1d2fa3d88888188f308bf85",
+      "commence_time": "2026-12-06T03:10:00Z",
+      "option_id": "G19-ML-HOME",
+      "pick": "Los Angeles Kings ML",
+      "price_decimal": 1.87,
+      "price_american": "-115",
+      "stake": 1.93,
+      "confidence": 0.58,
+      "reason": "Verified via NHL status report (Dec 2 2026): Utah is missing Schmaltz (week-to-week), Marino (out 20 straight), Sergachev (IR) and Schmidt (out 12 straight), with Cooley and But day-to-day. LA at home at 1.87 (53.5% implied), my estimate about 58%, a 4.5-point gap, just under rule 1's 5-point bar an",
+      "placed_at": "2026-12-05T11:36:10Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G08-ML-AWAY",
+      "one bet per day"
+    ]
+  ]
+}

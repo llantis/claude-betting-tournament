@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-05",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "americanfootball_ncaaf",
+      "matchup": "Wake Forest Demon Deacons @ Miami Hurricanes",
+      "game_id": "7343d0c535f8836e761813fdfa88c9f1",
+      "commence_time": "2026-12-05T17:00:00Z",
+      "option_id": "G04-ML-HOME",
+      "pick": "Miami Hurricanes ML",
+      "price_decimal": 1.65,
+      "price_american": "-154",
+      "stake": 1.0,
+      "confidence": 0.6,
+      "reason": "Miami at home against Wake Forest at 1.65, which is in my preferred 1.50-2.00 favorite range. I have no concrete edge, so confidence is about the implied figure and the stake is the minimum.",
+      "placed_at": "2026-12-05T11:36:10Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

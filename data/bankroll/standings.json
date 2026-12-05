@@ -1,26 +1,26 @@
 {
   "opus-high": {
-    "bankroll": 8.2,
+    "bankroll": 8.49,
     "riding": 1.0,
-    "available": 7.2,
+    "available": 7.49,
     "busted": false
   },
   "opus-low": {
-    "bankroll": 9.43,
+    "bankroll": 8.43,
     "riding": 1.0,
-    "available": 8.43,
+    "available": 7.43,
     "busted": false
   },
   "fable-high": {
-    "bankroll": 7.29,
+    "bankroll": 7.81,
     "riding": 1.0,
-    "available": 6.29,
+    "available": 6.81,
     "busted": false
   },
   "fable-low": {
-    "bankroll": 8.9,
+    "bankroll": 9.85,
     "riding": 1.0,
-    "available": 7.9,
+    "available": 8.85,
     "busted": false
   }
 }

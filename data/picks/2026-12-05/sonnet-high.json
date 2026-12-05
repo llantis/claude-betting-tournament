@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-05",
+      "player": "sonnet-high",
+      "model": "sonnet",
+      "effort": "high",
+      "sport": "americanfootball_ncaaf",
+      "matchup": "Texas Longhorns @ Georgia Bulldogs",
+      "game_id": "10779f897a0eba5e7c3d5805ba179cdf",
+      "commence_time": "2026-12-05T21:00:00Z",
+      "option_id": "G05-SPREAD-AWAY",
+      "pick": "Texas Longhorns +8.5",
+      "price_decimal": 1.87,
+      "price_american": "-115",
+      "stake": 1.0,
+      "confidence": 0.54,
+      "reason": "Texas +8.5 in a low-total (43.5) game; 8.5 points is a lot with few possessions, so the dog covering looks slightly more likely than the -115 price implies (break-even 53.5%).",
+      "placed_at": "2026-12-05T11:36:10Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-05",
+      "player": "sonnet-high",
+      "model": "sonnet",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "Boston Celtics @ Detroit Pistons",
+      "game_id": "660e53501179ad96e6e960f9b259529e",
+      "commence_time": "2026-12-06T00:40:00Z",
+      "option_id": "G01-SPREAD-HOME",
+      "pick": "Detroit Pistons +5.5",
+      "price_decimal": 1.88,
+      "price_american": "-114",
+      "stake": 1.0,
+      "confidence": 0.545,
+      "reason": "Detroit +5.5 at home against Boston; the line looks slightly large for a Pistons home game, and the price implies only 53.2% (break-even).",
+      "placed_at": "2026-12-05T11:36:10Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

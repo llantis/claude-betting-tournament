@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-05",
+      "player": "fable-low",
+      "model": "fable",
+      "effort": "low",
+      "sport": "americanfootball_ncaaf",
+      "matchup": "Texas Longhorns @ Georgia Bulldogs",
+      "game_id": "10779f897a0eba5e7c3d5805ba179cdf",
+      "commence_time": "2026-12-05T21:00:00Z",
+      "option_id": "G05-SPREAD-HOME",
+      "pick": "Georgia Bulldogs -8.5",
+      "price_decimal": 1.95,
+      "price_american": "-105",
+      "stake": 1.0,
+      "confidence": 0.49,
+      "reason": "No verified edge claimed: single minimum-stake bet per my rules, on the best-priced side of a standard football spread on the slate (Georgia -8.5 at 1.95 vs 1.87 on the other side). Confidence is the vig-free market probability.",
+      "placed_at": "2026-12-05T11:36:10Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}
