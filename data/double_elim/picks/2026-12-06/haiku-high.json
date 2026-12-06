@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-06",
+      "player": "haiku-high",
+      "model": "haiku",
+      "effort": "high",
+      "sport": "americanfootball_nfl",
+      "matchup": "Philadelphia Eagles @ Arizona Cardinals",
+      "game_id": "f4897f48a5351881280f7598bd826408",
+      "commence_time": "2026-12-06T21:05:00Z",
+      "option_id": "G15-SPREAD-HOME",
+      "pick": "Arizona Cardinals +3.5",
+      "price_decimal": 1.99,
+      "price_american": "-101",
+      "stake": 2.77,
+      "confidence": 0.52,
+      "reason": "Cardinals +3.5 at 1.99 (50.3% implied). Verified Dec 2-4 2026 reports: Eagles missing Goedert (TE), Epps (S) and Jonathan Jones (CB), all out, with Smith questionable and Hurts out for the season; Cardinals missing QB Beck, RB Knight and LB Simon, with Slovis starting. Both sides start backups, so t",
+      "placed_at": "2026-12-06T11:24:56Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

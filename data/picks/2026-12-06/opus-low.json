@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-06",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "soccer_epl",
+      "matchup": "Arsenal @ Tottenham Hotspur",
+      "game_id": "cd691e8b28d5b604d02299341205b52c",
+      "commence_time": "2026-12-06T16:30:00Z",
+      "option_id": "G28-ML-AWAY",
+      "pick": "Arsenal ML",
+      "price_decimal": 2.0,
+      "price_american": "+100",
+      "stake": 1.0,
+      "confidence": 0.52,
+      "reason": "Arsenal's recent form and squad are clearly better than Tottenham's; even money understates their chance slightly in the derby.",
+      "placed_at": "2026-12-06T11:24:55Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

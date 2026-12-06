@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-06",
+      "player": "opus-max",
+      "model": "opus",
+      "effort": "max",
+      "sport": "basketball_nba",
+      "matchup": "Phoenix Suns @ Houston Rockets",
+      "game_id": "028e5ee425462599c489905e1781f155",
+      "commence_time": "2026-12-06T20:40:00Z",
+      "option_id": "G01-TOTAL-OVER",
+      "pick": "Over 220.5",
+      "price_decimal": 1.93,
+      "price_american": "-108",
+      "stake": 1.0,
+      "confidence": 0.53,
+      "reason": "DK's 220.5 is a half-point under Pinnacle's main 221.5 (over -106); Pinnacle's own 220.5 alternate implies ~52% for the over vs 51.8% break-even. Season scoring (HOU games avg 227, PHX 226) and slight over movement at Pinnacle point higher. Every other DK option was negative EV against Pinnacle's no",
+      "placed_at": "2026-12-06T11:24:55Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-06",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Edmonton Oilers @ Chicago Blackhawks",
+      "game_id": "fc29626a06f77b9446666bdf1a483756",
+      "commence_time": "2026-12-07T00:10:00Z",
+      "option_id": "G22-ML-AWAY",
+      "pick": "Edmonton Oilers ML",
+      "price_decimal": 1.46,
+      "price_american": "-217",
+      "stake": 1.0,
+      "confidence": 0.67,
+      "reason": "Shortest-priced favourite in my 1.40-1.80 range outside NFL. Verified via NHL API: Oilers 20-7-4 (+24 GD, 11-2-2 road, W3) visit 12-16-2 Chicago (-36 GD), shut out in both of its last two games (12/3, 12/4); Edmonton has been off since 12/3 and McDavid and Draisaitl have played every game. Minimum s",
+      "placed_at": "2026-12-06T11:24:55Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

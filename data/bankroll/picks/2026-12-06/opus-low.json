@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-06",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Orlando Magic @ Cleveland Cavaliers",
+      "game_id": "a0f9e8fe2bf16915a30b5f5033b2a519",
+      "commence_time": "2026-12-06T23:10:00Z",
+      "option_id": "G03-ML-HOME",
+      "pick": "Cleveland Cavaliers ML",
+      "price_decimal": 1.75,
+      "price_american": "-133",
+      "stake": 1.0,
+      "confidence": 0.57,
+      "reason": "Cleveland at home against Orlando at 1.75, which is in my preferred 1.50-2.00 favorite range. I have no concrete edge, so confidence equals the implied figure and the stake is the minimum.",
+      "placed_at": "2026-12-06T11:24:55Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}
