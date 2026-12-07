@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-07",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Brooklyn Nets @ Chicago Bulls",
+      "game_id": "47d21aa0e127c074ea66dd811163731b",
+      "commence_time": "2026-12-08T01:10:00Z",
+      "option_id": "G03-SPREAD-AWAY",
+      "pick": "Brooklyn Nets +3.5",
+      "price_decimal": 1.89,
+      "price_american": "-112",
+      "stake": 1.0,
+      "confidence": 0.53,
+      "reason": "Small lean: the +3.5 points cover the 3-point margin, and at 1.93 the price only needs a 51.8% win rate to break even.",
+      "placed_at": "2026-12-07T11:04:36Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-07",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "Washington Capitals @ Vancouver Canucks",
+      "game_id": "573d9b8ae3e2f618032243b97266ea81",
+      "commence_time": "2026-12-08T02:10:00Z",
+      "option_id": "G09-SPREAD-HOME",
+      "pick": "Vancouver Canucks +1.5",
+      "price_decimal": 1.95,
+      "price_american": "-105",
+      "stake": 1.0,
+      "confidence": 0.53,
+      "reason": "Small lean: the home underdog at +1.5 near even money covers every one-goal loss, and I think it is slightly underpriced at 1.95 (breakeven 51.3%).",
+      "placed_at": "2026-12-07T11:04:36Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

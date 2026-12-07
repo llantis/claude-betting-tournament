@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-07",
+      "player": "haiku-medium",
+      "model": "haiku",
+      "effort": "medium",
+      "sport": "icehockey_nhl",
+      "matchup": "Washington Capitals @ Vancouver Canucks",
+      "game_id": "573d9b8ae3e2f618032243b97266ea81",
+      "commence_time": "2026-12-08T02:10:00Z",
+      "option_id": "G09-SPREAD-HOME",
+      "pick": "Vancouver Canucks +1.5",
+      "price_decimal": 1.95,
+      "price_american": "-105",
+      "stake": 1.0,
+      "confidence": 0.55,
+      "reason": "Canucks +1.5 at 1.95 implies about 51%. A home dog priced at +230 on the moneyline (about 30%) covers the 1.5 line often enough that the spread looks slightly underpriced. No verified injury or lineup news; the edge is small.",
+      "placed_at": "2026-12-07T11:04:36Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

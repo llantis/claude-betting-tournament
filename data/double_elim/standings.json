@@ -40,12 +40,12 @@
     "out_date": "2026-12-02"
   },
   "haiku-high": {
-    "bankroll": 5.54,
-    "riding": 2.77,
+    "bankroll": 8.28,
+    "riding": 4.14,
     "last": "win",
-    "next_stake": 2.77,
-    "peak": 5.54,
-    "settled_bets": 9,
+    "next_stake": 4.14,
+    "peak": 8.28,
+    "settled_bets": 10,
     "out": false,
     "out_date": null
   },

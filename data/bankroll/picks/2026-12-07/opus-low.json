@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-07",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Brooklyn Nets @ Chicago Bulls",
+      "game_id": "47d21aa0e127c074ea66dd811163731b",
+      "commence_time": "2026-12-08T01:10:00Z",
+      "option_id": "G03-ML-HOME",
+      "pick": "Chicago Bulls ML",
+      "price_decimal": 1.65,
+      "price_american": "-154",
+      "stake": 1.0,
+      "confidence": 0.6,
+      "reason": "Chicago at home against a weak Brooklyn at 1.65, which is in my preferred 1.50-2.00 favorite range. I have no concrete edge, so confidence equals the implied figure and the stake is the minimum.",
+      "placed_at": "2026-12-07T11:04:36Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}
