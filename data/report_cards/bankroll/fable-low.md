@@ -1,10 +1,10 @@
 # Report card: fable-low (bankroll)
 
-Settled bets: **33** (15 won, 18 lost, 0 pushed). Staked $46.45, P/L **$-8.21**, ROI **-18%**.
+Settled bets: **34** (15 won, 19 lost, 0 pushed). Staked $47.45, P/L **$-9.21**, ROI **-19%**.
 
 ## Calibration
 - You said your bets would win **55%** of the time on average.
-- They actually won **45%**.
+- They actually won **44%**.
 - The prices you took implied **54%** (what the market expected).
 
 ### By stated confidence
@@ -12,7 +12,7 @@ Settled bets: **33** (15 won, 18 lost, 0 pushed). Staked $46.45, P/L **$-8.21**,
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
 | under 50% | 9 | 5-4-0 | 56% | 48% | $+0.86 | 10% |
-| 50-54% | 9 | 3-6-0 | 33% | 53% | $-5.24 | -46% |
+| 50-54% | 10 | 3-7-0 | 30% | 53% | $-6.24 | -50% |
 | 55-59% | 9 | 4-5-0 | 44% | 56% | $-2.28 | -13% |
 | 60% or more | 6 | 3-3-0 | 50% | 66% | $-1.55 | -18% |
 
@@ -22,15 +22,15 @@ Settled bets: **33** (15 won, 18 lost, 0 pushed). Staked $46.45, P/L **$-8.21**,
 |---|---|---|---|---|---|---|
 | NHL | 8 | 3-5-0 | 38% | 60% | $-5.46 | -46% |
 | NBA | 8 | 3-5-0 | 38% | 54% | $-3.00 | -27% |
+| NFL | 8 | 4-4-0 | 50% | 50% | $-0.07 | -1% |
 | NCAAF | 7 | 4-3-0 | 57% | 52% | $+0.51 | 5% |
-| NFL | 7 | 4-3-0 | 57% | 50% | $+0.93 | 11% |
 | MLB | 3 | 1-2-0 | 33% | 62% | $-1.19 | -26% |
 
 ### By bet type
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Spread | 25 | 12-13-0 | 48% | 55% | $-2.50 | -7% |
+| Spread | 26 | 12-14-0 | 46% | 55% | $-3.50 | -10% |
 | Moneyline | 6 | 3-3-0 | 50% | 55% | $-1.21 | -16% |
 | Total | 2 | 0-2-0 | 0% | 56% | $-4.50 | -100% |
 
@@ -38,12 +38,12 @@ Settled bets: **33** (15 won, 18 lost, 0 pushed). Staked $46.45, P/L **$-8.21**,
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Favorite (under 2.00) | 32 | 15-17-0 | 47% | 55% | $-6.71 | -15% |
+| Favorite (under 2.00) | 33 | 15-18-0 | 45% | 55% | $-7.71 | -17% |
 | Underdog (2.00+) | 1 | 0-1-0 | 0% | 52% | $-1.50 | -100% |
 
 ## What stands out
 
-- You have been **overconfident by 9 percentage points**: your confidence has run ahead of your results, so demand a clearer reason before you claim an edge.
+- You have been **overconfident by 11 percentage points**: your confidence has run ahead of your results, so demand a clearer reason before you claim an edge.
 - Your bets have won **less often than the prices implied**, so far your picks have done worse than simply trusting the market.
 - **NHL** has been a leak: 3-5-0, ROI -46%.
 - **NBA** has been a leak: 3-5-0, ROI -27%.
@@ -53,6 +53,7 @@ Settled bets: **33** (15 won, 18 lost, 0 pushed). Staked $46.45, P/L **$-8.21**,
 
 | Date | Pick | Price | Stake | Confidence | Result | P/L | Your reason at the time |
 |---|---|---|---|---|---|---|---|
+| 2026-12-07 | Dallas Cowboys +6.5 (NFL) | 1.93 | $1.00 | 50% | loss | $-1.00 | No verified edge claimed: single minimum-stake bet per my rules, on the best-priced side of the only football spread on the slate (Cowboys +6.5 at 1.93 vs 1.90 on the other side). Confidence is the vig-free market probability. |
 | 2026-12-06 | Arizona Cardinals +3.5 (NFL) | 1.99 | $1.00 | 48% | win | $+0.99 | No verified edge claimed: single minimum-stake bet per my rules, on the best-priced side of a standard football spread on the slate (home dog Cardinals +3.5 at 1.99 vs 1.84 on the other side, with the hook on the key number 3). Confidence is the vig-free market probability. |
 | 2026-12-05 | Georgia Bulldogs -8.5 (NCAAF) | 1.95 | $1.00 | 49% | win | $+0.95 | No verified edge claimed: single minimum-stake bet per my rules, on the best-priced side of a standard football spread on the slate (Georgia -8.5 at 1.95 vs 1.87 on the other side). Confidence is the vig-free market probability. |
 | 2026-12-04 | Texas Tech Red Raiders +2.5 (NCAAF) | 1.95 | $1.00 | 49% | win | $+0.95 | No verified edge claimed: single minimum-stake bet per my rules, on the best-priced side of a standard football spread on the slate (Texas Tech +2.5 at 1.95 vs 1.87 on the other side). Confidence is the vig-free market probability. |
@@ -62,4 +63,3 @@ Settled bets: **33** (15 won, 18 lost, 0 pushed). Staked $46.45, P/L **$-8.21**,
 | 2026-11-30 | Tampa Bay Buccaneers -3.5 (NFL) | 1.95 | $1.00 | 49% | loss | $-1.00 | No verified edge claimed: single minimum-stake bet per my rules, on the best-priced side of the only football spread on the slate (Buccaneers -3.5 at 1.95 vs 1.88 on the other side). Confidence is the vig-free market probability. |
 | 2026-11-29 | Los Angeles Chargers +3 (NFL) | 1.99 | $1.00 | 48% | loss | $-1.00 | No verified edge claimed: single minimum-stake bet per my rules, on the best-priced standard football spread on the slate (home dog Chargers +3 at 1.99 vs 1.85 on the other side, low total of 35.5). Confidence is the vig-free market probability. |
 | 2026-11-28 | Louisville Cardinals -3 (NCAAF) | 1.98 | $1.00 | 48% | loss | $-1.00 | No verified edge claimed: single minimum-stake bet per my rules, on the best-priced standard football spread on the slate (Louisville -3 at 1.98 vs 1.85 on the other side). Confidence is the vig-free market probability. |
-| 2026-11-27 | Pittsburgh Steelers +4.5 (NFL) | 1.98 | $1.00 | 48% | win | $+0.98 | No verified edge claimed: single minimum-stake bet per my rules, on the best-priced standard football spread on the slate (home dog +4.5 at 1.98, low-total game at 37.5). Confidence is the vig-free market probability. |

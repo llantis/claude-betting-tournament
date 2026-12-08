@@ -1,10 +1,10 @@
 # Report card: opus-low (bankroll)
 
-Settled bets: **77** (43 won, 34 lost, 0 pushed). Staked $101.57, P/L **$-13.57**, ROI **-13%**.
+Settled bets: **78** (43 won, 35 lost, 0 pushed). Staked $102.57, P/L **$-14.57**, ROI **-14%**.
 
 ## Calibration
-- You said your bets would win **65%** of the time on average.
-- They actually won **56%**.
+- You said your bets would win **64%** of the time on average.
+- They actually won **55%**.
 - The prices you took implied **63%** (what the market expected).
 
 ### By stated confidence
@@ -14,13 +14,13 @@ Settled bets: **77** (43 won, 34 lost, 0 pushed). Staked $101.57, P/L **$-13.57*
 | under 50% | 5 | 0-5-0 | 0% | 40% | $-6.25 | -100% |
 | 50-54% | 22 | 10-12-0 | 45% | 52% | $-2.53 | -9% |
 | 55-59% | 4 | 2-2-0 | 50% | 58% | $-0.93 | -20% |
-| 60% or more | 46 | 31-15-0 | 67% | 74% | $-3.86 | -6% |
+| 60% or more | 47 | 31-16-0 | 66% | 73% | $-4.86 | -8% |
 
 ### By league
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| NBA | 36 | 21-15-0 | 58% | 67% | $-5.93 | -12% |
+| NBA | 37 | 21-16-0 | 57% | 67% | $-6.93 | -14% |
 | NHL | 18 | 11-7-0 | 61% | 66% | $-0.95 | -4% |
 | NCAAF | 10 | 6-4-0 | 60% | 63% | $-0.64 | -5% |
 | NFL | 5 | 2-3-0 | 40% | 65% | $-2.33 | -36% |
@@ -32,7 +32,7 @@ Settled bets: **77** (43 won, 34 lost, 0 pushed). Staked $101.57, P/L **$-13.57*
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Moneyline | 57 | 31-26-0 | 54% | 68% | $-17.13 | -23% |
+| Moneyline | 58 | 31-27-0 | 53% | 68% | $-18.13 | -24% |
 | Spread | 15 | 9-6-0 | 60% | 56% | $+1.67 | 8% |
 | Total | 5 | 3-2-0 | 60% | 51% | $+1.89 | 29% |
 
@@ -40,7 +40,7 @@ Settled bets: **77** (43 won, 34 lost, 0 pushed). Staked $101.57, P/L **$-13.57*
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Favorite (under 2.00) | 66 | 42-24-0 | 64% | 68% | $-2.45 | -3% |
+| Favorite (under 2.00) | 67 | 42-25-0 | 63% | 68% | $-3.45 | -4% |
 | Underdog (2.00+) | 11 | 1-10-0 | 9% | 46% | $-11.12 | -81% |
 
 ## What stands out
@@ -48,7 +48,7 @@ Settled bets: **77** (43 won, 34 lost, 0 pushed). Staked $101.57, P/L **$-13.57*
 - You have been **overconfident by 9 percentage points**: your confidence has run ahead of your results, so demand a clearer reason before you claim an edge.
 - Your bets have won **less often than the prices implied**, so far your picks have done worse than simply trusting the market.
 - **NFL** has been a leak: 2-3-0, ROI -36%.
-- **Moneyline** has been a leak: 31-26-0, ROI -23%.
+- **Moneyline** has been a leak: 31-27-0, ROI -24%.
 - **Total** has worked for you: 3-2-0, ROI 29%.
 - **Underdog (2.00+)** has been a leak: 1-10-0, ROI -81%.
 - Small samples are noisy: treat a segment with fewer than about 20 bets as a hint, not proof.
@@ -57,6 +57,7 @@ Settled bets: **77** (43 won, 34 lost, 0 pushed). Staked $101.57, P/L **$-13.57*
 
 | Date | Pick | Price | Stake | Confidence | Result | P/L | Your reason at the time |
 |---|---|---|---|---|---|---|---|
+| 2026-12-07 | Chicago Bulls ML (NBA) | 1.65 | $1.00 | 60% | loss | $-1.00 | Chicago at home against a weak Brooklyn at 1.65, which is in my preferred 1.50-2.00 favorite range. I have no concrete edge, so confidence equals the implied figure and the stake is the minimum. |
 | 2026-12-06 | Cleveland Cavaliers ML (NBA) | 1.75 | $1.00 | 57% | loss | $-1.00 | Cleveland at home against Orlando at 1.75, which is in my preferred 1.50-2.00 favorite range. I have no concrete edge, so confidence equals the implied figure and the stake is the minimum. |
 | 2026-12-05 | Miami Hurricanes ML (NCAAF) | 1.65 | $1.00 | 60% | loss | $-1.00 | Miami at home against Wake Forest at 1.65, which is in my preferred 1.50-2.00 favorite range. I have no concrete edge, so confidence is about the implied figure and the stake is the minimum. |
 | 2026-12-04 | New York Islanders ML (NHL) | 1.56 | $1.00 | 64% | loss | $-1.00 | Islanders at home against a weak San Jose; 1.56 is in my preferred 1.50-2.00 favorite range. I have no concrete edge, so confidence equals the implied figure and the stake is the minimum. |
@@ -66,4 +67,3 @@ Settled bets: **77** (43 won, 34 lost, 0 pushed). Staked $101.57, P/L **$-13.57*
 | 2026-11-30 | Charlotte Hornets ML (NBA) | 1.68 | $1.00 | 60% | win | $+0.68 | Charlotte at home against a weak Washington; 1.68 falls in my preferred 1.50-2.00 favorite range. I have no concrete edge, so confidence equals the implied figure and the stake is the minimum. |
 | 2026-11-29 | Under 208.5 (NBA) | 1.91 | $1.00 | 52% | loss | $-1.00 | Total near even money in my preferred bet type. I have no concrete edge, so confidence equals the implied figure and the stake is the minimum, per rules 4-6. |
 | 2026-11-28 | Orlando Magic ML (NBA) | 1.60 | $1.00 | 62% | win | $+0.60 | Orlando is the stronger team against a weak Washington; 1.60 implies 62.5% and is in my preferred 1.50-2.00 range. I have no concrete edge, so confidence equals the implied figure and the stake is the minimum. |
-| 2026-11-27 | New York Rangers ML (NHL) | 1.57 | $1.00 | 64% | loss | $-1.00 | The Rangers are the stronger team, playing away at a rebuilding Chicago. The price of 1.57 implies 63.7%. That is in my preferred 1.50-1.80 favorite range, and I have no concrete edge, so this is a minimum stake with confidence close to the implied figure. |

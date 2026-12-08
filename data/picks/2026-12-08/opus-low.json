@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-08",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "Philadelphia Flyers @ Winnipeg Jets",
+      "game_id": "a9d633ad4335af2e4abfae217304bf20",
+      "commence_time": "2026-12-09T00:10:00Z",
+      "option_id": "G07-TOTAL-UNDER",
+      "pick": "Under 5.5",
+      "price_decimal": 2.1,
+      "price_american": "+110",
+      "stake": 1.0,
+      "confidence": 0.49,
+      "reason": "Priced at 2.10 (needs 47.6%); unders at plus money are often slightly underpriced because bettors like overs, so the price looks a little too long.",
+      "placed_at": "2026-12-08T11:09:51Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-08",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "Boston Bruins @ Florida Panthers",
+      "game_id": "ea5e5a06ea138bf26a35bdc88a1e02a8",
+      "commence_time": "2026-12-09T00:08:00Z",
+      "option_id": "G04-TOTAL-UNDER",
+      "pick": "Under 5.5",
+      "price_decimal": 2.14,
+      "price_american": "+114",
+      "stake": 1.0,
+      "confidence": 0.48,
+      "reason": "Bruins-Panthers games tend to be tight and physical; 2.14 needs only 46.7%, which looks slightly generous.",
+      "placed_at": "2026-12-08T11:09:51Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-08",
+      "player": "opus-high",
+      "model": "opus",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "Boston Celtics @ Atlanta Hawks",
+      "game_id": "d227a4aed470de9d15141e0e5fd3191e",
+      "commence_time": "2026-12-09T00:10:00Z",
+      "option_id": "G01-ML-AWAY",
+      "pick": "Boston Celtics ML",
+      "price_decimal": 1.49,
+      "price_american": "-204",
+      "stake": 1.0,
+      "confidence": 0.645,
+      "reason": "Default $1 day under rules 1, 7 and 8 (bankroll $8.14 is about 47% below its $15.35 peak): Boston at Atlanta (1.49, favoured by 5.5) has the smallest bookmaker cut on the slate (about 4.0%) of any favourite priced 1.15-1.60, and NBA is my best league. Confidence is the market's chance with the cut r",
+      "placed_at": "2026-12-08T11:09:51Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-08",
+      "player": "opus-max",
+      "model": "opus",
+      "effort": "max",
+      "sport": "basketball_nba",
+      "matchup": "San Antonio Spurs @ Memphis Grizzlies",
+      "game_id": "c3b57d1696c9a70238a581ec77f73205",
+      "commence_time": "2026-12-09T02:40:00Z",
+      "option_id": "G02-SPREAD-HOME",
+      "pick": "Memphis Grizzlies +8.5",
+      "price_decimal": 1.89,
+      "price_american": "-112",
+      "stake": 1.0,
+      "confidence": 0.55,
+      "reason": "Line moved from Spurs -7.5 to -8.5 after Jerome and Coward were listed questionable with soreness. The two teams are close on efficiency (SAS #2 offense/#4 defense, MEM #4/#6) and Memphis is at home, so even without Boozer I make it about Spurs -5 to -6; Memphis is 16-8 against the spread, the Spurs",
+      "placed_at": "2026-12-08T11:09:51Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-08",
+      "player": "opus-max",
+      "model": "opus",
+      "effort": "max",
+      "sport": "icehockey_nhl",
+      "matchup": "New York Rangers @ Carolina Hurricanes",
+      "game_id": "682ca3a3a3b46db5ab6ffa4da19bf056",
+      "commence_time": "2026-12-09T00:07:00Z",
+      "option_id": "G03-ML-HOME",
+      "pick": "Carolina Hurricanes ML",
+      "price_decimal": 1.31,
+      "price_american": "-323",
+      "stake": 1.0,
+      "confidence": 0.775,
+      "reason": "Carolina (22-4-3, +53 goal difference, outshooting opponents 34 to 22.7) hosts a Rangers team on the second night of a back-to-back after a 9-2 loss, with Garand in goal and Tolvanen, Shesterkin, Perreault, Dorofeyev and Bjorkstrand out; Carolina won the last two meetings 5-2 and 5-0. DraftKings' -3",
+      "placed_at": "2026-12-08T11:09:51Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

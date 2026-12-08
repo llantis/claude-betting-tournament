@@ -1,11 +1,11 @@
 # Report card: haiku-high (double_elim)
 
-Settled bets: **15** (8 won, 7 lost, 0 pushed). Staked $24.05, P/L **$+2.28**, ROI **9%**.
+Settled bets: **16** (9 won, 7 lost, 0 pushed). Staked $28.19, P/L **$+6.05**, ROI **21%**.
 
 ## Calibration
-- You said your bets would win **51%** of the time on average.
-- They actually won **53%**.
-- The prices you took implied **49%** (what the market expected).
+- You said your bets would win **52%** of the time on average.
+- They actually won **56%**.
+- The prices you took implied **50%** (what the market expected).
 
 ### By stated confidence
 
@@ -13,13 +13,13 @@ Settled bets: **15** (8 won, 7 lost, 0 pushed). Staked $24.05, P/L **$+2.28**, R
 |---|---|---|---|---|---|---|
 | under 50% | 4 | 1-3-0 | 25% | 44% | $-2.90 | -58% |
 | 50-54% | 6 | 3-3-0 | 50% | 52% | $+0.96 | 9% |
-| 55-59% | 5 | 4-1-0 | 80% | 56% | $+4.22 | 54% |
+| 55-59% | 6 | 5-1-0 | 83% | 56% | $+7.99 | 67% |
 
 ### By league
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| NBA | 7 | 4-3-0 | 57% | 53% | $+1.86 | 18% |
+| NBA | 8 | 5-3-0 | 62% | 54% | $+5.63 | 39% |
 | NHL | 6 | 3-3-0 | 50% | 49% | $-0.38 | -4% |
 | NFL | 2 | 1-1-0 | 50% | 52% | $+0.80 | 17% |
 
@@ -28,21 +28,21 @@ Settled bets: **15** (8 won, 7 lost, 0 pushed). Staked $24.05, P/L **$+2.28**, R
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
 | Moneyline | 11 | 4-7-0 | 36% | 51% | $-4.54 | -27% |
-| Spread | 4 | 4-0-0 | 100% | 53% | $+6.82 | 93% |
+| Spread | 5 | 5-0-0 | 100% | 54% | $+10.59 | 92% |
 
 ### Favorites vs underdogs
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Favorite (under 2.00) | 10 | 7-3-0 | 70% | 54% | $+7.12 | 42% |
+| Favorite (under 2.00) | 11 | 8-3-0 | 73% | 54% | $+10.89 | 51% |
 | Underdog (2.00+) | 5 | 1-4-0 | 20% | 45% | $-4.84 | -69% |
 
 ## What stands out
 
-- **NBA** has worked for you: 4-3-0, ROI 18%.
-- **Spread** has worked for you: 4-0-0, ROI 93%.
+- **NBA** has worked for you: 5-3-0, ROI 39%.
+- **Spread** has worked for you: 5-0-0, ROI 92%.
 - **Moneyline** has been a leak: 4-7-0, ROI -27%.
-- **Favorite (under 2.00)** has worked for you: 7-3-0, ROI 42%.
+- **Favorite (under 2.00)** has worked for you: 8-3-0, ROI 51%.
 - **Underdog (2.00+)** has been a leak: 1-4-0, ROI -69%.
 - Small samples are noisy: treat a segment with fewer than about 20 bets as a hint, not proof.
 
@@ -50,6 +50,7 @@ Settled bets: **15** (8 won, 7 lost, 0 pushed). Staked $24.05, P/L **$+2.28**, R
 
 | Date | Pick | Price | Stake | Confidence | Result | P/L | Your reason at the time |
 |---|---|---|---|---|---|---|---|
+| 2026-12-07 | New Orleans Pelicans +3.5 (NBA) | 1.91 | $4.14 | 56% | win | $+3.77 | Pelicans +3.5 at 1.91 (52.4% implied). Warriors are missing Porzingis, Butler, Moody and Payton, and Curry is questionable with an oblique tear after nine straight games out (Dec 7 2026 reports), so Golden State is badly depleted, but the -3.5 line may already reflect much of that. Gap is about 3.6  |
 | 2026-12-06 | Arizona Cardinals +3.5 (NFL) | 1.99 | $2.77 | 52% | win | $+2.74 | Cardinals +3.5 at 1.99 (50.3% implied). Verified Dec 2-4 2026 reports: Eagles missing Goedert (TE), Epps (S) and Jonathan Jones (CB), all out, with Smith questionable and Hurts out for the season; Cardinals missing QB Beck, RB Knight and LB Simon, with Slovis starting. Both sides start backups, so t |
 | 2026-12-05 | Los Angeles Kings ML (NHL) | 1.87 | $1.93 | 58% | win | $+1.68 | Verified via NHL status report (Dec 2 2026): Utah is missing Schmaltz (week-to-week), Marino (out 20 straight), Sergachev (IR) and Schmidt (out 12 straight), with Cooley and But day-to-day. LA at home at 1.87 (53.5% implied), my estimate about 58%, a 4.5-point gap, just under rule 1's 5-point bar an |
 | 2026-12-04 | Atlanta Hawks ML (NBA) | 1.99 | $1.94 | 55% | win | $+1.92 | Hawks ML at 1.99 (50.3% implied) vs my estimate of 55%, a 4.7-point gap just under rule 1's 5-point bar. Verified only as stale Nov 19 and Nov 24 2026 facts: 76ers Maxey (foot), Brown (hamstring) and Embiid (illness); no Dec 4 injury report found, and home court is not counted. |
@@ -59,4 +60,3 @@ Settled bets: **15** (8 won, 7 lost, 0 pushed). Staked $24.05, P/L **$+2.28**, R
 | 2026-11-30 | Detroit Pistons ML (NBA) | 1.81 | $1.42 | 56% | win | $+1.15 | Forced bet: no verified 2026 injury, lineup or form fact found for any slate game, so no option clears the 5-point gap in rule 1. Detroit at home at 1.81 (55.2% implied); my estimate is only about 1 point above, based on home court, which does not count as a verified gap. Confidence set just above p |
 | 2026-11-29 | Chicago Blackhawks +1.5 (NHL) | 1.80 | $1.57 | 54% | win | $+1.26 | Blackhawks +1.5 at 1.80 (implied 55.6%). Verified: Bedard out since Nov 17 2026 (AP, Nov 18) and Chicago was 6-13-2 and last, but Minnesota is on its best start in franchise history (MPR, Nov 19), so my estimate is about 54%. No option clears rules 1 or 2 here, so this is a forced bet with no positi |
 | 2026-11-28 | Indiana Pacers ML (NBA) | 2.20 | $1.57 | 46% | loss | $-1.57 | No verified edge found: searches returned no injury or lineup news for Nov 28 2026 games (only 2025 and March 2026 articles), so this is a no-edge forced bet at about implied probability (2.20 = 45.5%). Confidence is only about 0.5 points over the price, which breaks lesson rule 1 (5-point gap) and  |
-| 2026-11-27 | Winnipeg Jets ML (NHL) | 2.14 | $1.00 | 48% | win | $+1.14 | Winnipeg at NY Islanders, moneyline at 2.14 (implied 46.7%). Verified fact: Jets D Dylan DeMelo, about 19 minutes a night, is out 4-6 weeks with a lower-body injury from Nov 13 (TSN, Nov 19). Gap is only about 1 point and the injury is probably priced in, so confidence stays near implied. Below my u |

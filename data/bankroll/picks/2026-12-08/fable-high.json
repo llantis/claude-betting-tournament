@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-08",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Anaheim Ducks @ Ottawa Senators",
+      "game_id": "ff2137dfd6aad32ac9b777e5ae5fafad",
+      "commence_time": "2026-12-09T00:10:00Z",
+      "option_id": "G06-ML-HOME",
+      "pick": "Ottawa Senators ML",
+      "price_decimal": 1.52,
+      "price_american": "-192",
+      "stake": 1.0,
+      "confidence": 0.64,
+      "reason": "Favourite in my 1.40-1.80 range with a verified fact: Ottawa (20-9-3, 10-3-2 home) has Ullmark (15-3-0, .931) healthy and rested since his 12/5 shutout, against 14-15-2 Anaheim (7-8-0 road) whose goalies are all at .870 or below. I skipped the shorter-priced Penguins (1.46) because they are 11-17-2 ",
+      "placed_at": "2026-12-08T11:09:51Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}
