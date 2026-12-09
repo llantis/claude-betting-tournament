@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-09",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "Toronto Maple Leafs @ Dallas Stars",
+      "game_id": "7d0518c089c23ed9ebc53e6595221fd4",
+      "commence_time": "2026-12-10T00:40:00Z",
+      "option_id": "G02-ML-HOME",
+      "pick": "Dallas Stars ML",
+      "price_decimal": 1.51,
+      "price_american": "-196",
+      "stake": 1.0,
+      "confidence": 0.65,
+      "reason": "Dallas at home against Toronto at 1.51, which is in my preferred 1.50-2.00 favorite range. I have no concrete edge, so confidence is about the implied figure and the stake is the minimum.",
+      "placed_at": "2026-12-09T11:01:24Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-09",
+      "player": "opus-high",
+      "model": "opus",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Toronto Maple Leafs @ Dallas Stars",
+      "game_id": "7d0518c089c23ed9ebc53e6595221fd4",
+      "commence_time": "2026-12-10T00:40:00Z",
+      "option_id": "G02-ML-HOME",
+      "pick": "Dallas Stars ML",
+      "price_decimal": 1.51,
+      "price_american": "-196",
+      "stake": 1.0,
+      "confidence": 0.63,
+      "reason": "Default $1 day under rules 1, 7 and 8 (bankroll $8.63 is more than 25% below its $15.35 peak); there is no NBA today and rule 4 rules out the soccer games. Dallas at home against Toronto (1.51) has the smallest bookmaker cut on the slate (about 4.1%) among favourites priced 1.15-1.60. Confidence is ",
+      "placed_at": "2026-12-09T11:01:24Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

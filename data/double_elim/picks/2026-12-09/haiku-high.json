@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-09",
+      "player": "haiku-high",
+      "model": "haiku",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Toronto Maple Leafs @ Dallas Stars",
+      "game_id": "7d0518c089c23ed9ebc53e6595221fd4",
+      "commence_time": "2026-12-10T00:40:00Z",
+      "option_id": "G02-TOTAL-OVER",
+      "pick": "Over 5.5",
+      "price_decimal": 1.8,
+      "price_american": "-125",
+      "stake": 6.02,
+      "confidence": 0.56,
+      "reason": "No option clears rule 1's 5-point gap; this is the largest verified gap found, and it is within noise. Dallas scored 19 goals in its last 4 games, and Toronto has lost 14 of 18 and surrendered leads in 5 of 6 losses, with Ekman-Larsson (Toronto defence) day-to-day. Against it, Dallas's season total ",
+      "placed_at": "2026-12-09T11:01:24Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

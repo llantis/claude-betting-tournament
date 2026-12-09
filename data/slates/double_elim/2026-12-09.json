@@ -1,0 +1,475 @@
+{
+  "date": "2026-12-09",
+  "snapshot_at": "2026-12-09T10:35:50Z",
+  "min_price_decimal": 1.8,
+  "games": [
+    {
+      "game_id": "G01",
+      "event_id": "1d1338a5a4c07d81b0447543512eebc0",
+      "sport": "icehockey_nhl",
+      "commence_time": "2026-12-10T00:10:00Z",
+      "home": "New Jersey Devils",
+      "away": "Detroit Red Wings",
+      "matchup": "Detroit Red Wings @ New Jersey Devils",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G01-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "Detroit Red Wings ML",
+          "price_decimal": 2.8,
+          "price_american": "+180"
+        },
+        {
+          "id": "G01-SPREAD-HOME",
+          "market": "spreads",
+          "side": "home",
+          "point": -1.5,
+          "label": "New Jersey Devils -1.5",
+          "price_decimal": 2.2,
+          "price_american": "+120"
+        },
+        {
+          "id": "G01-TOTAL-UNDER",
+          "market": "totals",
+          "side": "under",
+          "point": 5.5,
+          "label": "Under 5.5",
+          "price_decimal": 2.14,
+          "price_american": "+114"
+        }
+      ]
+    },
+    {
+      "game_id": "G02",
+      "event_id": "7d0518c089c23ed9ebc53e6595221fd4",
+      "sport": "icehockey_nhl",
+      "commence_time": "2026-12-10T00:40:00Z",
+      "home": "Dallas Stars",
+      "away": "Toronto Maple Leafs",
+      "matchup": "Toronto Maple Leafs @ Dallas Stars",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G02-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "Toronto Maple Leafs ML",
+          "price_decimal": 2.64,
+          "price_american": "+164"
+        },
+        {
+          "id": "G02-SPREAD-HOME",
+          "market": "spreads",
+          "side": "home",
+          "point": -1.5,
+          "label": "Dallas Stars -1.5",
+          "price_decimal": 2.36,
+          "price_american": "+136"
+        },
+        {
+          "id": "G02-TOTAL-OVER",
+          "market": "totals",
+          "side": "over",
+          "point": 5.5,
+          "label": "Over 5.5",
+          "price_decimal": 1.8,
+          "price_american": "-125"
+        },
+        {
+          "id": "G02-TOTAL-UNDER",
+          "market": "totals",
+          "side": "under",
+          "point": 5.5,
+          "label": "Under 5.5",
+          "price_decimal": 2.05,
+          "price_american": "+105"
+        }
+      ]
+    },
+    {
+      "game_id": "G03",
+      "event_id": "9d1fd3f54c81ab258ef6e2ffb752b346",
+      "sport": "icehockey_nhl",
+      "commence_time": "2026-12-10T02:40:00Z",
+      "home": "Los Angeles Kings",
+      "away": "San Jose Sharks",
+      "matchup": "San Jose Sharks @ Los Angeles Kings",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G03-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "San Jose Sharks ML",
+          "price_decimal": 2.8,
+          "price_american": "+180"
+        },
+        {
+          "id": "G03-SPREAD-HOME",
+          "market": "spreads",
+          "side": "home",
+          "point": -1.5,
+          "label": "Los Angeles Kings -1.5",
+          "price_decimal": 2.2,
+          "price_american": "+120"
+        },
+        {
+          "id": "G03-TOTAL-OVER",
+          "market": "totals",
+          "side": "over",
+          "point": 6.5,
+          "label": "Over 6.5",
+          "price_decimal": 2.05,
+          "price_american": "+105"
+        },
+        {
+          "id": "G03-TOTAL-UNDER",
+          "market": "totals",
+          "side": "under",
+          "point": 6.5,
+          "label": "Under 6.5",
+          "price_decimal": 1.8,
+          "price_american": "-125"
+        }
+      ]
+    },
+    {
+      "game_id": "G04",
+      "event_id": "8742d72bd33f03a724809542a766f7d4",
+      "sport": "soccer_uefa_champs_league",
+      "commence_time": "2026-12-09T17:45:00Z",
+      "home": "Real Betis",
+      "away": "Como",
+      "matchup": "Como @ Real Betis",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G04-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "Como ML",
+          "price_decimal": 2.5,
+          "price_american": "+150"
+        },
+        {
+          "id": "G04-ML-HOME",
+          "market": "h2h",
+          "side": "home",
+          "point": null,
+          "label": "Real Betis ML",
+          "price_decimal": 2.65,
+          "price_american": "+165"
+        },
+        {
+          "id": "G04-ML-DRAW",
+          "market": "h2h",
+          "side": "draw",
+          "point": null,
+          "label": "Draw ML",
+          "price_decimal": 3.75,
+          "price_american": "+275"
+        }
+      ]
+    },
+    {
+      "game_id": "G05",
+      "event_id": "02ef18ded1d7ed2c53c83802f1b260a4",
+      "sport": "soccer_uefa_champs_league",
+      "commence_time": "2026-12-09T17:45:00Z",
+      "home": "\u0160K Slovan Bratislava",
+      "away": "Shakhtar Donetsk",
+      "matchup": "Shakhtar Donetsk @ \u0160K Slovan Bratislava",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G05-ML-HOME",
+          "market": "h2h",
+          "side": "home",
+          "point": null,
+          "label": "\u0160K Slovan Bratislava ML",
+          "price_decimal": 5.0,
+          "price_american": "+400"
+        },
+        {
+          "id": "G05-ML-DRAW",
+          "market": "h2h",
+          "side": "draw",
+          "point": null,
+          "label": "Draw ML",
+          "price_decimal": 3.95,
+          "price_american": "+295"
+        }
+      ]
+    },
+    {
+      "game_id": "G06",
+      "event_id": "90941f0ac4b961cf3e119d5dce65ccfa",
+      "sport": "soccer_uefa_champs_league",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "home": "Arsenal",
+      "away": "Real Madrid",
+      "matchup": "Real Madrid @ Arsenal",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G06-ML-HOME",
+          "market": "h2h",
+          "side": "home",
+          "point": null,
+          "label": "Arsenal ML",
+          "price_decimal": 2.3,
+          "price_american": "+130"
+        },
+        {
+          "id": "G06-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "Real Madrid ML",
+          "price_decimal": 2.9,
+          "price_american": "+190"
+        },
+        {
+          "id": "G06-ML-DRAW",
+          "market": "h2h",
+          "side": "draw",
+          "point": null,
+          "label": "Draw ML",
+          "price_decimal": 3.7,
+          "price_american": "+270"
+        }
+      ]
+    },
+    {
+      "game_id": "G07",
+      "event_id": "30e99708798a975dc6d3c7ae8f72062f",
+      "sport": "soccer_uefa_champs_league",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "home": "PSV Eindhoven",
+      "away": "Atl\u00e9tico Madrid",
+      "matchup": "Atl\u00e9tico Madrid @ PSV Eindhoven",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G07-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "Atl\u00e9tico Madrid ML",
+          "price_decimal": 1.87,
+          "price_american": "-115"
+        },
+        {
+          "id": "G07-ML-HOME",
+          "market": "h2h",
+          "side": "home",
+          "point": null,
+          "label": "PSV Eindhoven ML",
+          "price_decimal": 3.8,
+          "price_american": "+280"
+        },
+        {
+          "id": "G07-ML-DRAW",
+          "market": "h2h",
+          "side": "draw",
+          "point": null,
+          "label": "Draw ML",
+          "price_decimal": 4.1,
+          "price_american": "+310"
+        }
+      ]
+    },
+    {
+      "game_id": "G08",
+      "event_id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
+      "sport": "soccer_uefa_champs_league",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "home": "RC Lens",
+      "away": "Bod\u00f8/Glimt",
+      "matchup": "Bod\u00f8/Glimt @ RC Lens",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G08-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "Bod\u00f8/Glimt ML",
+          "price_decimal": 2.6,
+          "price_american": "+160"
+        },
+        {
+          "id": "G08-ML-HOME",
+          "market": "h2h",
+          "side": "home",
+          "point": null,
+          "label": "RC Lens ML",
+          "price_decimal": 2.5,
+          "price_american": "+150"
+        },
+        {
+          "id": "G08-ML-DRAW",
+          "market": "h2h",
+          "side": "draw",
+          "point": null,
+          "label": "Draw ML",
+          "price_decimal": 3.8,
+          "price_american": "+280"
+        }
+      ]
+    },
+    {
+      "game_id": "G09",
+      "event_id": "035ff956c73ea2a9700fef5aaa880268",
+      "sport": "soccer_uefa_champs_league",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "home": "Borussia Dortmund",
+      "away": "Inter Milan",
+      "matchup": "Inter Milan @ Borussia Dortmund",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G09-ML-HOME",
+          "market": "h2h",
+          "side": "home",
+          "point": null,
+          "label": "Borussia Dortmund ML",
+          "price_decimal": 2.7,
+          "price_american": "+170"
+        },
+        {
+          "id": "G09-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "Inter Milan ML",
+          "price_decimal": 2.4,
+          "price_american": "+140"
+        },
+        {
+          "id": "G09-ML-DRAW",
+          "market": "h2h",
+          "side": "draw",
+          "point": null,
+          "label": "Draw ML",
+          "price_decimal": 3.75,
+          "price_american": "+275"
+        }
+      ]
+    },
+    {
+      "game_id": "G10",
+      "event_id": "1acb765b628f5ee04071df556d5fe842",
+      "sport": "soccer_uefa_champs_league",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "home": "LASK",
+      "away": "Fenerbahce",
+      "matchup": "Fenerbahce @ LASK",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G10-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "Fenerbahce ML",
+          "price_decimal": 2.3,
+          "price_american": "+130"
+        },
+        {
+          "id": "G10-ML-HOME",
+          "market": "h2h",
+          "side": "home",
+          "point": null,
+          "label": "LASK ML",
+          "price_decimal": 2.9,
+          "price_american": "+190"
+        },
+        {
+          "id": "G10-ML-DRAW",
+          "market": "h2h",
+          "side": "draw",
+          "point": null,
+          "label": "Draw ML",
+          "price_decimal": 3.8,
+          "price_american": "+280"
+        }
+      ]
+    },
+    {
+      "game_id": "G11",
+      "event_id": "2de9daab886f1298c62e23c7439b5a81",
+      "sport": "soccer_uefa_champs_league",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "home": "VfB Stuttgart",
+      "away": "Lille",
+      "matchup": "Lille @ VfB Stuttgart",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G11-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "Lille ML",
+          "price_decimal": 3.45,
+          "price_american": "+245"
+        },
+        {
+          "id": "G11-ML-HOME",
+          "market": "h2h",
+          "side": "home",
+          "point": null,
+          "label": "VfB Stuttgart ML",
+          "price_decimal": 2.0,
+          "price_american": "+100"
+        },
+        {
+          "id": "G11-ML-DRAW",
+          "market": "h2h",
+          "side": "draw",
+          "point": null,
+          "label": "Draw ML",
+          "price_decimal": 3.85,
+          "price_american": "+285"
+        }
+      ]
+    },
+    {
+      "game_id": "G12",
+      "event_id": "d4ac366d8f949adc772695474ea5487e",
+      "sport": "soccer_uefa_champs_league",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "home": "Liverpool",
+      "away": "Porto",
+      "matchup": "Porto @ Liverpool",
+      "bookmaker": "draftkings",
+      "options": [
+        {
+          "id": "G12-ML-AWAY",
+          "market": "h2h",
+          "side": "away",
+          "point": null,
+          "label": "Porto ML",
+          "price_decimal": 6.0,
+          "price_american": "+500"
+        },
+        {
+          "id": "G12-ML-DRAW",
+          "market": "h2h",
+          "side": "draw",
+          "point": null,
+          "label": "Draw ML",
+          "price_decimal": 4.6,
+          "price_american": "+360"
+        }
+      ]
+    }
+  ]
+}

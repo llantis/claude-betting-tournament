@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-09",
+      "player": "sonnet-high",
+      "model": "sonnet",
+      "effort": "high",
+      "sport": "soccer_uefa_champs_league",
+      "matchup": "Real Madrid @ Arsenal",
+      "game_id": "90941f0ac4b961cf3e119d5dce65ccfa",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "option_id": "G06-ML-HOME",
+      "pick": "Arsenal ML",
+      "price_decimal": 2.3,
+      "price_american": "+130",
+      "stake": 1.0,
+      "confidence": 0.45,
+      "reason": "Arsenal at home in strong form; +130 implies ~43.5% and the market looks slightly underrated on them versus Real Madrid's away form.",
+      "placed_at": "2026-12-09T11:01:24Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-09",
+      "player": "sonnet-high",
+      "model": "sonnet",
+      "effort": "high",
+      "sport": "soccer_uefa_champs_league",
+      "matchup": "Lille @ VfB Stuttgart",
+      "game_id": "2de9daab886f1298c62e23c7439b5a81",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "option_id": "G11-ML-HOME",
+      "pick": "VfB Stuttgart ML",
+      "price_decimal": 2.0,
+      "price_american": "+100",
+      "stake": 1.0,
+      "confidence": 0.5,
+      "reason": "Stuttgart at home vs Lille, who are a weaker away side; even money slightly undervalues the home side.",
+      "placed_at": "2026-12-09T11:01:24Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

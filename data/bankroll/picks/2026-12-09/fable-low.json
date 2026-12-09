@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-09",
+      "player": "fable-low",
+      "model": "fable",
+      "effort": "low",
+      "sport": "soccer_uefa_champs_league",
+      "matchup": "Atl\u00e9tico Madrid @ PSV Eindhoven",
+      "game_id": "30e99708798a975dc6d3c7ae8f72062f",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "option_id": "G07-ML-AWAY",
+      "pick": "Atl\u00e9tico Madrid ML",
+      "price_decimal": 1.87,
+      "price_american": "-115",
+      "stake": 1.0,
+      "confidence": 0.51,
+      "reason": "No verified edge claimed: single minimum-stake bet per my rules. No football on the slate and my rules bar totals and base-rate puck lines, so I took the moneyline in my 1.70-2.00 band with the lowest market margin (Atletico Madrid at 1.87 in a 3-way market). Confidence is the vig-free market probab",
+      "placed_at": "2026-12-09T11:01:24Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

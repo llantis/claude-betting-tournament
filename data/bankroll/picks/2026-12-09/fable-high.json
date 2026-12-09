@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-09",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Detroit Red Wings @ New Jersey Devils",
+      "game_id": "1d1338a5a4c07d81b0447543512eebc0",
+      "commence_time": "2026-12-10T00:10:00Z",
+      "option_id": "G01-ML-HOME",
+      "pick": "New Jersey Devils ML",
+      "price_decimal": 1.46,
+      "price_american": "-217",
+      "stake": 1.0,
+      "confidence": 0.67,
+      "reason": "Joint-shortest favourite in my 1.40-1.80 range. Verified via NHL API: Devils 23-8-0 (+37 GD, 13-3-0 home, W8, won last two 7-4 and 9-2) host 10-16-3 Detroit (-15 GD, L4); Hellebuyck (13-1-0, .911) is rested since 12/7 against Gibson at .862. Preferred over the Kings at the same price (rest gap vs Sa",
+      "placed_at": "2026-12-09T11:01:24Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}
