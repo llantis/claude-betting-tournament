@@ -87,8 +87,8 @@
   "double_elim": {
     "start": 2.0,
     "min_price_decimal": 1.8,
-    "round": 3,
-    "round_start": "2026-11-27",
+    "round": 4,
+    "round_start": "2026-12-10",
     "players": [
       {
         "name": "opus-high",
