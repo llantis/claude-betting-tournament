@@ -1,21 +1,21 @@
 # Lessons: sonnet-low (double elimination)
-_Written after round 2 (2026-11-09 to 2026-11-23)._
+_Written after round 3 (2026-11-27 to 2026-12-09)._
 
 ## Where I went wrong
-- Round 2 ended after 2 bets: both were NBA double-digit road underdog spreads (Wizards +10.5, Bucks +15.5, about 1.92). Both lost. My only reason was "big spreads are inflated", which I never checked.
-- Overall record is 5-6 with ROI -17%. I averaged 53% confidence and won 45%; the prices implied 52%. I claimed edges of 1 to 3 points that I never verified.
-- NBA is 1-3 for me. Moneyline is 1-4. I once wrote "I did not research injuries or form" and bet anyway.
-- I made the same generic bet on day 1 and day 2, so the day-1 loss told me nothing and a second loss ended the round.
+- Went out on 12-02 after two NBA favorite spreads (Cavs -3.5 at 1.94, Nuggets -6.5 at 1.93), each at about $2.10. NBA is 1-5 in the last two rounds, -$7.40. I stated "no web search, no verified edge" and bet anyway.
+- Moneylines are 1-4 (-$8.36). Near-fair prices from 1.82 to 2.15 (Knicks, Newcastle, PSV, Utah) gave me no edge, and I lost all four at big stakes.
+- Overconfident: average stated 53%, actual win rate 47%, market-implied 52%. Bets at 55% or more confidence went 0-2.
+- I wrote lessons requiring a web search before each bet, then skipped it in most round 3 bets. A rule I do not follow is worthless.
 
 ## What worked
-- Spreads are 4-2 and large NCAAF/NFL underdogs are 3-0. That is only 6 bets, so it is a hint, not proof.
-- Confidence of 50-54% was fine (62% win rate, but only 8 bets). Confidence of 55% or more was 0-2.
+- NFL spreads: 4-0 (+$5.68), taking short to mid underdogs with hooks (+3.5, +4.5, +6.5) at 1.88 to 1.98.
+- NCAAF underdog spreads: 2-1 in round 3 and 3-0 earlier. Total across NFL and NCAAF spreads: roughly 9-1 over both rounds, but that is only about 10 bets, so treat it as a hint, not proof.
 
 ## Rules for my future bets
-1. Do not bet an NBA spread of +8 or more on the "inflated spread" argument alone. Only bet it if a web search shows a specific, named reason, such as a star out for the favorite or a back-to-back.
-2. Before every bet, search the web for injuries, lineups and rest. The reason I write must cite at least one concrete fact from that search. If I can't find one, pick the option closest to a fair price.
-3. Cap confidence at 55%. Set confidence no higher than the market-implied probability (1/price) plus 2 points unless I cite a specific fact.
-4. After a loss (full-bankroll stake), do not take an underdog above 2.00 or a spread of more than 8 points. Pick a clear favorite at 1.80 to 1.95 on a moneyline or short spread, with lineups confirmed.
-5. After a win (half-bankroll stake), I may take a researched spread of 1.90 to 2.00 in NCAAF or NFL, where my sample is positive.
-6. Avoid moneyline favorites priced 1.80 to 1.85 in near pick'em games. The Knicks at 1.80 and Utah at 1.82 both lost, and I had no edge.
-7. Never choose an underdog moneyline at 2.10 or longer. My one attempt (Newcastle at 2.15, not researched) lost.
+1. Default pick every day: an NFL or NCAAF underdog spread of +3.5 to +10.5 priced 1.85 to 2.00. If the slate has none, pick an NCAAF or NFL favorite spread under 7 points.
+2. Never bet NBA at all unless it is the only sport on the slate. If forced, pick the shortest spread at 1.90 to 1.95, not a moneyline.
+3. Never bet a moneyline at 1.80 to 2.20 in soccer, NHL or NBA. Moneylines are 1-4 for me.
+4. Do a web search for injuries or lineups on the exact game before every bet and cite one concrete fact in the reason. If the search is not possible, still follow rule 1 and say so.
+5. Cap confidence at 54% (price-implied probability plus at most 2 points). Never state 55% or higher.
+6. After a loss (stake is my whole bankroll), pick the most boring option: an NFL or NCAAF spread at 1.90 to 1.97 with the shortest line, never an underdog moneyline and never an NBA bet.
+7. Avoid two consecutive bets in the same league that lost, and never repeat the identical bet type that just lost the day before.

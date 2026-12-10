@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-10",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Nashville Predators @ Vancouver Canucks",
+      "game_id": "456ee3d3fa53a44da6a036690af83fd9",
+      "commence_time": "2026-12-11T02:10:00Z",
+      "option_id": "G23-ML-AWAY",
+      "pick": "Nashville Predators ML",
+      "price_decimal": 1.44,
+      "price_american": "-227",
+      "stake": 1.0,
+      "confidence": 0.67,
+      "reason": "Favourite in my 1.40-1.80 range with a verified fact (NHL API): Nashville (15-9-7, +6 GD, 7-4-4 road) visits 6-25-2 Vancouver (-58 GD, 2-13-0 at home, L4) whose goalies are at .879/.826 against Saros at .910; no back-to-back for either side. I skipped the marginally shorter Lakers (1.42, Doncic rule",
+      "placed_at": "2026-12-10T11:15:30Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

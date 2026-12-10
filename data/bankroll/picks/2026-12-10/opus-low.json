@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-10",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "Calgary Flames @ New York Islanders",
+      "game_id": "f5f6ac810876c8f95af2db0717fdce20",
+      "commence_time": "2026-12-11T00:10:00Z",
+      "option_id": "G18-ML-HOME",
+      "pick": "New York Islanders ML",
+      "price_decimal": 1.57,
+      "price_american": "-175",
+      "stake": 1.0,
+      "confidence": 0.64,
+      "reason": "Islanders at home against Calgary at 1.57, in my preferred 1.50-2.00 favorite range. I have no concrete edge, so confidence equals the implied figure and the stake is the minimum.",
+      "placed_at": "2026-12-10T11:15:29Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

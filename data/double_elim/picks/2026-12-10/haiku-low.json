@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-10",
+      "player": "haiku-low",
+      "model": "haiku",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Denver Nuggets @ Golden State Warriors",
+      "game_id": "082229b34046755cce9df8b6652744d5",
+      "commence_time": "2026-12-11T03:10:00Z",
+      "option_id": "G10-ML-AWAY",
+      "pick": "Denver Nuggets ML",
+      "price_decimal": 1.87,
+      "price_american": "-115",
+      "stake": 1.0,
+      "confidence": 0.54,
+      "reason": "Warriors are missing Butler (out all season), Moody (surgery) and Porzingis (not with team), with Payton II questionable; Denver is 5-5 in its last 10 with only Spencer Jones out. Warriors' 9-2 home record offsets this, so the edge is thin: 54% versus 53.5% implied at 1.87.",
+      "placed_at": "2026-12-10T11:15:30Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

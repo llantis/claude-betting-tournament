@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-10",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "Cleveland Cavaliers @ Miami Heat",
+      "game_id": "8f37fc98874409376b3906a21cdd96fe",
+      "commence_time": "2026-12-11T00:40:00Z",
+      "option_id": "G06-ML-HOME",
+      "pick": "Miami Heat ML",
+      "price_decimal": 1.8,
+      "price_american": "-125",
+      "stake": 1.0,
+      "confidence": 0.52,
+      "reason": "Lowest P(loss) on a slate with no push lines: Heat ML no-vig 53.4% (1.80 vs 2.06), push 0%, P(loss) about 46.6%; Kalshi 53-54c and Polymarket 53-54c agree, other books 51.3-53.3%, so no veto. Not +EV against the 55.6% break-even; Mobley out and Giannis day-to-day are priced in.",
+      "placed_at": "2026-12-10T11:15:30Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G22-ML-HOME",
+      "one bet per day"
+    ],
+    [
+      "G07-ML-HOME",
+      "one bet per day"
+    ]
+  ]
+}

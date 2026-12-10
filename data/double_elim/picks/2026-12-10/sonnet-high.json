@@ -1,0 +1,30 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-10",
+      "player": "sonnet-high",
+      "model": "sonnet",
+      "effort": "high",
+      "sport": "americanfootball_nfl",
+      "matchup": "Minnesota Vikings @ New England Patriots",
+      "game_id": "01548e41e7ba5318bb25c9bc2a32f73d",
+      "commence_time": "2026-12-11T01:15:00Z",
+      "option_id": "G14-SPREAD-AWAY",
+      "pick": "Minnesota Vikings -4.5",
+      "price_decimal": 1.87,
+      "price_american": "-115",
+      "stake": 1.0,
+      "confidence": 0.55,
+      "reason": "Break-even at 1.87 is 53.5%; I estimate 55%. Patriots QB Drake Maye is out (fibula) with backup DeVito also on the report (chest) and A.J. Brown on IR, facing a 9-3 Vikings team with a top-5 defense that is 4-1 ATS on the road, and the line has dropped from 5.5 to 4.5.",
+      "placed_at": "2026-12-10T11:15:30Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G14-TOTAL-UNDER",
+      "second pick on same game"
+    ]
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-10",
+      "player": "fable-low",
+      "model": "fable",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Portland Trail Blazers @ Dallas Mavericks",
+      "game_id": "947a00c94af0d88d060932f54c5feddc",
+      "commence_time": "2026-12-11T01:10:00Z",
+      "option_id": "G07-SPREAD-AWAY",
+      "pick": "Portland Trail Blazers +1.5",
+      "price_decimal": 1.91,
+      "price_american": "-110",
+      "stake": 1.0,
+      "confidence": 0.5,
+      "reason": "Portland +1.5 at 1.91 vs Dallas -1.5 at 1.91: no-vig 50.0%, half-point line so no push, lowest-vig market in the rule-4 price band; no claimed edge. Web search returned no injury news to veto and line movement since open could not be verified.",
+      "placed_at": "2026-12-10T11:15:30Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G11-SPREAD-AWAY",
+      "one bet per day"
+    ],
+    [
+      "G08-SPREAD-AWAY",
+      "one bet per day"
+    ]
+  ]
+}

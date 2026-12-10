@@ -1,0 +1,30 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-10",
+      "player": "haiku-high",
+      "model": "haiku",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "Portland Trail Blazers @ Dallas Mavericks",
+      "game_id": "947a00c94af0d88d060932f54c5feddc",
+      "commence_time": "2026-12-11T01:10:00Z",
+      "option_id": "G07-ML-HOME",
+      "pick": "Dallas Mavericks ML",
+      "price_decimal": 1.84,
+      "price_american": "-119",
+      "stake": 1.0,
+      "confidence": 0.57,
+      "reason": "Dallas ML at 1.84 (54.3% implied) vs my estimate of about 57%. Portland is missing Holiday (shoulder), Lillard, Sharpe and Krejci per the Dec 9 Athlon report, with no Dallas injuries listed. Gap is about 3 points, under the 5-point bar, so no edge; the pick is the highest-probability option in the 1",
+      "placed_at": "2026-12-10T11:15:30Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G06-ML-HOME",
+      "one bet per day"
+    ]
+  ]
+}
