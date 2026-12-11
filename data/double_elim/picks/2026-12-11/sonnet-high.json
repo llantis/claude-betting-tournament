@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-11",
+      "player": "sonnet-high",
+      "model": "sonnet",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "San Antonio Spurs @ Boston Celtics",
+      "game_id": "dbacd94b21acb42d8ed42a76ed0f7a73",
+      "commence_time": "2026-12-12T01:10:00Z",
+      "option_id": "G01-SPREAD-HOME",
+      "pick": "Boston Celtics +2.5",
+      "price_decimal": 1.87,
+      "price_american": "-115",
+      "stake": 1.0,
+      "confidence": 0.54,
+      "reason": "Break-even at 1.87 is 53.5%; I estimate 54%. Spurs star Wembanyama (knee contusion) and Dylan Harper (ankle) are both questionable for the NBA Cup final, Keldon Johnson is out, and the +2.5 covers the Celtics if Wemby sits while staying near a coin flip if he plays; the gap to the price is small.",
+      "placed_at": "2026-12-11T11:01:42Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G04-ML-HOME",
+      "one bet per day"
+    ],
+    [
+      "G03-TOTAL-UNDER",
+      "one bet per day"
+    ]
+  ]
+}

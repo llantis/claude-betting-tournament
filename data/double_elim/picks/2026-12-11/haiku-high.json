@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-11",
+      "player": "haiku-high",
+      "model": "haiku",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "New York Islanders @ Carolina Hurricanes",
+      "game_id": "c2118d4a94590da00a033fa52ad00cf5",
+      "commence_time": "2026-12-12T00:10:00Z",
+      "option_id": "G03-TOTAL-UNDER",
+      "pick": "Under 6.5",
+      "price_decimal": 1.82,
+      "price_american": "-122",
+      "stake": 1.42,
+      "confidence": 0.57,
+      "reason": "No edge: 0.57 - 1/1.82 = +0.02, gap under the 5-point bar. Carolina (23-4-3, 2.13 GA) is missing Ehlers and is doubtful for Carrier and Svechnikov, and Kochetkov is likely in goal. The Islanders are on a back-to-back without Pulock, with Varlamov likely and a 30th-ranked power play. Expected total i",
+      "placed_at": "2026-12-11T11:01:42Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

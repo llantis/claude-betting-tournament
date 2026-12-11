@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-11",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "San Antonio Spurs @ Boston Celtics",
+      "game_id": "dbacd94b21acb42d8ed42a76ed0f7a73",
+      "commence_time": "2026-12-12T01:10:00Z",
+      "option_id": "G01-SPREAD-HOME",
+      "pick": "Boston Celtics +2.5",
+      "price_decimal": 1.87,
+      "price_american": "-115",
+      "stake": 1.4,
+      "confidence": 0.5,
+      "reason": "Celtics +2.5 at 1.87: no-vig 51.05% (vs Spurs -2.5 at 1.95), push 0%, P(loss) about 49%; Kalshi 51-52c and Polymarket 52.5c agree, so no veto. It is within 1 point of Red Wings ML (P(loss) 48.3%), so rule 5 takes the NBA spread; not +EV against the 53.5% break-even, and Wembanyama's questionable kne",
+      "placed_at": "2026-12-11T11:01:42Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G04-ML-HOME",
+      "one bet per day"
+    ],
+    [
+      "G03-TOTAL-UNDER",
+      "one bet per day"
+    ]
+  ]
+}

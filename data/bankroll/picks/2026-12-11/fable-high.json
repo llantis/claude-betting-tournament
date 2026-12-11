@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-11",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Calgary Flames @ Philadelphia Flyers",
+      "game_id": "4563ee054876f9ae7b70e88f7c86041f",
+      "commence_time": "2026-12-12T00:10:00Z",
+      "option_id": "G02-ML-HOME",
+      "pick": "Philadelphia Flyers ML",
+      "price_decimal": 1.52,
+      "price_american": "-192",
+      "stake": 1.0,
+      "confidence": 0.64,
+      "reason": "Shortest-priced favourite in my 1.40-1.80 range with a verified rest gap (NHL API): Calgary played at the Islanders last night and is on a road back-to-back with Wolf having played the full game, while the Flyers have been off since 12/8. Flyers are weak themselves (10-17-6, L5, Vladar on IR), so mi",
+      "placed_at": "2026-12-11T11:01:42Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-11",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "San Antonio Spurs @ Boston Celtics",
+      "game_id": "dbacd94b21acb42d8ed42a76ed0f7a73",
+      "commence_time": "2026-12-12T01:10:00Z",
+      "option_id": "G01-SPREAD-AWAY",
+      "pick": "San Antonio Spurs -2.5",
+      "price_decimal": 1.95,
+      "price_american": "-105",
+      "stake": 1.0,
+      "confidence": 0.53,
+      "reason": "Spurs are the stronger team; at -105 the spread is slightly cheap relative to the -135 moneyline.",
+      "placed_at": "2026-12-11T11:01:41Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-11",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "New York Islanders @ Carolina Hurricanes",
+      "game_id": "c2118d4a94590da00a033fa52ad00cf5",
+      "commence_time": "2026-12-12T00:10:00Z",
+      "option_id": "G03-SPREAD-AWAY",
+      "pick": "New York Islanders +1.5",
+      "price_decimal": 2.3,
+      "price_american": "+130",
+      "stake": 1.0,
+      "confidence": 0.45,
+      "reason": "Islanders' defensive, low-scoring style keeps games within a goal more often than the +130 price implies against a -400 favorite.",
+      "placed_at": "2026-12-11T11:01:41Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

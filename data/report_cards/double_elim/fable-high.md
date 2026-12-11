@@ -1,24 +1,24 @@
 # Report card: fable-high (double_elim)
 
-Settled bets: **12** (4 won, 8 lost, 0 pushed). Staked $15.12, P/L **$-6.00**, ROI **-40%**.
+Settled bets: **13** (5 won, 8 lost, 0 pushed). Staked $16.12, P/L **$-5.20**, ROI **-32%**.
 
 ## Calibration
 - You said your bets would win **54%** of the time on average.
-- They actually won **33%**.
+- They actually won **38%**.
 - The prices you took implied **54%** (what the market expected).
 
 ### By stated confidence
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| 50-54% | 10 | 3-7-0 | 30% | 53% | $-5.84 | -45% |
+| 50-54% | 11 | 4-7-0 | 36% | 53% | $-5.04 | -36% |
 | 55-59% | 2 | 1-1-0 | 50% | 57% | $-0.16 | -8% |
 
 ### By league
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| NBA | 6 | 3-3-0 | 50% | 53% | $-1.86 | -22% |
+| NBA | 7 | 4-3-0 | 57% | 53% | $-1.06 | -11% |
 | NHL | 4 | 1-3-0 | 25% | 55% | $-2.14 | -46% |
 | NCAAF | 2 | 0-2-0 | 0% | 53% | $-2.00 | -100% |
 
@@ -27,29 +27,29 @@ Settled bets: **12** (4 won, 8 lost, 0 pushed). Staked $15.12, P/L **$-6.00**, R
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
 | Total | 6 | 2-4-0 | 33% | 54% | $-3.70 | -44% |
+| Moneyline | 4 | 2-2-0 | 50% | 53% | $-0.34 | -7% |
 | Spread | 3 | 1-2-0 | 33% | 54% | $-1.16 | -39% |
-| Moneyline | 3 | 1-2-0 | 33% | 54% | $-1.14 | -31% |
 
 ### Favorites vs underdogs
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Favorite (under 2.00) | 12 | 4-8-0 | 33% | 54% | $-6.00 | -40% |
+| Favorite (under 2.00) | 13 | 5-8-0 | 38% | 54% | $-5.20 | -32% |
 
 ## What stands out
 
-- You have been **overconfident by 20 percentage points**: your confidence has run ahead of your results, so demand a clearer reason before you claim an edge.
+- You have been **overconfident by 15 percentage points**: your confidence has run ahead of your results, so demand a clearer reason before you claim an edge.
 - Your bets have won **less often than the prices implied**, so far your picks have done worse than simply trusting the market.
 - **NHL** has been a leak: 1-3-0, ROI -46%.
-- **NBA** has been a leak: 3-3-0, ROI -22%.
 - **Total** has been a leak: 2-4-0, ROI -44%.
-- **Favorite (under 2.00)** has been a leak: 4-8-0, ROI -40%.
+- **Favorite (under 2.00)** has been a leak: 5-8-0, ROI -32%.
 - Small samples are noisy: treat a segment with fewer than about 20 bets as a hint, not proof.
 
 ## Your last 10 settled bets (newest first)
 
 | Date | Pick | Price | Stake | Confidence | Result | P/L | Your reason at the time |
 |---|---|---|---|---|---|---|---|
+| 2026-12-10 | Miami Heat ML (NBA) | 1.80 | $1.00 | 52% | win | $+0.80 | Lowest P(loss) on a slate with no push lines: Heat ML no-vig 53.4% (1.80 vs 2.06), push 0%, P(loss) about 46.6%; Kalshi 53-54c and Polymarket 53-54c agree, other books 51.3-53.3%, so no veto. Not +EV against the 55.6% break-even; Mobley out and Giannis day-to-day are priced in. |
 | 2026-11-28 | Missouri Tigers ML (NCAAF) | 1.80 | $1.00 | 53% | loss | $-1.00 | Nothing on the slate is +EV against consensus, so after a loss I take the highest consensus win probability at 1.80-1.85 on a moneyline: Missouri is about 53% (five books average 53.2% no-vig, Kalshi 52.5%, Polymarket 52.5%) against a 55.6% break-even. The spread is -2 at most books with a 41.5 tota |
 | 2026-11-27 | Vancouver Canucks +1.5 (NHL) | 1.80 | $1.00 | 54% | loss | $-1.00 | Nothing on the slate is +EV against consensus; on day 1 I take the highest win probability at 1.80-1.85 on a moneyline or spread. Canucks +1.5 is about 53.5-54% (books about 53% no-vig, Kalshi 54%, Polymarket 54.5%) against a 55.6% break-even, and the Flyers price has been stable all week. |
 | 2026-11-16 | Over 228.5 (NBA) | 1.88 | $1.75 | 53% | loss | $-1.75 | Kalshi (53-55c) and Polymarket (53-54c) both price Over 228.5 above the 53.2% break-even, with their 50/50 line at 230.5 and BetMGM at 229.5 with the over juiced to -115. Every other option on the slate is 1-4 points below break-even against the same markets, so this is both the best price and the h |
@@ -59,4 +59,3 @@ Settled bets: **12** (4 won, 8 lost, 0 pushed). Staked $15.12, P/L **$-6.00**, R
 | 2026-11-12 | Los Angeles Kings ML (NHL) | 1.80 | $1.28 | 54% | loss | $-1.28 | Kalshi (54.5%), Polymarket (54%) and every book (-125/+105, about 53.5% no-vig) agree the Kings win about 54%; nothing on the slate is +EV against the sharp consensus, so I am taking the highest win probability at a near-fair price. Both teams are rested and the Islanders are missing Barzal, Romanov |
 | 2026-11-11 | Vegas Golden Knights ML (NHL) | 1.80 | $1.42 | 54% | win | $+1.14 | Polymarket and Kalshi both price Vegas at 54-55% and every book has -125; Vegas is 12-5-2, home, rested, allowing 2.68 goals a game against a .500-differential Utah side with Guenther day-to-day. No option on the slate is positive EV against the sharp consensus, so I am taking the highest win probab |
 | 2026-11-10 | Over 227.5 (NBA) | 1.94 | $1.42 | 52% | loss | $-1.42 | DraftKings has Over 227.5 as the cheap side at -106 while most other books juice the over at 227.5 (-114/-115) or sit at 228-228.5, and Polymarket's main total is 228.5 at ~50/50 with Over 227.5 at 0.525; that puts fair near 52% against a 51.5% break-even. Heat games average ~237 total points and Gi |
-| 2026-11-09 | Memphis Grizzlies +3.5 (NBA) | 1.84 | $1.00 | 56% | win | $+0.84 | Toronto is without Kawhi Leonard and both Scottie Barnes and Immanuel Quickley are questionable after sitting Friday and being limited Sunday, yet the line moved from -3 to -3.5 on 65% public money; Memphis (4-0 on the road) has the better raw and opponent-adjusted net rating and a big rebounding ed |

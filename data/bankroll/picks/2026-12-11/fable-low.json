@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-11",
+      "player": "fable-low",
+      "model": "fable",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "New York Rangers @ Detroit Red Wings",
+      "game_id": "07afdff9a3d27435fe0f66e6b6c563e5",
+      "commence_time": "2026-12-12T00:10:00Z",
+      "option_id": "G04-ML-AWAY",
+      "pick": "New York Rangers ML",
+      "price_decimal": 1.98,
+      "price_american": "-102",
+      "stake": 1.0,
+      "confidence": 0.48,
+      "reason": "No verified edge claimed: single minimum-stake bet per my rules. No football on the slate and my rules bar totals, base-rate puck lines and NBA spreads without a lineup edge, so I took the best-priced near-even moneyline in my 1.70-2.00 band (Rangers at 1.98 vs 1.85 on the other side). Confidence is",
+      "placed_at": "2026-12-11T11:01:42Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-11",
+      "player": "haiku-low",
+      "model": "haiku",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "New York Rangers @ Detroit Red Wings",
+      "game_id": "07afdff9a3d27435fe0f66e6b6c563e5",
+      "commence_time": "2026-12-12T00:10:00Z",
+      "option_id": "G04-ML-HOME",
+      "pick": "Detroit Red Wings ML",
+      "price_decimal": 1.85,
+      "price_american": "-118",
+      "stake": 1.0,
+      "confidence": 0.52,
+      "reason": "Detroit moneyline at 1.85 is the favorite-side option in the 1.80 to 2.00 band with no longshot exposure. No verified injury, goalie or form fact was found (search returned only schedule and preview pages), so confidence is held just below the implied 54.1% and there is no claimed edge.",
+      "placed_at": "2026-12-11T11:01:42Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

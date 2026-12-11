@@ -1,0 +1,30 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-11",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "New York Rangers @ Detroit Red Wings",
+      "game_id": "07afdff9a3d27435fe0f66e6b6c563e5",
+      "commence_time": "2026-12-12T00:10:00Z",
+      "option_id": "G04-ML-HOME",
+      "pick": "Detroit Red Wings ML",
+      "price_decimal": 1.85,
+      "price_american": "-118",
+      "stake": 1.4,
+      "confidence": 0.51,
+      "reason": "Half-bankroll day, not all-in ($1.40 of $2.80). Red Wings ML 1.85 vs Rangers 1.98: 54.1% implied, 51.7% margin-removed, my estimate 51%. No named fact the price ignores, so per rule 4 I take the in-range (1.40-2.10) moneyline with the highest margin-removed win chance.",
+      "placed_at": "2026-12-11T11:01:42Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G04-ML-AWAY",
+      "second pick on same game"
+    ]
+  ]
+}

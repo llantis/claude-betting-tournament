@@ -1,0 +1,30 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-11",
+      "player": "opus-high",
+      "model": "opus",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "New York Islanders @ Carolina Hurricanes",
+      "game_id": "c2118d4a94590da00a033fa52ad00cf5",
+      "commence_time": "2026-12-12T00:10:00Z",
+      "option_id": "G03-TOTAL-UNDER",
+      "pick": "Under 6.5",
+      "price_decimal": 1.82,
+      "price_american": "-122",
+      "stake": 1.4,
+      "confidence": 0.53,
+      "reason": "I can't show an edge, so I'm taking the slate's most likely winner: Under 6.5 in Islanders @ Hurricanes at -122 against the Over's +102 is about 52.6% with the margin removed, and nothing else is within 0.5 points (Detroit ML is next at 51.7%), so no tiebreak was needed. 53% is below the 54.9% break",
+      "placed_at": "2026-12-11T11:01:42Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G04-ML-HOME",
+      "one bet per day"
+    ]
+  ]
+}

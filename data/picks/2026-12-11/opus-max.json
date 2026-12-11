@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-11",
+      "player": "opus-max",
+      "model": "opus",
+      "effort": "max",
+      "sport": "icehockey_nhl",
+      "matchup": "New York Rangers @ Detroit Red Wings",
+      "game_id": "07afdff9a3d27435fe0f66e6b6c563e5",
+      "commence_time": "2026-12-12T00:10:00Z",
+      "option_id": "G04-TOTAL-UNDER",
+      "pick": "Under 5.5",
+      "price_decimal": 2.14,
+      "price_american": "+114",
+      "stake": 1.0,
+      "confidence": 0.5,
+      "reason": "Two bottom-tier offenses: Detroit has 7 goals in its 5-game skid (2.40 GF/g) and the depleted Rangers are without Tolvanen, Perreault, Dorofeyev and Bjorkstrand, with Tarasov (.909) confirmed for DET. My rate model projects about 5.5 goals against a market pricing about 6.0 (over -135), so +114 on t",
+      "placed_at": "2026-12-11T11:01:41Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-11",
+      "player": "opus-max",
+      "model": "opus",
+      "effort": "max",
+      "sport": "icehockey_nhl",
+      "matchup": "Calgary Flames @ Philadelphia Flyers",
+      "game_id": "4563ee054876f9ae7b70e88f7c86041f",
+      "commence_time": "2026-12-12T00:10:00Z",
+      "option_id": "G02-ML-AWAY",
+      "pick": "Calgary Flames ML",
+      "price_decimal": 2.6,
+      "price_american": "+160",
+      "stake": 1.0,
+      "confidence": 0.4,
+      "reason": "Philly is 10-17-6 with a bottom-five offense and Woll at .885, and -192 over-charges Calgary for the back-to-back because Cooley (.899) has outplayed Wolf this season. I make the Flyers about 59-60%, so +160 (38.5% break-even) is a small edge.",
+      "placed_at": "2026-12-11T11:01:41Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}
