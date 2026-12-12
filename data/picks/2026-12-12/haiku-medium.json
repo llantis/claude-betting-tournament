@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-12",
+      "player": "haiku-medium",
+      "model": "haiku",
+      "effort": "medium",
+      "sport": "basketball_nba",
+      "matchup": "Denver Nuggets @ Utah Jazz",
+      "game_id": "35922eac8c75252400466bad9209f15b",
+      "commence_time": "2026-12-13T02:40:00Z",
+      "option_id": "G07-SPREAD-AWAY",
+      "pick": "Denver Nuggets -5.5",
+      "price_decimal": 1.91,
+      "price_american": "-110",
+      "stake": 1.0,
+      "confidence": 0.56,
+      "reason": "Utah is missing Jaren Jackson Jr. and Josh Green, so Denver should win comfortably; a 5.5-point cover is more likely than the 1.91 price implies (about 52%).",
+      "placed_at": "2026-12-12T11:07:50Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-12",
+      "player": "haiku-medium",
+      "model": "haiku",
+      "effort": "medium",
+      "sport": "soccer_epl",
+      "matchup": "Leeds United @ Liverpool",
+      "game_id": "6531f078db2bf0b53d3ea3c067f0ea9d",
+      "commence_time": "2026-12-12T15:00:00Z",
+      "option_id": "G25-ML-HOME",
+      "pick": "Liverpool ML",
+      "price_decimal": 2.0,
+      "price_american": "+100",
+      "stake": 1.0,
+      "confidence": 0.56,
+      "reason": "Liverpool at home vs Leeds at 2.00 implies 50%; despite missing Gravenberch, Bradley, Ekitike and two suspensions, the price looks generous. Van Dijk's fitness is a risk.",
+      "placed_at": "2026-12-12T11:07:50Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

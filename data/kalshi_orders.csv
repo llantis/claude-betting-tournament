@@ -375,16 +375,33 @@ date,competition,player,option_id,pick,ticker,side,price,count,cost,order_id,sta
 2026-12-10,double_elim,fable-low,G07-SPREAD-AWAY,Portland Trail Blazers +1.5,KXNBASPREAD-26DEC10PORDAL-DAL2,no,0.53,1,0.53,01a25faa-e120-7606-bdcc-96d423ce57fb,executed,1,loss,-0.53,,2026-12-10T11:15:42Z
 2026-12-11,flat,opus-max,G04-TOTAL-UNDER,Under 5.5,KXNHLTOTAL-26DEC11NYRDET-6,no,1.0,,,,,,,,no usable ask (1.0),2026-12-11T11:01:56Z
 2026-12-11,flat,opus-max,G02-ML-AWAY,Calgary Flames ML,KXNHLGAME-26DEC11CGYPHI-CGY,yes,1.0,,,,,,,,no usable ask (1.0),2026-12-11T11:01:56Z
-2026-12-11,flat,opus-low,G01-SPREAD-AWAY,San Antonio Spurs -2.5,KXNBASPREAD-26DEC11SASBOS-SAS3,yes,0.49,2,0.98,01a264c4-5470-73a4-9f7b-b9642bca0f67,executed,2,,,,2026-12-11T11:01:56Z
+2026-12-11,flat,opus-low,G01-SPREAD-AWAY,San Antonio Spurs -2.5,KXNBASPREAD-26DEC11SASBOS-SAS3,yes,0.49,2,0.98,01a264c4-5470-73a4-9f7b-b9642bca0f67,executed,2,loss,-0.98,,2026-12-11T11:01:56Z
 2026-12-11,flat,opus-low,G03-SPREAD-AWAY,New York Islanders +1.5,KXNHLSPREAD-26DEC11NYICAR-CAR2,no,1.0,,,,,,,,no usable ask (1.0),2026-12-11T11:01:56Z
 2026-12-11,flat,sonnet-high,G05-SPREAD-HOME,San Jose Sharks +1.5,KXNHLSPREAD-26DEC11LASJ-LA2,no,1.0,,,,,,,,no usable ask (1.0),2026-12-11T11:01:56Z
 2026-12-11,flat,sonnet-high,G04-SPREAD-AWAY,New York Rangers +1.5,KXNHLSPREAD-26DEC11NYRDET-DET2,no,1.0,,,,,,,,no usable ask (1.0),2026-12-11T11:01:56Z
 2026-12-11,flat,sonnet-high,G02-SPREAD-AWAY,Calgary Flames +1.5,KXNHLSPREAD-26DEC11CGYPHI-PHI2,no,1.0,,,,,,,,no usable ask (1.0),2026-12-11T11:01:56Z
 2026-12-11,double_elim,opus-high,G03-TOTAL-UNDER,Under 6.5,KXNHLTOTAL-26DEC11NYICAR-7,no,1.0,,,,,,,,no usable ask (1.0),2026-12-11T11:01:56Z
 2026-12-11,double_elim,opus-low,G04-ML-HOME,Detroit Red Wings ML,KXNHLGAME-26DEC11NYRDET-DET,yes,0.0,,,,,,,,no usable ask (0.0),2026-12-11T11:01:56Z
-2026-12-11,double_elim,sonnet-high,G01-SPREAD-HOME,Boston Celtics +2.5,KXNBASPREAD-26DEC11SASBOS-SAS3,no,0.52,1,0.52,01a264c4-5858-77fc-bbc7-034c84bd3d46,executed,1,,,,2026-12-11T11:01:56Z
+2026-12-11,double_elim,sonnet-high,G01-SPREAD-HOME,Boston Celtics +2.5,KXNBASPREAD-26DEC11SASBOS-SAS3,no,0.52,1,0.52,01a264c4-5858-77fc-bbc7-034c84bd3d46,executed,1,win,0.48,,2026-12-11T11:01:56Z
 2026-12-11,double_elim,sonnet-low,G03-TOTAL-UNDER,Under 6.5,KXNHLTOTAL-26DEC11NYICAR-7,no,1.0,,,,,,,,no usable ask (1.0),2026-12-11T11:01:56Z
 2026-12-11,double_elim,haiku-high,G03-TOTAL-UNDER,Under 6.5,KXNHLTOTAL-26DEC11NYICAR-7,no,1.0,,,,,,,,no usable ask (1.0),2026-12-11T11:01:56Z
 2026-12-11,double_elim,haiku-low,G04-ML-HOME,Detroit Red Wings ML,KXNHLGAME-26DEC11NYRDET-DET,yes,0.0,,,,,,,,no usable ask (0.0),2026-12-11T11:01:56Z
-2026-12-11,double_elim,fable-high,G01-SPREAD-HOME,Boston Celtics +2.5,KXNBASPREAD-26DEC11SASBOS-SAS3,no,0.52,2,1.04,01a264c4-6028-766c-8306-534e04533c82,executed,2,,,,2026-12-11T11:01:56Z
+2026-12-11,double_elim,fable-high,G01-SPREAD-HOME,Boston Celtics +2.5,KXNBASPREAD-26DEC11SASBOS-SAS3,no,0.52,2,1.04,01a264c4-6028-766c-8306-534e04533c82,executed,2,win,0.96,,2026-12-11T11:01:56Z
 2026-12-11,double_elim,fable-low,G03-TOTAL-UNDER,Under 6.5,KXNHLTOTAL-26DEC11NYICAR-7,no,1.0,,,,,,,,no usable ask (1.0),2026-12-11T11:01:56Z
+2026-12-12,flat,opus-max,G07-TOTAL-UNDER,Under 236.5,,,,,,,,,,,no Kalshi total at 236.5,2026-12-12T11:08:06Z
+2026-12-12,flat,opus-max,G06-ML-AWAY,Minnesota Timberwolves ML,KXNBAGAME-26DEC12MINPHX-MIN,yes,0.54,1,0.54,01a269f0-51d8-72d2-8db3-72bc8b4aa157,executed,1,,,,2026-12-12T11:08:06Z
+2026-12-12,flat,opus-max,G11-ML-HOME,Columbus Blue Jackets ML,,,,,,,,,,,no unique Kalshi event,2026-12-12T11:08:06Z
+2026-12-12,flat,opus-max,G02-ML-HOME,Washington Wizards ML,KXNBAGAME-26DEC12CHAWAS-WAS,yes,0.51,1,0.51,01a269f0-59a8-70b7-8e1a-c6f18b20510f,executed,1,,,,2026-12-12T11:08:06Z
+2026-12-12,flat,opus-low,G07-ML-AWAY,Denver Nuggets ML,KXNBAGAME-26DEC12DENUTA-DEN,yes,0.67,1,0.67,01a269f0-6178-7903-a39a-fb0b9e732cae,executed,1,,,,2026-12-12T11:08:06Z
+2026-12-12,flat,opus-low,G25-ML-HOME,Liverpool ML,KXEPLGAME-26DEC12LFCLEE-LFC,yes,0.5,2,1.0,01a269f0-6560-70ef-8817-28deb65f0ab3,executed,2,,,,2026-12-12T11:08:06Z
+2026-12-12,flat,sonnet-high,G09-TOTAL-UNDER,Under 36.5,KXNCAAFTOTAL-26DEC12NAVYARMY-37,no,0.47,2,0.94,01a269f0-6d30-7989-99c5-ce0a9b411512,executed,2,,,,2026-12-12T11:08:06Z
+2026-12-12,flat,sonnet-high,G01-SPREAD-AWAY,Milwaukee Bucks +9.5,KXNBASPREAD-26DEC12MILMEM-MEM10,no,0.52,1,0.52,01a269f0-7500-7f91-946f-02dfb14620bb,executed,1,,,,2026-12-12T11:08:06Z
+2026-12-12,flat,haiku-medium,G07-SPREAD-AWAY,Denver Nuggets -5.5,KXNBASPREAD-26DEC12DENUTA-DEN6,yes,0.51,1,0.51,01a269f0-78e8-7e57-9e29-6f0634670a74,executed,1,,,,2026-12-12T11:08:06Z
+2026-12-12,flat,haiku-medium,G25-ML-HOME,Liverpool ML,KXEPLGAME-26DEC12LFCLEE-LFC,yes,0.5,2,1.0,01a269f0-80b8-7ac7-bd2f-30e9f3020d94,executed,2,,,,2026-12-12T11:08:06Z
+2026-12-12,double_elim,opus-high,G16-TOTAL-OVER,Over 5.5,KXNHLTOTAL-26DEC12FLADET-6,yes,0.0,,,,,,,,no usable ask (0.0),2026-12-12T11:08:06Z
+2026-12-12,double_elim,opus-low,G11-ML-AWAY,Montréal Canadiens ML,,,,,,,,,,,no unique Kalshi event,2026-12-12T11:08:06Z
+2026-12-12,double_elim,sonnet-high,G09-TOTAL-UNDER,Under 36.5,KXNCAAFTOTAL-26DEC12NAVYARMY-37,no,0.47,2,0.94,01a269f0-8888-7f38-984b-0bf87b32d573,executed,2,,,,2026-12-12T11:08:06Z
+2026-12-12,double_elim,sonnet-low,G09-SPREAD-AWAY,Army Black Knights +2.5,KXNCAAFSPREAD-26DEC12NAVYARMY-NAVY3,no,0.47,4,1.88,01a269f0-8c70-7aea-b985-2dd2717f8092,executed,4,,,,2026-12-12T11:08:06Z
+2026-12-12,double_elim,haiku-high,G11-ML-AWAY,Montréal Canadiens ML,,,,,,,,,,,no unique Kalshi event,2026-12-12T11:08:06Z
+2026-12-12,double_elim,fable-high,G11-ML-AWAY,Montréal Canadiens ML,,,,,,,,,,,no unique Kalshi event,2026-12-12T11:08:06Z
+2026-12-12,double_elim,fable-low,G22-TOTAL-UNDER,Under 6.5,KXNHLTOTAL-26DEC12NSHSEA-7,no,1.0,,,,,,,,no usable ask (1.0),2026-12-12T11:08:06Z

@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-12",
+      "player": "haiku-high",
+      "model": "haiku",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Montr\u00e9al Canadiens @ Columbus Blue Jackets",
+      "game_id": "25ac7d975297fc5f07966b2e275c18df",
+      "commence_time": "2026-12-12T18:10:00Z",
+      "option_id": "G11-ML-AWAY",
+      "pick": "Montr\u00e9al Canadiens ML",
+      "price_decimal": 1.8,
+      "price_american": "-125",
+      "stake": 2.0,
+      "confidence": 0.56,
+      "reason": "No edge: Montreal ML at 1.80 implies 55.6%, my estimate is 56%, gap about 0.4 points; 0.56 - 1/1.80 = +0.004. No 48-hour injury or lineup facts verified for this game, so this is the most likely winner in the 1.80-1.99 band under the half-stake rule, not a value bet.",
+      "placed_at": "2026-12-12T11:07:51Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

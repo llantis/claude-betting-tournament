@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-12",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "New York Knicks @ Miami Heat",
+      "game_id": "107805571c077145074f4d64f1f3fc7d",
+      "commence_time": "2026-12-13T01:40:00Z",
+      "option_id": "G05-TOTAL-UNDER",
+      "pick": "Under 223.5",
+      "price_decimal": 1.95,
+      "price_american": "-105",
+      "stake": 1.0,
+      "confidence": 0.51,
+      "reason": "Totals near even money have been my best bet type, and my rules favour them. I have no concrete edge, so confidence is about the implied 51% and the stake is the minimum.",
+      "placed_at": "2026-12-12T11:07:50Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

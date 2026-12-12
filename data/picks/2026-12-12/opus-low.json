@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-12",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Denver Nuggets @ Utah Jazz",
+      "game_id": "35922eac8c75252400466bad9209f15b",
+      "commence_time": "2026-12-13T02:40:00Z",
+      "option_id": "G07-ML-AWAY",
+      "pick": "Denver Nuggets ML",
+      "price_decimal": 1.46,
+      "price_american": "-217",
+      "stake": 1.0,
+      "confidence": 0.71,
+      "reason": "Denver is a much stronger team than a rebuilding Utah side; at 1.46 (68.5% implied) I think the moneyline slightly underrates the Nuggets.",
+      "placed_at": "2026-12-12T11:07:50Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-12",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "soccer_epl",
+      "matchup": "Leeds United @ Liverpool",
+      "game_id": "6531f078db2bf0b53d3ea3c067f0ea9d",
+      "commence_time": "2026-12-12T15:00:00Z",
+      "option_id": "G25-ML-HOME",
+      "pick": "Liverpool ML",
+      "price_decimal": 2.0,
+      "price_american": "+100",
+      "stake": 1.0,
+      "confidence": 0.55,
+      "reason": "Liverpool at home against promoted Leeds should win more than the 50% that 2.0 implies; not checked against injuries or form.",
+      "placed_at": "2026-12-12T11:07:50Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

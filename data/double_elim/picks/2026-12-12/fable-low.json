@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-12",
+      "player": "fable-low",
+      "model": "fable",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "Nashville Predators @ Seattle Kraken",
+      "game_id": "651812cd9f87fb995b4d36ecb9475ec6",
+      "commence_time": "2026-12-13T03:10:00Z",
+      "option_id": "G22-TOTAL-UNDER",
+      "pick": "Under 6.5",
+      "price_decimal": 1.93,
+      "price_american": "-108",
+      "stake": 0.91,
+      "confidence": 0.49,
+      "reason": "Half-stake day, rule 4: Under 6.5 NSH@SEA at 1.93 vs Over at 1.89 gives no-vig 49.5%, half-point total so no push; no claimed edge. Web search found no goalie or injury news to veto and line movement since open could not be verified.",
+      "placed_at": "2026-12-12T11:07:51Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G08-TOTAL-UNDER",
+      "one bet per day"
+    ],
+    [
+      "G05-SPREAD-AWAY",
+      "one bet per day"
+    ]
+  ]
+}

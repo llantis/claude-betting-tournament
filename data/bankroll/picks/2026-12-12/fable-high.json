@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-12",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Florida Panthers @ Detroit Red Wings",
+      "game_id": "02990df1da855144ec73b4ac0382ee9e",
+      "commence_time": "2026-12-13T00:10:00Z",
+      "option_id": "G16-ML-AWAY",
+      "pick": "Florida Panthers ML",
+      "price_decimal": 1.52,
+      "price_american": "-192",
+      "stake": 1.0,
+      "confidence": 0.65,
+      "reason": "Favourite in my 1.40-1.80 range with a verified rest gap (NHL API): Detroit (10-17-4, -22 GD, 2-7-1 L10, six straight losses) lost in OT at home to the Rangers last night with Tarasov playing the full game, so it is on a back-to-back with Gibson (.861) the likely starter; Florida (19-10-3, +15 GD) h",
+      "placed_at": "2026-12-12T11:07:51Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

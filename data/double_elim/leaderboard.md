@@ -2,14 +2,14 @@
 
 | # | Player | Model | Effort | Status | Bankroll | Next stake | Riding | Record (W-L-P) | Forfeits | Peak | Brier | Kalshi orders | Kalshi P/L |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | sonnet-low | sonnet | low | alive | $2.96 | $1.48 | $1.48 | 1-0-0 | 0 | $2.96 | 0.230 | 1 | $+1.00 |
-| 2 | haiku-high | haiku | high | alive | $2.84 | $1.42 | $1.42 | 1-0-0 | 0 | $2.84 | 0.185 | 1 | $+0.48 |
-| 3 | opus-high | opus | high | alive | $2.80 | $1.40 | $1.40 | 1-0-0 | 0 | $2.80 | 0.221 | 0 | $+0.00 |
-| 4 | opus-low | opus | low | alive | $2.80 | $1.40 | $1.40 | 1-0-0 | 0 | $2.80 | 0.221 | 1 | $+0.46 |
-| 5 | fable-high | fable | high | alive | $2.80 | $1.40 | $1.40 | 1-0-0 | 0 | $2.80 | 0.230 | 2 | $+0.46 |
-| 6 | sonnet-high | sonnet | high | one life left | $1.00 | $1.00 | $1.00 | 0-1-0 | 0 | $2.00 | 0.303 | 2 | $-0.51 |
-| 7 | haiku-low | haiku | low | one life left | $1.00 | $1.00 | $1.00 | 0-1-0 | 0 | $2.00 | 0.292 | 1 | $-0.51 |
-| 8 | fable-low | fable | low | one life left | $1.00 | $1.00 | $1.00 | 0-1-0 | 0 | $2.00 | 0.250 | 1 | $-0.53 |
+| 1 | sonnet-low | sonnet | low | alive | $4.17 | $2.09 | $2.09 | 2-0-0 | 0 | $4.17 | 0.221 | 2 | $+1.00 |
+| 2 | fable-high | fable | high | alive | $4.02 | $2.01 | $2.01 | 2-0-0 | 0 | $4.02 | 0.240 | 2 | $+1.42 |
+| 3 | haiku-high | haiku | high | alive | $4.00 | $2.00 | $2.00 | 2-0-0 | 0 | $4.00 | 0.185 | 1 | $+0.48 |
+| 4 | opus-high | opus | high | alive | $3.95 | $1.98 | $1.98 | 2-0-0 | 0 | $3.95 | 0.221 | 0 | $+0.00 |
+| 5 | sonnet-high | sonnet | high | alive | $1.87 | $0.94 | $0.94 | 1-1-0 | 0 | $2.00 | 0.257 | 3 | $-0.03 |
+| 6 | fable-low | fable | low | alive | $1.82 | $0.91 | $0.91 | 1-1-0 | 0 | $2.00 | 0.240 | 1 | $-0.53 |
+| 7 | opus-low | opus | low | one life left | $1.40 | $1.40 | $1.40 | 1-1-0 | 0 | $2.80 | 0.240 | 1 | $+0.46 |
+| 8 | haiku-low | haiku | low | out 2026-12-11 | $0.00 | - | $0.00 | 0-2-0 | 0 | $2.00 | 0.281 | 1 | $-0.51 |
 
-8 of 8 still in. Two losses in a row and a player is out.
+7 of 8 still in. Two losses in a row and a player is out.
 Bets before 2026-12-10 belong to earlier rounds; they stay in the ledger but don't count here.

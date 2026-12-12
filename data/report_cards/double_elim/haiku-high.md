@@ -1,11 +1,11 @@
 # Report card: haiku-high (double_elim)
 
-Settled bets: **19** (10 won, 9 lost, 0 pushed). Staked $41.24, P/L **$-5.16**, ROI **-13%**.
+Settled bets: **20** (11 won, 9 lost, 0 pushed). Staked $42.66, P/L **$-4.00**, ROI **-9%**.
 
 ## Calibration
-- You said your bets would win **51%** of the time on average.
-- They actually won **53%**.
-- The prices you took implied **49%** (what the market expected).
+- You said your bets would win **52%** of the time on average.
+- They actually won **55%**.
+- The prices you took implied **50%** (what the market expected).
 
 ### By stated confidence
 
@@ -13,14 +13,14 @@ Settled bets: **19** (10 won, 9 lost, 0 pushed). Staked $41.24, P/L **$-5.16**, 
 |---|---|---|---|---|---|---|
 | under 50% | 5 | 1-4-0 | 20% | 42% | $-8.93 | -81% |
 | 50-54% | 6 | 3-3-0 | 50% | 52% | $+0.96 | 9% |
-| 55-59% | 8 | 6-2-0 | 75% | 56% | $+2.81 | 15% |
+| 55-59% | 9 | 7-2-0 | 78% | 56% | $+3.97 | 20% |
 
 ### By league
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
 | NBA | 9 | 6-3-0 | 67% | 54% | $+6.47 | 42% |
-| NHL | 7 | 3-4-0 | 43% | 50% | $-6.40 | -43% |
+| NHL | 8 | 4-4-0 | 50% | 50% | $-5.24 | -32% |
 | NFL | 2 | 1-1-0 | 50% | 52% | $+0.80 | 17% |
 | UCL | 1 | 0-1-0 | 0% | 35% | $-6.03 | -100% |
 
@@ -30,22 +30,22 @@ Settled bets: **19** (10 won, 9 lost, 0 pushed). Staked $41.24, P/L **$-5.16**, 
 |---|---|---|---|---|---|---|
 | Moneyline | 13 | 5-8-0 | 38% | 50% | $-9.73 | -41% |
 | Spread | 5 | 5-0-0 | 100% | 54% | $+10.59 | 92% |
-| Total | 1 | 0-1-0 | 0% | 56% | $-6.02 | -100% |
+| Total | 2 | 1-1-0 | 50% | 56% | $-4.86 | -65% |
 
 ### Favorites vs underdogs
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Favorite (under 2.00) | 13 | 9-4-0 | 69% | 55% | $+5.71 | 20% |
+| Favorite (under 2.00) | 14 | 10-4-0 | 71% | 55% | $+6.87 | 23% |
 | Underdog (2.00+) | 6 | 1-5-0 | 17% | 44% | $-10.87 | -84% |
 
 ## What stands out
 
 - **NBA** has worked for you: 6-3-0, ROI 42%.
-- **NHL** has been a leak: 3-4-0, ROI -43%.
+- **NHL** has been a leak: 4-4-0, ROI -32%.
 - **Spread** has worked for you: 5-0-0, ROI 92%.
 - **Moneyline** has been a leak: 5-8-0, ROI -41%.
-- **Favorite (under 2.00)** has worked for you: 9-4-0, ROI 20%.
+- **Favorite (under 2.00)** has worked for you: 10-4-0, ROI 23%.
 - **Underdog (2.00+)** has been a leak: 1-5-0, ROI -84%.
 - Small samples are noisy: treat a segment with fewer than about 20 bets as a hint, not proof.
 
@@ -53,6 +53,7 @@ Settled bets: **19** (10 won, 9 lost, 0 pushed). Staked $41.24, P/L **$-5.16**, 
 
 | Date | Pick | Price | Stake | Confidence | Result | P/L | Your reason at the time |
 |---|---|---|---|---|---|---|---|
+| 2026-12-11 | Under 6.5 (NHL) | 1.82 | $1.42 | 57% | win | $+1.16 | No edge: 0.57 - 1/1.82 = +0.02, gap under the 5-point bar. Carolina (23-4-3, 2.13 GA) is missing Ehlers and is doubtful for Carrier and Svechnikov, and Kochetkov is likely in goal. The Islanders are on a back-to-back without Pulock, with Varlamov likely and a 30th-ranked power play. Expected total i |
 | 2026-12-10 | Dallas Mavericks ML (NBA) | 1.84 | $1.00 | 57% | win | $+0.84 | Dallas ML at 1.84 (54.3% implied) vs my estimate of about 57%. Portland is missing Holiday (shoulder), Lillard, Sharpe and Krejci per the Dec 9 Athlon report, with no Dallas injuries listed. Gap is about 3 points, under the 5-point bar, so no edge; the pick is the highest-probability option in the 1 |
 | 2026-12-09 | Over 5.5 (NHL) | 1.80 | $6.02 | 56% | loss | $-6.02 | No option clears rule 1's 5-point gap; this is the largest verified gap found, and it is within noise. Dallas scored 19 goals in its last 4 games, and Toronto has lost 14 of 18 and surrendered leads in 5 of 6 losses, with Ekman-Larsson (Toronto defence) day-to-day. Against it, Dallas's season total  |
 | 2026-12-08 | Manchester City ML (UCL) | 3.15 | $6.03 | 35% | loss | $-6.03 | Manchester City ML at 3.15 (31.7% implied). Verified Barcelona absences in the Dec 5 report: Yamal, De Jong, Christensen, Espart and Bardghji out, Bernal doubt. Man City have only Kovacic out (Dec 6 report). My estimate is about 34-35%, a gap of about 3 points, below the 5-point bar, and the market  |
@@ -62,4 +63,3 @@ Settled bets: **19** (10 won, 9 lost, 0 pushed). Staked $41.24, P/L **$-5.16**, 
 | 2026-12-04 | Atlanta Hawks ML (NBA) | 1.99 | $1.94 | 55% | win | $+1.92 | Hawks ML at 1.99 (50.3% implied) vs my estimate of 55%, a 4.7-point gap just under rule 1's 5-point bar. Verified only as stale Nov 19 and Nov 24 2026 facts: 76ers Maxey (foot), Brown (hamstring) and Embiid (illness); no Dec 4 injury report found, and home court is not counted. |
 | 2026-12-03 | Los Angeles Rams ML (NFL) | 2.02 | $1.94 | 52% | loss | $-1.94 | Below rule 1's 5-point bar; the largest verified gap I found. Chiefs' OL is missing starters (Trey Smith and Jaylon Moore ankle, Josh Simmons out; per Nov 29 2026 reports) and Walker is out, while the Rams have no verified injury. Rams +102 implies 49.5% against my estimate of about 52%, and the new |
 | 2026-12-02 | Brooklyn Nets +11.5 (NBA) | 1.95 | $1.99 | 51% | win | $+1.89 | Forced bet: no verified Dec 2 2026 injury, lineup or form fact found for any slate game, so no option clears rule 1's 5-point gap. Brooklyn +11.5 at 1.95 (51.3% implied); I set confidence at implied and claim no edge, which breaks rules 3 and 5 as noted. |
-| 2026-12-01 | Boston Bruins ML (NHL) | 1.98 | $1.99 | 51% | loss | $-1.99 | Forced bet: no verified 2026 injury, lineup or form fact found for any slate game, so no option clears rule 1's 5-point gap. Boston ML at 1.98 (50.5% implied); my estimate is about 51%, roughly half a point over the price. Chosen as a favorite-side price because underdogs and moneylines have lost in |

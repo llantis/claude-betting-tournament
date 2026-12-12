@@ -1,0 +1,50 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-12",
+      "player": "sonnet-high",
+      "model": "sonnet",
+      "effort": "high",
+      "sport": "americanfootball_ncaaf",
+      "matchup": "Army Black Knights @ Navy Midshipmen",
+      "game_id": "ea19c798fc1f9c5f8c38a3a60be9448f",
+      "commence_time": "2026-12-12T20:00:00Z",
+      "option_id": "G09-TOTAL-UNDER",
+      "pick": "Under 36.5",
+      "price_decimal": 1.98,
+      "price_american": "-102",
+      "stake": 1.0,
+      "confidence": 0.53,
+      "reason": "Army-Navy is a triple-option rivalry game with a run-heavy, clock-burning style, and these games often stay low scoring in December weather. The 36.5 line is already low, so the edge is slight.",
+      "placed_at": "2026-12-12T11:07:50Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-12",
+      "player": "sonnet-high",
+      "model": "sonnet",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "Milwaukee Bucks @ Memphis Grizzlies",
+      "game_id": "2bc28d93b1ed10f1fe59e33cbcff8120",
+      "commence_time": "2026-12-12T22:10:00Z",
+      "option_id": "G01-SPREAD-AWAY",
+      "pick": "Milwaukee Bucks +9.5",
+      "price_decimal": 1.88,
+      "price_american": "-114",
+      "stake": 1.0,
+      "confidence": 0.54,
+      "reason": "A 9.5-point NBA spread is wide for a mid-tier home team. Large road underdogs cover slightly more often than the price implies, and the Bucks are a capable team.",
+      "placed_at": "2026-12-12T11:07:50Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G09-SPREAD-AWAY",
+      "second pick on same game"
+    ]
+  ]
+}
