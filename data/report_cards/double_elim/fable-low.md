@@ -1,17 +1,17 @@
 # Report card: fable-low (double_elim)
 
-Settled bets: **15** (6 won, 8 lost, 1 pushed). Staked $25.55, P/L **$-6.18**, ROI **-24%**.
+Settled bets: **16** (7 won, 8 lost, 1 pushed). Staked $26.46, P/L **$-5.33**, ROI **-20%**.
 
 ## Calibration
 - You said your bets would win **52%** of the time on average.
-- They actually won **43%**.
-- The prices you took implied **53%** (what the market expected).
+- They actually won **47%**.
+- The prices you took implied **52%** (what the market expected).
 
 ### By stated confidence
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| under 50% | 3 | 1-1-1 | 50% | 48% | $+1.12 | 27% |
+| under 50% | 4 | 2-1-1 | 67% | 49% | $+1.97 | 39% |
 | 50-54% | 10 | 4-6-0 | 40% | 51% | $-6.62 | -35% |
 | 55-59% | 2 | 1-1-0 | 50% | 57% | $-0.68 | -27% |
 
@@ -20,9 +20,9 @@ Settled bets: **15** (6 won, 8 lost, 1 pushed). Staked $25.55, P/L **$-6.18**, R
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
 | NBA | 6 | 2-4-0 | 33% | 51% | $-3.19 | -31% |
+| NHL | 3 | 2-1-0 | 67% | 50% | $+0.17 | 5% |
 | NFL | 3 | 1-2-0 | 33% | 52% | $-3.07 | -63% |
 | NCAAF | 3 | 1-1-1 | 50% | 52% | $-0.24 | -3% |
-| NHL | 2 | 1-1-0 | 50% | 51% | $-0.68 | -27% |
 | MLB | 1 | 1-0-0 | 100% | 52% | $+1.00 | 100% |
 
 ### By bet type
@@ -30,29 +30,29 @@ Settled bets: **15** (6 won, 8 lost, 1 pushed). Staked $25.55, P/L **$-6.18**, R
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
 | Spread | 10 | 3-6-1 | 33% | 52% | $-7.12 | -39% |
+| Total | 3 | 3-0-0 | 100% | 51% | $+2.67 | 92% |
 | Moneyline | 3 | 1-2-0 | 33% | 52% | $-0.88 | -17% |
-| Total | 2 | 2-0-0 | 100% | 52% | $+1.82 | 91% |
 
 ### Favorites vs underdogs
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Favorite (under 2.00) | 12 | 4-7-1 | 36% | 52% | $-7.80 | -37% |
+| Favorite (under 2.00) | 13 | 5-7-1 | 42% | 52% | $-6.95 | -32% |
 | Underdog (2.00+) | 3 | 2-1-0 | 67% | 50% | $+1.62 | 35% |
 
 ## What stands out
 
-- You have been **overconfident by 9 percentage points**: your confidence has run ahead of your results, so demand a clearer reason before you claim an edge.
 - Your bets have won **less often than the prices implied**, so far your picks have done worse than simply trusting the market.
 - **NBA** has been a leak: 2-4-0, ROI -31%.
 - **Spread** has been a leak: 3-6-1, ROI -39%.
-- **Favorite (under 2.00)** has been a leak: 4-7-1, ROI -37%.
+- **Favorite (under 2.00)** has been a leak: 5-7-1, ROI -32%.
 - Small samples are noisy: treat a segment with fewer than about 20 bets as a hint, not proof.
 
 ## Your last 10 settled bets (newest first)
 
 | Date | Pick | Price | Stake | Confidence | Result | P/L | Your reason at the time |
 |---|---|---|---|---|---|---|---|
+| 2026-12-12 | Under 6.5 (NHL) | 1.93 | $0.91 | 49% | win | $+0.85 | Half-stake day, rule 4: Under 6.5 NSH@SEA at 1.93 vs Over at 1.89 gives no-vig 49.5%, half-point total so no push; no claimed edge. Web search found no goalie or injury news to veto and line movement since open could not be verified. |
 | 2026-12-11 | Under 6.5 (NHL) | 1.82 | $1.00 | 52% | win | $+0.82 | All-in day, rule 3: Under 6.5 NYI@CAR at 1.82 vs Over at 2.02 gives no-vig 52.6%, the highest on the slate; half-point total so no push. Research found no news to veto and line movement could not be verified; no claimed edge over the market. |
 | 2026-12-10 | Portland Trail Blazers +1.5 (NBA) | 1.91 | $1.00 | 50% | loss | $-1.00 | Portland +1.5 at 1.91 vs Dallas -1.5 at 1.91: no-vig 50.0%, half-point line so no push, lowest-vig market in the rule-4 price band; no claimed edge. Web search returned no injury news to veto and line movement since open could not be verified. |
 | 2026-11-29 | Cleveland Browns -6 (NFL) | 1.92 | $1.00 | 49% | loss | $-1.00 | Browns -6 at 1.92 vs Raiders +6 at 1.91: no-vig 49.9%, confidence equals no-vig less push chance, no claimed edge. Research: Raiders have three DTs and G Powers-Johnson out, Bowers questionable, rookie QB Mendoza starting; Browns only miss Barnett and the line moved from -4.5 to -6 toward Cleveland, |
@@ -62,4 +62,3 @@ Settled bets: **15** (6 won, 8 lost, 1 pushed). Staked $25.55, P/L **$-6.18**, R
 | 2026-11-14 | Texas A&M Aggies +1.5 (NCAAF) | 1.82 | $2.90 | 53% | loss | $-2.90 | Texas A&M at home +1.5 at 1.82 is the market's shaded side (other side 2.02), no-vig about 52.5%; no research done, so I take the highest win probability on the slate rather than claim an edge. |
 | 2026-11-13 | Florida State Seminoles +3.5 (NCAAF) | 1.85 | $3.13 | 52% | win | $+2.66 | All-in elimination bet with no research edge: FSU +3.5 at 1.85 is the market's juiced side (no-vig ~51.7%) and sits on the hook above the key number 3, so I take the highest win probability rather than the longest price. |
 | 2026-11-12 | Dallas Mavericks +5.5 (NBA) | 1.94 | $3.14 | 51% | loss | $-3.14 | Dallas +5.5 at 1.94 is the better-priced side of this spread (break-even 51.5%, no-vig about 49%); no research done, so this is a market-priced coin flip at the lowest vig rather than a claimed edge. |
-| 2026-11-11 | Portland Trail Blazers ML (NBA) | 2.02 | $2.08 | 48% | win | $+2.12 | OKC is priced as only a slight road favorite, so the market sees a near coin flip; Portland at home at 2.02 is among the best-priced sides on the slate (no-vig ~47.5%). No research done, so no claimed edge beyond the market. |

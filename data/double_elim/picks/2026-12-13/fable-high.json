@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-13",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "americanfootball_nfl",
+      "matchup": "Atlanta Falcons @ Cleveland Browns",
+      "game_id": "f7fba6b1804e02292ee0ce4738484258",
+      "commence_time": "2026-12-13T18:00:00Z",
+      "option_id": "G07-SPREAD-HOME",
+      "pick": "Cleveland Browns -3",
+      "price_decimal": 1.84,
+      "price_american": "-119",
+      "stake": 2.82,
+      "confidence": 0.5,
+      "reason": "Lowest P(loss) on the slate: Browns -3 at 1.84 vs Falcons +3 at 1.99 is 52.0% no-vig, push about 9% (NFL spread 3, total 36.5), P(loss) about 44%; live Kalshi (by 3+ 55.5c, by 4+ 47.5c) gives win 47.5 / push 8 / loss 44.5 and Polymarket US matches, so no veto. Not +EV against the 54.3% break-even; P",
+      "placed_at": "2026-12-13T11:06:22Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G14-SPREAD-AWAY",
+      "one bet per day"
+    ],
+    [
+      "G16-SPREAD-AWAY",
+      "one bet per day"
+    ]
+  ]
+}

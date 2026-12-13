@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-13",
+      "player": "fable-low",
+      "model": "fable",
+      "effort": "low",
+      "sport": "americanfootball_nfl",
+      "matchup": "Los Angeles Rams @ San Francisco 49ers",
+      "game_id": "6174916c7e2df8d1b80a88cfbd259d44",
+      "commence_time": "2026-12-13T21:25:00Z",
+      "option_id": "G17-TOTAL-UNDER",
+      "pick": "Under 46.5",
+      "price_decimal": 1.93,
+      "price_american": "-108",
+      "stake": 1.34,
+      "confidence": 0.49,
+      "reason": "Half-stake day, rule 4: Under 46.5 LAR@SF at 1.93 vs Over at 1.90 gives no-vig 49.6%, half-point total so no push; no claimed edge. Web search returned headlines only with nothing to veto, and line movement since open could not be verified.",
+      "placed_at": "2026-12-13T11:06:22Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G11-TOTAL-UNDER",
+      "one bet per day"
+    ],
+    [
+      "G08-SPREAD-HOME",
+      "one bet per day"
+    ]
+  ]
+}

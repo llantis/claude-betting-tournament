@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-13",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Columbus Blue Jackets @ New York Rangers",
+      "game_id": "c35f76b7aad73245afb8028e7cd16eac",
+      "commence_time": "2026-12-13T23:10:00Z",
+      "option_id": "G21-ML-HOME",
+      "pick": "New York Rangers ML",
+      "price_decimal": 1.7,
+      "price_american": "-143",
+      "stake": 1.0,
+      "confidence": 0.57,
+      "reason": "Favourite in my 1.40-1.80 range with a verified rest gap (NHL API): Columbus lost 5-2 at home to Montreal yesterday with Talbot playing nearly the full game, so it is on a road back-to-back with Greaves (.893) the likely starter, while the Rangers (11-5-1 at home) have been off since 12/11. Rangers ",
+      "placed_at": "2026-12-13T11:06:22Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

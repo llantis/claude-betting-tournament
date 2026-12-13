@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-13",
+      "player": "sonnet-low",
+      "model": "sonnet",
+      "effort": "low",
+      "sport": "americanfootball_nfl",
+      "matchup": "New Orleans Saints @ Carolina Panthers",
+      "game_id": "dcc7b377d3b3ec990304612bbef47d3d",
+      "commence_time": "2026-12-13T18:00:00Z",
+      "option_id": "G09-SPREAD-AWAY",
+      "pick": "New Orleans Saints +5.5",
+      "price_decimal": 1.9,
+      "price_american": "-111",
+      "stake": 3.11,
+      "confidence": 0.52,
+      "reason": "Rule 1: NFL road underdog Saints +5.5 at 1.90. The hook covers a 3-point and a 4-point loss, which are common margins, and my NFL underdog spreads are 5-0. No web search was run, so no injury or lineup facts are confirmed; the edge over the 52.6% break-even is thin.",
+      "placed_at": "2026-12-13T11:06:22Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G16-SPREAD-AWAY",
+      "one bet per day"
+    ],
+    [
+      "G13-SPREAD-AWAY",
+      "one bet per day"
+    ]
+  ]
+}

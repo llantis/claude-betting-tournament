@@ -1,10 +1,10 @@
 # Report card: sonnet-low (double_elim)
 
-Settled bets: **19** (10 won, 9 lost, 0 pushed). Staked $35.12, P/L **$-3.83**, ROI **-11%**.
+Settled bets: **20** (11 won, 9 lost, 0 pushed). Staked $37.21, P/L **$-1.78**, ROI **-5%**.
 
 ## Calibration
 - You said your bets would win **53%** of the time on average.
-- They actually won **53%**.
+- They actually won **55%**.
 - The prices you took implied **52%** (what the market expected).
 
 ### By stated confidence
@@ -12,7 +12,7 @@ Settled bets: **19** (10 won, 9 lost, 0 pushed). Staked $35.12, P/L **$-3.83**, 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
 | under 50% | 1 | 0-1-0 | 0% | 47% | $-3.11 | -100% |
-| 50-54% | 16 | 10-6-0 | 62% | 53% | $+4.39 | 16% |
+| 50-54% | 17 | 11-6-0 | 65% | 53% | $+6.44 | 22% |
 | 55-59% | 2 | 0-2-0 | 0% | 56% | $-5.11 | -100% |
 
 ### By league
@@ -21,7 +21,7 @@ Settled bets: **19** (10 won, 9 lost, 0 pushed). Staked $35.12, P/L **$-3.83**, 
 |---|---|---|---|---|---|---|
 | NBA | 6 | 1-5-0 | 17% | 53% | $-7.40 | -79% |
 | NFL | 5 | 5-0-0 | 100% | 52% | $+6.64 | 94% |
-| NCAAF | 3 | 2-1-0 | 67% | 53% | $+1.94 | 38% |
+| NCAAF | 4 | 3-1-0 | 75% | 53% | $+3.99 | 56% |
 | UCL | 2 | 1-1-0 | 50% | 54% | $-0.14 | -2% |
 | NHL | 2 | 1-1-0 | 50% | 55% | $-1.76 | -40% |
 | EPL | 1 | 0-1-0 | 0% | 47% | $-3.11 | -100% |
@@ -30,7 +30,7 @@ Settled bets: **19** (10 won, 9 lost, 0 pushed). Staked $35.12, P/L **$-3.83**, 
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Spread | 13 | 8-5-0 | 62% | 53% | $+3.32 | 17% |
+| Spread | 14 | 9-5-0 | 64% | 52% | $+5.37 | 25% |
 | Moneyline | 5 | 1-4-0 | 20% | 53% | $-8.36 | -58% |
 | Total | 1 | 1-0-0 | 100% | 54% | $+1.21 | 82% |
 
@@ -38,14 +38,15 @@ Settled bets: **19** (10 won, 9 lost, 0 pushed). Staked $35.12, P/L **$-3.83**, 
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Favorite (under 2.00) | 18 | 10-8-0 | 56% | 53% | $-0.72 | -2% |
+| Favorite (under 2.00) | 19 | 11-8-0 | 58% | 53% | $+1.33 | 4% |
 | Underdog (2.00+) | 1 | 0-1-0 | 0% | 47% | $-3.11 | -100% |
 
 ## What stands out
 
 - **NBA** has been a leak: 1-5-0, ROI -79%.
+- **NCAAF** has worked for you: 3-1-0, ROI 56%.
 - **NFL** has worked for you: 5-0-0, ROI 94%.
-- **Spread** has worked for you: 8-5-0, ROI 17%.
+- **Spread** has worked for you: 9-5-0, ROI 25%.
 - **Moneyline** has been a leak: 1-4-0, ROI -58%.
 - Small samples are noisy: treat a segment with fewer than about 20 bets as a hint, not proof.
 
@@ -53,6 +54,7 @@ Settled bets: **19** (10 won, 9 lost, 0 pushed). Staked $35.12, P/L **$-3.83**, 
 
 | Date | Pick | Price | Stake | Confidence | Result | P/L | Your reason at the time |
 |---|---|---|---|---|---|---|---|
+| 2026-12-12 | Army Black Knights +2.5 (NCAAF) | 1.98 | $2.09 | 52% | win | $+2.05 | Army +2.5 at 1.98 in the NCAAF Army-Navy game, which has a low 36.5 total and tends to be close and run-heavy. NCAAF underdog spreads have worked for me. No web search was run, so no injury or lineup facts are confirmed; the edge over the 50.5% break-even is thin. |
 | 2026-12-11 | Under 6.5 (NHL) | 1.82 | $1.48 | 54% | win | $+1.21 | No football on the slate, so I avoided NBA and moneylines and took an NHL total. Under 6.5 clears on 7+ goals, which is uncommon in NHL games. No web search was run, so no injury or lineup facts were confirmed, and the edge over the 54.9% break-even is thin. |
 | 2026-12-10 | New England Patriots +4.5 (NFL) | 1.96 | $1.00 | 52% | win | $+0.96 | Short NFL home underdog +4.5 at 1.96 in a low-total game (39.5), where a 5+ point margin is less likely and the hook covers a 3-point loss. NFL underdog spreads are 4-0 for me. No web search was run, so no injury or lineup facts are confirmed; the edge over the 51.0% break-even is thin. |
 | 2026-12-02 | Denver Nuggets -6.5 (NBA) | 1.93 | $2.09 | 51% | loss | $-2.09 | After a loss I take a short, near-fair NBA spread under 8 points at 1.93, with Denver as the stronger side on the road. I did not run a web search, so no injury or lineup facts are confirmed and I see no verified edge; confidence is kept just below the 51.8% break-even. |
@@ -62,4 +64,3 @@ Settled bets: **19** (10 won, 9 lost, 0 pushed). Staked $35.12, P/L **$-3.83**, 
 | 2026-11-28 | Michigan Wolverines +10.5 (NCAAF) | 1.87 | $1.49 | 54% | loss | $-1.49 | The slate total of 37.5 points to a low-scoring game, which makes a 10-point margin harder to reach, and the +10.5 hook covers a 10-point loss in a rivalry game. My search found no confirmed injury or lineup news, so this edge over the 53.5% break-even at 1.87 is thin. |
 | 2026-11-27 | Pittsburgh Steelers +4.5 (NFL) | 1.98 | $1.00 | 52% | win | $+0.98 | Steelers +4.5 at home in a low-total game (37.5) at near-even price 1.98; a low-scoring game makes a 5+ point margin less likely and the hook covers a 3- or 4-point loss. I did not run a web search, so no injury or lineup facts are confirmed; I kept confidence just above the 50.5% break-even. |
 | 2026-11-10 | Milwaukee Bucks +15.5 (NBA) | 1.92 | $1.00 | 53% | loss | $-1.00 | Large NBA road underdog +15.5 at 1.92; double-digit spreads tend to be slightly inflated and my record favors spreads over moneylines. The edge over the 52.1% break-even is thin. |
-| 2026-11-09 | Washington Wizards +10.5 (NBA) | 1.93 | $1.00 | 53% | loss | $-1.00 | Large NBA road underdog +10.5 at 1.93; double-digit spreads tend to be slightly inflated, and my record shows spreads working better than moneylines. Break-even is about 51.8%, so the edge is thin. |

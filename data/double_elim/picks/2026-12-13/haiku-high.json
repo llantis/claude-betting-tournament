@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-13",
+      "player": "haiku-high",
+      "model": "haiku",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "Toronto Raptors @ Oklahoma City Thunder",
+      "game_id": "61b7d7b7751ca34c201d398804342eea",
+      "commence_time": "2026-12-13T20:40:00Z",
+      "option_id": "G02-SPREAD-HOME",
+      "pick": "Oklahoma City Thunder -4.5",
+      "price_decimal": 1.89,
+      "price_american": "-112",
+      "stake": 2.8,
+      "confidence": 0.53,
+      "reason": "No edge: Thunder -4.5 at 1.89 implies 52.9%; confidence minus 1/price is +0.001. No dated injury, lineup or form facts within 48 hours could be verified (search returned only link lists), so confidence stays at implied per rule 6. Picked as the most likely winner in the 1.80-1.99 band under the half",
+      "placed_at": "2026-12-13T11:06:22Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G20-TOTAL-UNDER",
+      "one bet per day"
+    ],
+    [
+      "G13-SPREAD-HOME",
+      "one bet per day"
+    ]
+  ]
+}

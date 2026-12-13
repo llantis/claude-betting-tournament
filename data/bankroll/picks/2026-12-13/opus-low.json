@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-13",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Boston Celtics @ Brooklyn Nets",
+      "game_id": "e7d2881a1bd0c61f732933569147c0e1",
+      "commence_time": "2026-12-13T20:10:00Z",
+      "option_id": "G01-TOTAL-UNDER",
+      "pick": "Under 212.5",
+      "price_decimal": 1.91,
+      "price_american": "-110",
+      "stake": 1.0,
+      "confidence": 0.52,
+      "reason": "Totals near even money have been my best bet type and my rules favour them. I have no concrete edge, so confidence equals the implied 52% and the stake is the minimum.",
+      "placed_at": "2026-12-13T11:06:22Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

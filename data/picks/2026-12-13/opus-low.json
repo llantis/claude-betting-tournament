@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-13",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "Anaheim Ducks @ Toronto Maple Leafs",
+      "game_id": "40386ec9a74f06ef333feb616ce2e470",
+      "commence_time": "2026-12-14T00:10:00Z",
+      "option_id": "G22-TOTAL-UNDER",
+      "pick": "Under 6.5",
+      "price_decimal": 2.2,
+      "price_american": "+120",
+      "stake": 1.0,
+      "confidence": 0.48,
+      "reason": "Under at 2.20 implies ~45.5%; if the total is the usual 6.5 (not shown in the slate), unders land near 48-50%, so the price looks slightly generous.",
+      "placed_at": "2026-12-13T11:06:21Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-13",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "Columbus Blue Jackets @ New York Rangers",
+      "game_id": "c35f76b7aad73245afb8028e7cd16eac",
+      "commence_time": "2026-12-13T23:10:00Z",
+      "option_id": "G21-TOTAL-UNDER",
+      "pick": "Under 5.5",
+      "price_decimal": 2.14,
+      "price_american": "+114",
+      "stake": 1.0,
+      "confidence": 0.49,
+      "reason": "Under at 2.14 implies ~46.7%; same reasoning: a likely 6.5 total and a plus-money under price give a small edge.",
+      "placed_at": "2026-12-13T11:06:21Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-13",
+      "player": "sonnet-high",
+      "model": "sonnet",
+      "effort": "high",
+      "sport": "americanfootball_nfl",
+      "matchup": "Chicago Bears @ Miami Dolphins",
+      "game_id": "2c6added7199a59f1e9dae8492c29da4",
+      "commence_time": "2026-12-13T18:00:00Z",
+      "option_id": "G10-SPREAD-AWAY",
+      "pick": "Chicago Bears -16.5",
+      "price_decimal": 1.84,
+      "price_american": "-119",
+      "stake": 0.93,
+      "confidence": 0.54,
+      "reason": "Break-even at 1.84 is 54.3%; I estimate 54%, so the edge is thin. Bears are 10-2 with a strong defense and face a 1-11 Dolphins team that lost 41-10 last week and is 1-4 ATS in its last five. Chicago is missing TE Loveland and DB Blackwell, and the line has dropped from 17.5 to 16.5.",
+      "placed_at": "2026-12-13T11:06:22Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G13-SPREAD-HOME",
+      "one bet per day"
+    ],
+    [
+      "G07-TOTAL-UNDER",
+      "one bet per day"
+    ]
+  ]
+}

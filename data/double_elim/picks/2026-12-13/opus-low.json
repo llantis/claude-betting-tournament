@@ -1,0 +1,30 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-13",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Detroit Pistons @ Indiana Pacers",
+      "game_id": "da1f721bc9aa6db90dd73d1f7796417b",
+      "commence_time": "2026-12-13T22:10:00Z",
+      "option_id": "G03-ML-HOME",
+      "pick": "Indiana Pacers ML",
+      "price_decimal": 1.88,
+      "price_american": "-114",
+      "stake": 1.26,
+      "confidence": 0.51,
+      "reason": "Half-bankroll day, not all-in ($1.26 of $2.52). Pacers ML 1.88 vs Pistons 1.96: 53.2% implied, 51.0% margin-removed, my estimate 51%. No named fact the price ignores, so per rule 4 I take the in-range moneyline with the highest margin-removed win chance (tied with Aston Villa, which has the higher m",
+      "placed_at": "2026-12-13T11:06:22Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G27-ML-AWAY",
+      "one bet per day"
+    ]
+  ]
+}
