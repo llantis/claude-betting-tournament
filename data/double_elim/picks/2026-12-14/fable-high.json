@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-14",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "americanfootball_nfl",
+      "matchup": "Pittsburgh Steelers @ Jacksonville Jaguars",
+      "game_id": "690e2ee2ed5f0875f7cbaecdc51373f5",
+      "commence_time": "2026-12-15T01:15:00Z",
+      "option_id": "G12-SPREAD-HOME",
+      "pick": "Jacksonville Jaguars -6",
+      "price_decimal": 1.89,
+      "price_american": "-112",
+      "stake": 4.0,
+      "confidence": 0.49,
+      "reason": "Jaguars -6 at 1.89 vs Steelers +6 at 1.93: no-vig 50.5%, push about 4% (Kalshi by 6+ 52.5c, by 7+ 48.5c; Polymarket 53.5c/48.5c), P(loss) about 47.5%. Within 1 point of Tottenham ML (P(loss) about 47%), so rule 5 takes the football spread; three of seven books hang -6.5, so no veto. Not +EV against ",
+      "placed_at": "2026-12-14T11:09:54Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G18-ML-AWAY",
+      "one bet per day"
+    ],
+    [
+      "G02-ML-AWAY",
+      "one bet per day"
+    ]
+  ]
+}

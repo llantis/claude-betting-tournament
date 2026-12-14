@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-14",
+      "player": "haiku-high",
+      "model": "haiku",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "Golden State Warriors @ Memphis Grizzlies",
+      "game_id": "288428111619a0d62ffbfe45224bf9f9",
+      "commence_time": "2026-12-15T01:10:00Z",
+      "option_id": "G07-ML-AWAY",
+      "pick": "Golden State Warriors ML",
+      "price_decimal": 1.88,
+      "price_american": "-114",
+      "stake": 4.05,
+      "confidence": 0.54,
+      "reason": "No edge: Warriors ML at 1.88 implies 53.2%, my estimate is 54%, so confidence minus 1/price is +0.008, under the 5-point bar. Dec 13 Athlon and Dec 14 FanDuel/Heavy reports: Warriors out Butler, Moody and Porzingis, Draymond and Payton questionable, Curry expected to play. Grizzlies out Boozer, GG J",
+      "placed_at": "2026-12-14T11:09:53Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

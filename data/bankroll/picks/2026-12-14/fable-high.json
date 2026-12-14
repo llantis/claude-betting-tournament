@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-14",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Buffalo Sabres @ Ottawa Senators",
+      "game_id": "ab2c2eacc35e29d9a522b0a69d0a8f3b",
+      "commence_time": "2026-12-14T19:10:00Z",
+      "option_id": "G13-ML-HOME",
+      "pick": "Ottawa Senators ML",
+      "price_decimal": 1.57,
+      "price_american": "-175",
+      "stake": 1.0,
+      "confidence": 0.63,
+      "reason": "Favourite in my 1.40-1.80 range with verified facts (NHL API): Ottawa (22-9-4, +20 GD, 12-3-3 home) hosts 14-13-5 Buffalo (-7 GD); Ullmark (17-3-1, .932) played 12/12 with Ottawa off until 12/18 so is the likely starter, against Buffalo goalies at .876-.897 with a back-to-back tomorrow. Skipped the ",
+      "placed_at": "2026-12-14T11:09:53Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

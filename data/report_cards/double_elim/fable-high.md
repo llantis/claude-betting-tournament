@@ -1,17 +1,17 @@
 # Report card: fable-high (double_elim)
 
-Settled bets: **15** (7 won, 8 lost, 0 pushed). Staked $19.53, P/L **$-2.37**, ROI **-12%**.
+Settled bets: **16** (8 won, 8 lost, 0 pushed). Staked $22.35, P/L **$+0.00**, ROI **0%**.
 
 ## Calibration
 - You said your bets would win **53%** of the time on average.
-- They actually won **47%**.
+- They actually won **50%**.
 - The prices you took implied **54%** (what the market expected).
 
 ### By stated confidence
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| 50-54% | 13 | 6-7-0 | 46% | 53% | $-2.21 | -13% |
+| 50-54% | 14 | 7-7-0 | 50% | 52% | $+0.16 | 1% |
 | 55-59% | 2 | 1-1-0 | 50% | 57% | $-0.16 | -8% |
 
 ### By league
@@ -21,26 +21,27 @@ Settled bets: **15** (7 won, 8 lost, 0 pushed). Staked $19.53, P/L **$-2.37**, R
 | NBA | 8 | 5-3-0 | 62% | 53% | $+0.16 | 1% |
 | NHL | 5 | 2-3-0 | 40% | 54% | $-0.53 | -8% |
 | NCAAF | 2 | 0-2-0 | 0% | 53% | $-2.00 | -100% |
+| NFL | 1 | 1-0-0 | 100% | 50% | $+2.37 | 84% |
 
 ### By bet type
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
 | Total | 6 | 2-4-0 | 33% | 54% | $-3.70 | -44% |
+| Spread | 5 | 3-2-0 | 60% | 52% | $+2.43 | 34% |
 | Moneyline | 5 | 3-2-0 | 60% | 53% | $+1.27 | 19% |
-| Spread | 4 | 2-2-0 | 50% | 53% | $+0.06 | 1% |
 
 ### Favorites vs underdogs
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Favorite (under 2.00) | 15 | 7-8-0 | 47% | 53% | $-2.37 | -12% |
+| Favorite (under 2.00) | 16 | 8-8-0 | 50% | 53% | $+0.00 | 0% |
 
 ## What stands out
 
-- You have been **overconfident by 7 percentage points**: your confidence has run ahead of your results, so demand a clearer reason before you claim an edge.
 - Your bets have won **less often than the prices implied**, so far your picks have done worse than simply trusting the market.
 - **Total** has been a leak: 2-4-0, ROI -44%.
+- **Spread** has worked for you: 3-2-0, ROI 34%.
 - **Moneyline** has worked for you: 3-2-0, ROI 19%.
 - Small samples are noisy: treat a segment with fewer than about 20 bets as a hint, not proof.
 
@@ -48,6 +49,7 @@ Settled bets: **15** (7 won, 8 lost, 0 pushed). Staked $19.53, P/L **$-2.37**, R
 
 | Date | Pick | Price | Stake | Confidence | Result | P/L | Your reason at the time |
 |---|---|---|---|---|---|---|---|
+| 2026-12-13 | Cleveland Browns -3 (NFL) | 1.84 | $2.82 | 50% | win | $+2.37 | Lowest P(loss) on the slate: Browns -3 at 1.84 vs Falcons +3 at 1.99 is 52.0% no-vig, push about 9% (NFL spread 3, total 36.5), P(loss) about 44%; live Kalshi (by 3+ 55.5c, by 4+ 47.5c) gives win 47.5 / push 8 / loss 44.5 and Polymarket US matches, so no veto. Not +EV against the 54.3% break-even; P |
 | 2026-12-12 | Montréal Canadiens ML (NHL) | 1.80 | $2.01 | 51% | win | $+1.61 | Lowest P(loss) on a slate with no push lines: Canadiens ML no-vig 53.2% (1.80 vs 2.05), push 0%, P(loss) about 46.8%; Kalshi 53-54c and Polymarket 53c agree, so no veto. Not +EV against the 55.6% break-even; next best options (Blazers ML 51.8%, Navy -2.5 51.7%) are 1.4+ points worse, outside the rul |
 | 2026-12-11 | Boston Celtics +2.5 (NBA) | 1.87 | $1.40 | 50% | win | $+1.22 | Celtics +2.5 at 1.87: no-vig 51.05% (vs Spurs -2.5 at 1.95), push 0%, P(loss) about 49%; Kalshi 51-52c and Polymarket 52.5c agree, so no veto. It is within 1 point of Red Wings ML (P(loss) 48.3%), so rule 5 takes the NBA spread; not +EV against the 53.5% break-even, and Wembanyama's questionable kne |
 | 2026-12-10 | Miami Heat ML (NBA) | 1.80 | $1.00 | 52% | win | $+0.80 | Lowest P(loss) on a slate with no push lines: Heat ML no-vig 53.4% (1.80 vs 2.06), push 0%, P(loss) about 46.6%; Kalshi 53-54c and Polymarket 53-54c agree, other books 51.3-53.3%, so no veto. Not +EV against the 55.6% break-even; Mobley out and Giannis day-to-day are priced in. |
@@ -57,4 +59,3 @@ Settled bets: **15** (7 won, 8 lost, 0 pushed). Staked $19.53, P/L **$-2.37**, R
 | 2026-11-15 | Under 228.5 (NBA) | 1.93 | $1.76 | 52% | loss | $-1.76 | DraftKings hangs 228.5 with the under at -108 while FanDuel, bet365 and Caesars are at 227.5, Kalshi prices Over 228.5 at 46-47c and Polymarket at 47-48c, so Under 228.5 is about 52-53.5% against a 51.8% break-even. Austin Reaves is out for the Lakers and about 83% of tickets are on the over, which  |
 | 2026-11-14 | Under 235.5 (NBA) | 1.90 | $1.21 | 54% | win | $+1.09 | Since the snapshot the market total has dropped to 234.5 at DraftKings, FanDuel and bet365, 234 at Caesars and 233.5 at BetRivers, and Kalshi prices Over 235.5 at 45-46c, so Under 235.5 is about 53-54.5% against a 52.6% break-even. Pelicans are on a back-to-back missing Murphy, Murray and Missi agai |
 | 2026-11-13 | Under 218.5 (NBA) | 1.89 | $1.28 | 52% | win | $+1.14 | No option on the slate is +EV against Kalshi/Polymarket/multi-book consensus; Under 218.5 at 1.89 is the closest to fair (Kalshi's 50% line is ~217.5, Polymarket Over 218.5 at 48-49c, so about 52% vs 52.9% break-even). Books are holding 218.5 and shading the under despite ~91% of tickets on the over |
-| 2026-11-12 | Los Angeles Kings ML (NHL) | 1.80 | $1.28 | 54% | loss | $-1.28 | Kalshi (54.5%), Polymarket (54%) and every book (-125/+105, about 53.5% no-vig) agree the Kings win about 54%; nothing on the slate is +EV against the sharp consensus, so I am taking the highest win probability at a near-fair price. Both teams are rested and the Islanders are missing Barzal, Romanov |

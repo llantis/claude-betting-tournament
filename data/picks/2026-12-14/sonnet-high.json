@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-14",
+      "player": "sonnet-high",
+      "model": "sonnet",
+      "effort": "high",
+      "sport": "americanfootball_nfl",
+      "matchup": "Pittsburgh Steelers @ Jacksonville Jaguars",
+      "game_id": "690e2ee2ed5f0875f7cbaecdc51373f5",
+      "commence_time": "2026-12-15T01:15:00Z",
+      "option_id": "G12-SPREAD-AWAY",
+      "pick": "Pittsburgh Steelers +6",
+      "price_decimal": 1.93,
+      "price_american": "-108",
+      "stake": 1.0,
+      "confidence": 0.535,
+      "reason": "A 37.5 total means a low-scoring game where a 6-point cushion is worth more than usual; Steelers +6 at 1.93 (break-even 51.8%) offers a small edge.",
+      "placed_at": "2026-12-14T11:09:53Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

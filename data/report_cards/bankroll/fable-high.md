@@ -1,10 +1,10 @@
 # Report card: fable-high (bankroll)
 
-Settled bets: **52** (28 won, 24 lost, 0 pushed). Staked $61.21, P/L **$-8.42**, ROI **-14%**.
+Settled bets: **53** (29 won, 24 lost, 0 pushed). Staked $62.21, P/L **$-7.72**, ROI **-12%**.
 
 ## Calibration
 - You said your bets would win **59%** of the time on average.
-- They actually won **54%**.
+- They actually won **55%**.
 - The prices you took implied **58%** (what the market expected).
 
 ### By stated confidence
@@ -13,14 +13,14 @@ Settled bets: **52** (28 won, 24 lost, 0 pushed). Staked $61.21, P/L **$-8.42**,
 |---|---|---|---|---|---|---|
 | under 50% | 4 | 0-4-0 | 0% | 42% | $-4.15 | -100% |
 | 50-54% | 10 | 6-4-0 | 60% | 54% | $+0.23 | 2% |
-| 55-59% | 18 | 6-12-0 | 33% | 56% | $-8.96 | -36% |
+| 55-59% | 19 | 7-12-0 | 37% | 56% | $-8.26 | -32% |
 | 60% or more | 20 | 16-4-0 | 80% | 67% | $+4.46 | 21% |
 
 ### By league
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| NHL | 20 | 14-6-0 | 70% | 61% | $+1.24 | 5% |
+| NHL | 21 | 15-6-0 | 71% | 61% | $+1.94 | 8% |
 | NBA | 14 | 7-7-0 | 50% | 59% | $-3.85 | -23% |
 | NCAAF | 11 | 6-5-0 | 55% | 57% | $+0.33 | 2% |
 | NFL | 3 | 0-3-0 | 0% | 55% | $-3.55 | -100% |
@@ -31,7 +31,7 @@ Settled bets: **52** (28 won, 24 lost, 0 pushed). Staked $61.21, P/L **$-8.42**,
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Moneyline | 32 | 18-14-0 | 56% | 61% | $-4.08 | -12% |
+| Moneyline | 33 | 19-14-0 | 58% | 61% | $-3.38 | -9% |
 | Spread | 14 | 7-7-0 | 50% | 55% | $-2.60 | -14% |
 | Total | 6 | 3-3-0 | 50% | 55% | $-1.74 | -23% |
 
@@ -39,7 +39,7 @@ Settled bets: **52** (28 won, 24 lost, 0 pushed). Staked $61.21, P/L **$-8.42**,
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Favorite (under 2.00) | 48 | 28-20-0 | 58% | 60% | $-4.27 | -7% |
+| Favorite (under 2.00) | 49 | 29-20-0 | 59% | 60% | $-3.57 | -6% |
 | Underdog (2.00+) | 4 | 0-4-0 | 0% | 42% | $-4.15 | -100% |
 
 ## What stands out
@@ -54,6 +54,7 @@ Settled bets: **52** (28 won, 24 lost, 0 pushed). Staked $61.21, P/L **$-8.42**,
 
 | Date | Pick | Price | Stake | Confidence | Result | P/L | Your reason at the time |
 |---|---|---|---|---|---|---|---|
+| 2026-12-13 | New York Rangers ML (NHL) | 1.70 | $1.00 | 57% | win | $+0.70 | Favourite in my 1.40-1.80 range with a verified rest gap (NHL API): Columbus lost 5-2 at home to Montreal yesterday with Talbot playing nearly the full game, so it is on a road back-to-back with Greaves (.893) the likely starter, while the Rangers (11-5-1 at home) have been off since 12/11. Rangers  |
 | 2026-12-12 | Florida Panthers ML (NHL) | 1.52 | $1.00 | 65% | win | $+0.52 | Favourite in my 1.40-1.80 range with a verified rest gap (NHL API): Detroit (10-17-4, -22 GD, 2-7-1 L10, six straight losses) lost in OT at home to the Rangers last night with Tarasov playing the full game, so it is on a back-to-back with Gibson (.861) the likely starter; Florida (19-10-3, +15 GD) h |
 | 2026-12-11 | Philadelphia Flyers ML (NHL) | 1.52 | $1.00 | 64% | win | $+0.52 | Shortest-priced favourite in my 1.40-1.80 range with a verified rest gap (NHL API): Calgary played at the Islanders last night and is on a road back-to-back with Wolf having played the full game, while the Flyers have been off since 12/8. Flyers are weak themselves (10-17-6, L5, Vladar on IR), so mi |
 | 2026-12-10 | Nashville Predators ML (NHL) | 1.44 | $1.00 | 67% | win | $+0.44 | Favourite in my 1.40-1.80 range with a verified fact (NHL API): Nashville (15-9-7, +6 GD, 7-4-4 road) visits 6-25-2 Vancouver (-58 GD, 2-13-0 at home, L4) whose goalies are at .879/.826 against Saros at .910; no back-to-back for either side. I skipped the marginally shorter Lakers (1.42, Doncic rule |
@@ -63,4 +64,3 @@ Settled bets: **52** (28 won, 24 lost, 0 pushed). Staked $61.21, P/L **$-8.42**,
 | 2026-12-06 | Edmonton Oilers ML (NHL) | 1.46 | $1.00 | 67% | win | $+0.46 | Shortest-priced favourite in my 1.40-1.80 range outside NFL. Verified via NHL API: Oilers 20-7-4 (+24 GD, 11-2-2 road, W3) visit 12-16-2 Chicago (-36 GD), shut out in both of its last two games (12/3, 12/4); Edmonton has been off since 12/3 and McDavid and Draisaitl have played every game. Minimum s |
 | 2026-12-05 | Minnesota Wild ML (NHL) | 1.43 | $1.00 | 68% | win | $+0.43 | Shortest-priced favourite in my 1.40-1.80 range. Verified via NHL API: Wild 20-5-6 (+37 GD) host 10-15-6 Flyers (-25 GD, three straight losses); Wallstedt (18-3-5, .915) against Flyers goalies at .888/.880, and both teams last played 12/3 so there is no rest gap. Minimum stake; confidence is implied |
 | 2026-12-04 | Anaheim Ducks ML (NHL) | 1.52 | $1.00 | 64% | win | $+0.52 | Favourite in my 1.40-1.80 range with a verified rest gap: Seattle played at home vs Dallas last night and travels on a back-to-back, while Anaheim has been off since 12/1; Dostal is the expected starter. I skipped the shorter-priced Buffalo (1.49) because it is itself on a road back-to-back with its |
-| 2026-12-03 | Nashville Predators ML (NHL) | 1.46 | $1.00 | 66% | win | $+0.46 | Shortest-priced favourite in my 1.40-1.80 range. Verified: Nashville 14-7-6 (+3 GD) hosts 12-14-2 Chicago (-27 GD, 4-8-1 away) who list Bedard, Kane and Byram on IR; Saros (.913) is listed against Knight (.896), and both teams last played 11/30 so there is no rest gap. Minimum stake; confidence is i |

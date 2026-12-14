@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-14",
+      "player": "fable-low",
+      "model": "fable",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Miami Heat @ Chicago Bulls",
+      "game_id": "c4840ea749393e514e5c22fa27b3ee75",
+      "commence_time": "2026-12-15T01:10:00Z",
+      "option_id": "G05-TOTAL-UNDER",
+      "pick": "Under 235.5",
+      "price_decimal": 1.93,
+      "price_american": "-108",
+      "stake": 1.96,
+      "confidence": 0.49,
+      "reason": "Half-stake day, rule 4: Under 235.5 MIA@CHI at 1.93 vs Over at 1.89 gives no-vig 49.5%, half-point total so no push; no claimed edge. Web search returned headlines only with nothing to veto, and line movement since open could not be verified.",
+      "placed_at": "2026-12-14T11:09:54Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G11-TOTAL-UNDER",
+      "one bet per day"
+    ],
+    [
+      "G02-TOTAL-UNDER",
+      "one bet per day"
+    ]
+  ]
+}

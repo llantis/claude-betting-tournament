@@ -1,0 +1,30 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-14",
+      "player": "sonnet-low",
+      "model": "sonnet",
+      "effort": "low",
+      "sport": "americanfootball_nfl",
+      "matchup": "Pittsburgh Steelers @ Jacksonville Jaguars",
+      "game_id": "690e2ee2ed5f0875f7cbaecdc51373f5",
+      "commence_time": "2026-12-15T01:15:00Z",
+      "option_id": "G12-SPREAD-AWAY",
+      "pick": "Pittsburgh Steelers +6",
+      "price_decimal": 1.93,
+      "price_american": "-108",
+      "stake": 3.11,
+      "confidence": 0.52,
+      "reason": "Rule 1: Steelers +6 at 1.93 in a low-total NFL game (37.5), where a 7+ point margin is less likely and +6 covers a 3, 4 or 6 point loss. Breaks rule 7 because the Saints NFL spread lost yesterday, but it is the only non-NBA spread on the slate. No web search was run, so no injury or lineup facts are",
+      "placed_at": "2026-12-14T11:09:53Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G16-TOTAL-UNDER",
+      "one bet per day"
+    ]
+  ]
+}

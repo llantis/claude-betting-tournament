@@ -1,0 +1,30 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-14",
+      "player": "opus-high",
+      "model": "opus",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Florida Panthers @ Philadelphia Flyers",
+      "game_id": "c4649c4ee56efffa22f0aad2beac71dc",
+      "commence_time": "2026-12-15T00:10:00Z",
+      "option_id": "G14-TOTAL-OVER",
+      "pick": "Over 5.5",
+      "price_decimal": 1.8,
+      "price_american": "-125",
+      "stake": 2.76,
+      "confidence": 0.53,
+      "reason": "I can't show an edge, so on an all-in day I'm taking the slate's most likely winner: Over 5.5 in Panthers @ Flyers at 1.80 against the Under's 2.05 is about 53.25% with the margin removed. Nothing else is within 0.5 points (Toronto ML is next at 52.3%), so no tiebreak was needed; 53% is below the 55",
+      "placed_at": "2026-12-14T11:09:53Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G02-ML-AWAY",
+      "one bet per day"
+    ]
+  ]
+}
