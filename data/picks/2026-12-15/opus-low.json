@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-15",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "Tampa Bay Lightning @ Pittsburgh Penguins",
+      "game_id": "9374d22f89ae34b8218d8c85399c96bf",
+      "commence_time": "2026-12-16T00:10:00Z",
+      "option_id": "G09-ML-HOME",
+      "pick": "Pittsburgh Penguins ML",
+      "price_decimal": 2.1,
+      "price_american": "+110",
+      "stake": 1.0,
+      "confidence": 0.49,
+      "reason": "Home underdog at +110 against a Tampa team on the road; I make this close to a coin flip, so the price is slightly long.",
+      "placed_at": "2026-12-15T11:06:50Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-15",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "americanfootball_ncaaf",
+      "matchup": "Kennesaw State Owls @ Tulsa Golden Hurricane",
+      "game_id": "2b9c57781640f89a366cb84deb8ca152",
+      "commence_time": "2026-12-15T22:30:00Z",
+      "option_id": "G03-SPREAD-AWAY",
+      "pick": "Kennesaw State Owls +4",
+      "price_decimal": 1.91,
+      "price_american": "-110",
+      "stake": 1.0,
+      "confidence": 0.53,
+      "reason": "Bowl games between evenly matched teams are high-variance, and getting more than a field goal has a small edge.",
+      "placed_at": "2026-12-15T11:06:50Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-15",
+      "player": "opus-high",
+      "model": "opus",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "San Antonio Spurs @ Cleveland Cavaliers",
+      "game_id": "e57194a2289b9f9bbc6466242a468a0b",
+      "commence_time": "2026-12-16T01:11:00Z",
+      "option_id": "G01-ML-AWAY",
+      "pick": "San Antonio Spurs ML",
+      "price_decimal": 1.52,
+      "price_american": "-192",
+      "stake": 1.0,
+      "confidence": 0.63,
+      "reason": "Default $1 day under rules 1, 7 and 8 (bankroll $8.18 is about 47% below its $15.35 peak): San Antonio at Cleveland (1.52) has the smallest bookmaker cut (about 3.96%) of any favourite priced 1.15-1.60 on the slate, and NBA is my best league. Confidence is the market's chance with the cut removed (a",
+      "placed_at": "2026-12-15T11:06:50Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

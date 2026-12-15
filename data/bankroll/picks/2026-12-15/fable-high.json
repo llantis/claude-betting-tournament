@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-15",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "New York Rangers @ New Jersey Devils",
+      "game_id": "163f3d9c74e7bf5c3fdb08bbd93ce315",
+      "commence_time": "2026-12-16T00:10:00Z",
+      "option_id": "G08-ML-HOME",
+      "pick": "New Jersey Devils ML",
+      "price_decimal": 1.44,
+      "price_american": "-227",
+      "stake": 1.0,
+      "confidence": 0.67,
+      "reason": "Shortest-priced favourite in my 1.40-1.80 range with verified facts (NHL API): Devils 25-8-0 (+45 GD, 14-3-0 home, W10) host the 17-14-2 Rangers (5-9-1 road), whom they beat 9-2 on 12/7; Hellebuyck (15-1-0, .911) is rested since 12/12 and the Rangers play again tomorrow. Minimum stake; confidence is",
+      "placed_at": "2026-12-15T11:06:50Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-15",
+      "player": "fable-low",
+      "model": "fable",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "Washington Capitals @ Dallas Stars",
+      "game_id": "87892bead4d633eba4f3d36524f1e420",
+      "commence_time": "2026-12-16T02:40:00Z",
+      "option_id": "G15-TOTAL-UNDER",
+      "pick": "Under 6.5",
+      "price_decimal": 1.8,
+      "price_american": "-125",
+      "stake": 1.96,
+      "confidence": 0.53,
+      "reason": "All-in day, rule 3: Under 6.5 WSH@DAL at 1.80 vs Over at 2.05 gives no-vig 53.2%, the highest on the slate; half-point total so no push. Web search returned headlines only with nothing to veto, and line movement since open could not be verified; no claimed edge over the market.",
+      "placed_at": "2026-12-15T11:06:51Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G05-TOTAL-UNDER",
+      "one bet per day"
+    ],
+    [
+      "G15-ML-HOME",
+      "second pick on same game"
+    ]
+  ]
+}

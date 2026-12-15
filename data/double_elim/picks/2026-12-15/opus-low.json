@@ -1,0 +1,30 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-15",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "Washington Capitals @ Dallas Stars",
+      "game_id": "87892bead4d633eba4f3d36524f1e420",
+      "commence_time": "2026-12-16T02:40:00Z",
+      "option_id": "G15-ML-HOME",
+      "pick": "Dallas Stars ML",
+      "price_decimal": 1.82,
+      "price_american": "-122",
+      "stake": 1.81,
+      "confidence": 0.526,
+      "reason": "All-in day ($1.81 of $1.81). Stars ML 1.82 vs Capitals 2.02: 54.9% implied, 52.6% margin-removed, my estimate 52.6%. No named fact the price ignores, so per rule 2 I take the moneyline with the highest margin-removed win chance on the slate.",
+      "placed_at": "2026-12-15T11:06:50Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G02-ML-AWAY",
+      "one bet per day"
+    ]
+  ]
+}

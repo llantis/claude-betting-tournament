@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-15",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "Denver Nuggets @ Portland Trail Blazers",
+      "game_id": "bade1318616ed803656414ff90a37fb5",
+      "commence_time": "2026-12-16T04:10:00Z",
+      "option_id": "G02-ML-AWAY",
+      "pick": "Denver Nuggets ML",
+      "price_decimal": 1.83,
+      "price_american": "-120",
+      "stake": 5.78,
+      "confidence": 0.51,
+      "reason": "Nuggets ML at 1.83 vs Blazers 2.02: no-vig 52.5%, push 0%, P(loss) about 47.5%, within 1 point of Stars ML and Blue Jackets +1.5 (47.4%), so rule 5 takes the non-NHL moneyline. Kalshi 54-55c and Polymarket 54-55c sit above DraftKings' number, so no veto; not +EV against the 54.6% break-even, and Por",
+      "placed_at": "2026-12-15T11:06:50Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G15-ML-HOME",
+      "one bet per day"
+    ],
+    [
+      "G03-SPREAD-AWAY",
+      "one bet per day"
+    ]
+  ]
+}

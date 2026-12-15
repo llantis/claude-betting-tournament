@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-15",
+      "player": "haiku-high",
+      "model": "haiku",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Washington Capitals @ Dallas Stars",
+      "game_id": "87892bead4d633eba4f3d36524f1e420",
+      "commence_time": "2026-12-16T02:40:00Z",
+      "option_id": "G15-ML-HOME",
+      "pick": "Dallas Stars ML",
+      "price_decimal": 1.82,
+      "price_american": "-122",
+      "stake": 4.04,
+      "confidence": 0.55,
+      "reason": "No edge: Dallas Stars ML at 1.82 implies 54.9%; confidence minus 1/price = 0.55 - 0.5495 = +0.0005, under the 5-point bar. No injury, lineup or form news dated within 48 hours could be verified (searches returned only link lists; the Stars-Capitals preview found is dated Dec 16 2024), so confidence ",
+      "placed_at": "2026-12-15T11:06:50Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}
