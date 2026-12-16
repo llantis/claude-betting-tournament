@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-16",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "San Jose Sharks @ Vegas Golden Knights",
+      "game_id": "8c681e403be2a64a5d683474c05c3487",
+      "commence_time": "2026-12-17T03:10:00Z",
+      "option_id": "G18-ML-HOME",
+      "pick": "Vegas Golden Knights ML",
+      "price_decimal": 1.43,
+      "price_american": "-233",
+      "stake": 1.0,
+      "confidence": 0.68,
+      "reason": "Shortest-priced NHL favourite in my 1.40-1.80 range with verified facts (NHL API/ESPN): Vegas (19-8-7, +16 GD, 10-4-3 home) is near full health and rested since 12/12, hosting 16-18-3 San Jose (-36 GD, 6-11-2 road) whose goalies are at .886/.878. Skipped the Knicks at 1.41 (NBA road favourite missin",
+      "placed_at": "2026-12-16T11:07:49Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

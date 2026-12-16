@@ -435,14 +435,24 @@ date,competition,player,option_id,pick,ticker,side,price,count,cost,order_id,sta
 2026-12-14,double_elim,fable-low,G05-TOTAL-UNDER,Under 235.5,KXNBATOTAL-26DEC14MIACHI-236,no,0.52,3,1.56,01a2743f-01c0-75d3-82d9-e6453502d6a8,executed,3,loss,-1.56,,2026-12-14T11:10:06Z
 2026-12-15,flat,opus-max,G14-ML-AWAY,New York Islanders ML,,,,,,,,,,,no unique Kalshi event,2026-12-15T11:07:01Z
 2026-12-15,flat,opus-max,G15-ML-HOME,Dallas Stars ML,,,,,,,,,,,no unique Kalshi event,2026-12-15T11:07:01Z
-2026-12-15,flat,opus-max,G03-ML-AWAY,Kennesaw State Owls ML,KXNCAAFGAME-26DEC15KENNTLSA-KENN,yes,0.36,2,0.72,01a27962-67f0-7e83-878b-ae3c9049787e,executed,2,,,,2026-12-15T11:07:01Z
+2026-12-15,flat,opus-max,G03-ML-AWAY,Kennesaw State Owls ML,KXNCAAFGAME-26DEC15KENNTLSA-KENN,yes,0.36,2,0.72,01a27962-67f0-7e83-878b-ae3c9049787e,executed,2,loss,-0.72,,2026-12-15T11:07:01Z
 2026-12-15,flat,opus-low,G09-ML-HOME,Pittsburgh Penguins ML,,,,,,,,,,,no unique Kalshi event,2026-12-15T11:07:01Z
 2026-12-15,flat,opus-low,G03-SPREAD-AWAY,Kennesaw State Owls +4,,,,,,,,,,,no Kalshi spread at 4.0,2026-12-15T11:07:01Z
-2026-12-15,flat,sonnet-high,G01-SPREAD-HOME,Cleveland Cavaliers +4.5,KXNBASPREAD-26DEC15SASCLE-SAS5,no,0.49,2,0.98,01a27962-6fc0-7741-86f6-22777bdcabbc,executed,2,,,,2026-12-15T11:07:01Z
+2026-12-15,flat,sonnet-high,G01-SPREAD-HOME,Cleveland Cavaliers +4.5,KXNBASPREAD-26DEC15SASCLE-SAS5,no,0.49,2,0.98,01a27962-6fc0-7741-86f6-22777bdcabbc,executed,2,win,1.02,,2026-12-15T11:07:01Z
 2026-12-15,flat,sonnet-high,G15-SPREAD-AWAY,Washington Capitals +1.5,,,,,,,,,,,no unique Kalshi event,2026-12-15T11:07:01Z
 2026-12-15,flat,sonnet-high,G04-SPREAD-AWAY,Buffalo Bulls +12.5,,,,,,,,,,,no Kalshi spread at 12.5,2026-12-15T11:07:01Z
 2026-12-15,double_elim,opus-high,G15-TOTAL-UNDER,Under 6.5,,,,,,,,,,,no unique Kalshi event,2026-12-15T11:07:01Z
 2026-12-15,double_elim,opus-low,G15-ML-HOME,Dallas Stars ML,,,,,,,,,,,no unique Kalshi event,2026-12-15T11:07:01Z
 2026-12-15,double_elim,haiku-high,G15-ML-HOME,Dallas Stars ML,,,,,,,,,,,no unique Kalshi event,2026-12-15T11:07:01Z
-2026-12-15,double_elim,fable-high,G02-ML-AWAY,Denver Nuggets ML,KXNBAGAME-26DEC15DENPOR-DEN,yes,0.55,10,5.5,01a27962-73a8-747d-b151-5a70cd29b925,executed,10,,,,2026-12-15T11:07:01Z
+2026-12-15,double_elim,fable-high,G02-ML-AWAY,Denver Nuggets ML,KXNBAGAME-26DEC15DENPOR-DEN,yes,0.55,10,5.5,01a27962-73a8-747d-b151-5a70cd29b925,executed,10,win,4.50,,2026-12-15T11:07:01Z
 2026-12-15,double_elim,fable-low,G15-TOTAL-UNDER,Under 6.5,,,,,,,,,,,no unique Kalshi event,2026-12-15T11:07:01Z
+2026-12-16,flat,opus-max,G09-SPREAD-HOME,Memphis Grizzlies +1.5,KXNBASPREAD-26DEC16MIAMEM-MIA2,no,0.5,2,1.0,01a27e89-aa68-7e6b-b23c-0660dae0c8ac,executed,2,,,,2026-12-16T11:08:00Z
+2026-12-16,flat,opus-low,G01-SPREAD-AWAY,Washington Wizards +12.5,KXNBASPREAD-26DEC16WASBOS-BOS13,no,0.52,1,0.52,01a27e89-b238-7ef8-8e2d-43b8678fe858,executed,1,,,,2026-12-16T11:08:00Z
+2026-12-16,flat,opus-low,G13-ML-AWAY,Los Angeles Lakers ML,KXNBAGAME-26DEC16LALMIN-LAL,yes,0.44,2,0.88,01a27e89-b620-77f5-a990-033c8e454ac6,executed,2,,,,2026-12-16T11:08:00Z
+2026-12-16,flat,opus-low,G10-SPREAD-AWAY,New York Knicks -6.5,KXNBASPREAD-26DEC16NYKNOP-NYK7,yes,0.49,2,0.98,01a27e89-bdf0-75fc-8ac6-96979e1a4171,executed,2,,,,2026-12-16T11:08:00Z
+2026-12-16,flat,sonnet-high,G01-SPREAD-AWAY,Washington Wizards +12.5,KXNBASPREAD-26DEC16WASBOS-BOS13,no,0.52,1,0.52,01a27e89-c1d8-7297-a074-ecf875b92178,executed,1,,,,2026-12-16T11:08:00Z
+2026-12-16,flat,sonnet-high,G11-SPREAD-AWAY,Sacramento Kings +14.5,KXNBASPREAD-26DEC16SACOKC-OKC15,no,0.53,1,0.53,01a27e89-c9a8-7991-bb5f-ca911f53532a,executed,1,,,,2026-12-16T11:08:00Z
+2026-12-16,flat,sonnet-high,G12-SPREAD-AWAY,Milwaukee Bucks +14.5,KXNBASPREAD-26DEC16MILHOU-HOU15,no,0.49,2,0.98,01a27e89-cd90-76f4-bd14-8971663dd279,executed,2,,,,2026-12-16T11:08:00Z
+2026-12-16,double_elim,fable-high,G08-ML-HOME,Chicago Bulls ML,KXNBAGAME-26DEC16UTACHI-CHI,yes,0.53,15,7.95,01a27e89-d560-7f54-a4c6-5898e13670a9,executed,15,,,,2026-12-16T11:08:00Z
+2026-12-16,double_elim,opus-high,G08-ML-HOME,Chicago Bulls ML,KXNBAGAME-26DEC16UTACHI-CHI,yes,0.53,6,3.18,01a27e89-d948-7b39-9e6e-7d56ee74bbfc,executed,6,,,,2026-12-16T11:08:00Z
+2026-12-16,double_elim,fable-low,G13-TOTAL-UNDER,Under 225.5,KXNBATOTAL-26DEC16LALMIN-226,no,0.51,3,1.53,01a27e89-e118-75ca-9e1e-f0d091ce8d00,executed,3,,,,2026-12-16T11:08:00Z

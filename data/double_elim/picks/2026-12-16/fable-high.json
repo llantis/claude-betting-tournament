@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-16",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "Utah Jazz @ Chicago Bulls",
+      "game_id": "e746cc4d682ab4de0e5f5f8d43e995c2",
+      "commence_time": "2026-12-17T01:10:00Z",
+      "option_id": "G08-ML-HOME",
+      "pick": "Chicago Bulls ML",
+      "price_decimal": 1.81,
+      "price_american": "-123",
+      "stake": 8.18,
+      "confidence": 0.52,
+      "reason": "Lowest P(loss) on the slate: Bulls ML 1.81 vs Jazz 2.05 is 53.1% no-vig, push 0%, P(loss) about 46.9%. DraftKings -124 is the best price on the board (FanDuel/BetRivers -134, bet365 -128, Caesars -127; other books average 54.3% no-vig) and Kalshi 52-53c and Polymarket 52-53c are within 1 point, so n",
+      "placed_at": "2026-12-16T11:07:49Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G05-ML-HOME",
+      "one bet per day"
+    ],
+    [
+      "G07-ML-AWAY",
+      "one bet per day"
+    ]
+  ]
+}

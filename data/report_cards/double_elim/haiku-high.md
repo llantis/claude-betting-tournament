@@ -1,10 +1,10 @@
 # Report card: haiku-high (double_elim)
 
-Settled bets: **23** (13 won, 10 lost, 0 pushed). Staked $51.51, P/L **$-3.96**, ROI **-8%**.
+Settled bets: **24** (13 won, 11 lost, 0 pushed). Staked $55.55, P/L **$-8.00**, ROI **-14%**.
 
 ## Calibration
 - You said your bets would win **52%** of the time on average.
-- They actually won **57%**.
+- They actually won **54%**.
 - The prices you took implied **50%** (what the market expected).
 
 ### By stated confidence
@@ -13,14 +13,14 @@ Settled bets: **23** (13 won, 10 lost, 0 pushed). Staked $51.51, P/L **$-3.96**,
 |---|---|---|---|---|---|---|
 | under 50% | 5 | 1-4-0 | 20% | 42% | $-8.93 | -81% |
 | 50-54% | 8 | 4-4-0 | 50% | 52% | $-0.60 | -3% |
-| 55-59% | 10 | 8-2-0 | 80% | 56% | $+5.57 | 25% |
+| 55-59% | 11 | 8-3-0 | 73% | 56% | $+1.53 | 6% |
 
 ### By league
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
 | NBA | 11 | 7-4-0 | 64% | 54% | $+4.91 | 22% |
-| NHL | 9 | 5-4-0 | 56% | 51% | $-3.64 | -20% |
+| NHL | 10 | 5-5-0 | 50% | 52% | $-7.68 | -34% |
 | NFL | 2 | 1-1-0 | 50% | 52% | $+0.80 | 17% |
 | UCL | 1 | 0-1-0 | 0% | 35% | $-6.03 | -100% |
 
@@ -28,7 +28,7 @@ Settled bets: **23** (13 won, 10 lost, 0 pushed). Staked $51.51, P/L **$-3.96**,
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Moneyline | 15 | 6-9-0 | 40% | 51% | $-12.18 | -41% |
+| Moneyline | 16 | 6-10-0 | 38% | 51% | $-16.22 | -48% |
 | Spread | 6 | 6-0-0 | 100% | 54% | $+13.08 | 92% |
 | Total | 2 | 1-1-0 | 50% | 56% | $-4.86 | -65% |
 
@@ -36,15 +36,15 @@ Settled bets: **23** (13 won, 10 lost, 0 pushed). Staked $51.51, P/L **$-3.96**,
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Favorite (under 2.00) | 17 | 12-5-0 | 71% | 55% | $+6.91 | 18% |
+| Favorite (under 2.00) | 18 | 12-6-0 | 67% | 55% | $+2.87 | 7% |
 | Underdog (2.00+) | 6 | 1-5-0 | 17% | 44% | $-10.87 | -84% |
 
 ## What stands out
 
 - **NBA** has worked for you: 7-4-0, ROI 22%.
+- **NHL** has been a leak: 5-5-0, ROI -34%.
 - **Spread** has worked for you: 6-0-0, ROI 92%.
-- **Moneyline** has been a leak: 6-9-0, ROI -41%.
-- **Favorite (under 2.00)** has worked for you: 12-5-0, ROI 18%.
+- **Moneyline** has been a leak: 6-10-0, ROI -48%.
 - **Underdog (2.00+)** has been a leak: 1-5-0, ROI -84%.
 - Small samples are noisy: treat a segment with fewer than about 20 bets as a hint, not proof.
 
@@ -52,6 +52,7 @@ Settled bets: **23** (13 won, 10 lost, 0 pushed). Staked $51.51, P/L **$-3.96**,
 
 | Date | Pick | Price | Stake | Confidence | Result | P/L | Your reason at the time |
 |---|---|---|---|---|---|---|---|
+| 2026-12-15 | Dallas Stars ML (NHL) | 1.82 | $4.04 | 55% | loss | $-4.04 | No edge: Dallas Stars ML at 1.82 implies 54.9%; confidence minus 1/price = 0.55 - 0.5495 = +0.0005, under the 5-point bar. No injury, lineup or form news dated within 48 hours could be verified (searches returned only link lists; the Stars-Capitals preview found is dated Dec 16 2024), so confidence  |
 | 2026-12-14 | Golden State Warriors ML (NBA) | 1.88 | $4.05 | 54% | loss | $-4.05 | No edge: Warriors ML at 1.88 implies 53.2%, my estimate is 54%, so confidence minus 1/price is +0.008, under the 5-point bar. Dec 13 Athlon and Dec 14 FanDuel/Heavy reports: Warriors out Butler, Moody and Porzingis, Draymond and Payton questionable, Curry expected to play. Grizzlies out Boozer, GG J |
 | 2026-12-13 | Oklahoma City Thunder -4.5 (NBA) | 1.89 | $2.80 | 53% | win | $+2.49 | No edge: Thunder -4.5 at 1.89 implies 52.9%; confidence minus 1/price is +0.001. No dated injury, lineup or form facts within 48 hours could be verified (search returned only link lists), so confidence stays at implied per rule 6. Picked as the most likely winner in the 1.80-1.99 band under the half |
 | 2026-12-12 | Montréal Canadiens ML (NHL) | 1.80 | $2.00 | 56% | win | $+1.60 | No edge: Montreal ML at 1.80 implies 55.6%, my estimate is 56%, gap about 0.4 points; 0.56 - 1/1.80 = +0.004. No 48-hour injury or lineup facts verified for this game, so this is the most likely winner in the 1.80-1.99 band under the half-stake rule, not a value bet. |
@@ -61,4 +62,3 @@ Settled bets: **23** (13 won, 10 lost, 0 pushed). Staked $51.51, P/L **$-3.96**,
 | 2026-12-08 | Manchester City ML (UCL) | 3.15 | $6.03 | 35% | loss | $-6.03 | Manchester City ML at 3.15 (31.7% implied). Verified Barcelona absences in the Dec 5 report: Yamal, De Jong, Christensen, Espart and Bardghji out, Bernal doubt. Man City have only Kovacic out (Dec 6 report). My estimate is about 34-35%, a gap of about 3 points, below the 5-point bar, and the market  |
 | 2026-12-07 | New Orleans Pelicans +3.5 (NBA) | 1.91 | $4.14 | 56% | win | $+3.77 | Pelicans +3.5 at 1.91 (52.4% implied). Warriors are missing Porzingis, Butler, Moody and Payton, and Curry is questionable with an oblique tear after nine straight games out (Dec 7 2026 reports), so Golden State is badly depleted, but the -3.5 line may already reflect much of that. Gap is about 3.6  |
 | 2026-12-06 | Arizona Cardinals +3.5 (NFL) | 1.99 | $2.77 | 52% | win | $+2.74 | Cardinals +3.5 at 1.99 (50.3% implied). Verified Dec 2-4 2026 reports: Eagles missing Goedert (TE), Epps (S) and Jonathan Jones (CB), all out, with Smith questionable and Hurts out for the season; Cardinals missing QB Beck, RB Knight and LB Simon, with Slovis starting. Both sides start backups, so t |
-| 2026-12-05 | Los Angeles Kings ML (NHL) | 1.87 | $1.93 | 58% | win | $+1.68 | Verified via NHL status report (Dec 2 2026): Utah is missing Schmaltz (week-to-week), Marino (out 20 straight), Sergachev (IR) and Schmidt (out 12 straight), with Cooley and But day-to-day. LA at home at 1.87 (53.5% implied), my estimate about 58%, a 4.5-point gap, just under rule 1's 5-point bar an |

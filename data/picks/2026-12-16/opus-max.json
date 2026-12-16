@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-16",
+      "player": "opus-max",
+      "model": "opus",
+      "effort": "max",
+      "sport": "basketball_nba",
+      "matchup": "Miami Heat @ Memphis Grizzlies",
+      "game_id": "22473e82c56f0132a1d7b7f6a17369b2",
+      "commence_time": "2026-12-17T01:10:00Z",
+      "option_id": "G09-SPREAD-HOME",
+      "pick": "Memphis Grizzlies +1.5",
+      "price_decimal": 1.96,
+      "price_american": "-104",
+      "stake": 1.0,
+      "confidence": 0.54,
+      "reason": "Memphis (+7.3 point differential) is 7-1 in league games without leading scorer Ty Jerome, while Miami's +2.5 is inflated by a 50-point rout of Cleveland; the market is pricing Miami as a road favorite off the injury headlines and Giannis, and the line has already drifted toward Memphis. I make Memp",
+      "placed_at": "2026-12-16T11:07:48Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

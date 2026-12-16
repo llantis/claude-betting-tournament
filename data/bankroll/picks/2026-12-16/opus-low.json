@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-16",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Los Angeles Clippers @ Charlotte Hornets",
+      "game_id": "7cf4e4adc40a4d2ac7eeaae1ef52e091",
+      "commence_time": "2026-12-17T00:10:00Z",
+      "option_id": "G02-SPREAD-AWAY",
+      "pick": "Los Angeles Clippers +3.5",
+      "price_decimal": 1.87,
+      "price_american": "-115",
+      "stake": 1.0,
+      "confidence": 0.53,
+      "reason": "Spreads near even money are my best-performing bet type and my rules favour them. I have no concrete edge, so confidence equals the implied figure and I stake the minimum.",
+      "placed_at": "2026-12-16T11:07:49Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}
