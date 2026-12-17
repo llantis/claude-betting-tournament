@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-17",
+      "player": "haiku-medium",
+      "model": "haiku",
+      "effort": "medium",
+      "sport": "basketball_nba",
+      "matchup": "Atlanta Hawks @ Denver Nuggets",
+      "game_id": "1dd29cca19d34e7c3ce46c2f17be593f",
+      "commence_time": "2026-12-18T02:10:00Z",
+      "option_id": "G03-TOTAL-UNDER",
+      "pick": "Under 233.5",
+      "price_decimal": 1.89,
+      "price_american": "-112",
+      "stake": 1.0,
+      "confidence": 0.57,
+      "reason": "Atlanta is missing Johnson, McCollum, Gueye, Newell and Veesaar, which cuts their scoring; Denver is down Spencer Jones; Atlanta road games average about 223 combined points. Under 233.5 at 1.89 implies about 52.9%, so I see a small edge.",
+      "placed_at": "2026-12-17T11:09:43Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-17",
+      "player": "haiku-medium",
+      "model": "haiku",
+      "effort": "medium",
+      "sport": "basketball_nba",
+      "matchup": "Portland Trail Blazers @ Indiana Pacers",
+      "game_id": "e70266663a38061d0040939fdb73dfbf",
+      "commence_time": "2026-12-18T00:10:00Z",
+      "option_id": "G02-ML-AWAY",
+      "pick": "Portland Trail Blazers ML",
+      "price_decimal": 1.78,
+      "price_american": "-128",
+      "stake": 1.0,
+      "confidence": 0.57,
+      "reason": "Haliburton is questionable and Indiana is on a back-to-back after a win, which lowers the Pacers' edge. Portland is on a four-game losing streak, so the edge is thin. Portland ML at 1.78 implies about 56.2%.",
+      "placed_at": "2026-12-17T11:09:43Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-17",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Toronto Maple Leafs @ New Jersey Devils",
+      "game_id": "c6153628c4406ad7018a23bf1708dc15",
+      "commence_time": "2026-12-18T00:40:00Z",
+      "option_id": "G10-ML-HOME",
+      "pick": "New Jersey Devils ML",
+      "price_decimal": 1.43,
+      "price_american": "-233",
+      "stake": 1.0,
+      "confidence": 0.68,
+      "reason": "Shortest-priced favourite in my 1.40-1.80 range without a red flag (skipped Tampa at 1.42: 3-5-2 L10 and Vasilevskiy pulled after one period on 12/15). Verified via NHL API: Devils 25-9-0 (+44 GD, 14-4-0 home) host 12-17-6 Toronto (-14 GD) with Hellebuyck (15-2-0, .911) rested since 12/15 and no bac",
+      "placed_at": "2026-12-17T11:09:44Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

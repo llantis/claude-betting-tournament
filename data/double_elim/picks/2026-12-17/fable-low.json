@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-17",
+      "player": "fable-low",
+      "model": "fable",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "Los Angeles Kings @ Pittsburgh Penguins",
+      "game_id": "9f389d3b654443ab556f79e892f6ae37",
+      "commence_time": "2026-12-18T00:10:00Z",
+      "option_id": "G09-TOTAL-UNDER",
+      "pick": "Under 6.5",
+      "price_decimal": 1.82,
+      "price_american": "-122",
+      "stake": 1.76,
+      "confidence": 0.52,
+      "reason": "All-in day, rule 3: Under 6.5 LAK@PIT at 1.82 vs Over at 2.02 gives no-vig 52.6%, tied for the highest on the slate; half-point total so no push. Web search returned headlines only with nothing to veto, and line movement since open could not be verified; no claimed edge over the market.",
+      "placed_at": "2026-12-17T11:09:44Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G09-ML-HOME",
+      "second pick on same game"
+    ],
+    [
+      "G07-TOTAL-UNDER",
+      "one bet per day"
+    ]
+  ]
+}

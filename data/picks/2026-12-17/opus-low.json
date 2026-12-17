@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-17",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Atlanta Hawks @ Denver Nuggets",
+      "game_id": "1dd29cca19d34e7c3ce46c2f17be593f",
+      "commence_time": "2026-12-18T02:10:00Z",
+      "option_id": "G03-SPREAD-AWAY",
+      "pick": "Atlanta Hawks +4.5",
+      "price_decimal": 1.97,
+      "price_american": "-103",
+      "stake": 1.0,
+      "confidence": 0.52,
+      "reason": "Best-priced side on the board at 1.97 (needs 50.8%); the 1.85 on Denver's side shows the book leans against Atlanta, and +4.5 covers a plausible close game.",
+      "placed_at": "2026-12-17T11:09:43Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-17",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "Dallas Stars @ Edmonton Oilers",
+      "game_id": "3c423eb32849c807946625f1a425c92f",
+      "commence_time": "2026-12-18T01:10:00Z",
+      "option_id": "G11-ML-HOME",
+      "pick": "Edmonton Oilers ML",
+      "price_decimal": 1.91,
+      "price_american": "-110",
+      "stake": 1.0,
+      "confidence": 0.54,
+      "reason": "The book prices this as an even game at 1.91 each way, but Edmonton's home ice and star power should make it slightly better than 50/50.",
+      "placed_at": "2026-12-17T11:09:43Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

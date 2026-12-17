@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-17",
+      "player": "opus-max",
+      "model": "opus",
+      "effort": "max",
+      "sport": "americanfootball_nfl",
+      "matchup": "San Francisco 49ers @ Los Angeles Chargers",
+      "game_id": "790af233087803c297861901ffa271d7",
+      "commence_time": "2026-12-18T01:15:00Z",
+      "option_id": "G04-TOTAL-UNDER",
+      "pick": "Under 50.5",
+      "price_decimal": 1.94,
+      "price_american": "-106",
+      "stake": 1.0,
+      "confidence": 0.53,
+      "reason": "Total climbed from 47.5/48 to 50.5 on 82% of tickets and 99% of money on the Over after one 41-point Chargers game; season scoring and home/road splits (LAC 16.8 ppg at home, 0-6) project about 48-49, CBS's model leans Under, and it is a short-week Thursday game where SF should run with a lead.",
+      "placed_at": "2026-12-17T11:09:43Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-17",
+      "player": "opus-max",
+      "model": "opus",
+      "effort": "max",
+      "sport": "icehockey_nhl",
+      "matchup": "Toronto Maple Leafs @ New Jersey Devils",
+      "game_id": "c6153628c4406ad7018a23bf1708dc15",
+      "commence_time": "2026-12-18T00:40:00Z",
+      "option_id": "G10-SPREAD-HOME",
+      "pick": "New Jersey Devils -1.5",
+      "price_decimal": 2.14,
+      "price_american": "+114",
+      "stake": 1.0,
+      "confidence": 0.48,
+      "reason": "NJ is 9-1 over its last 10 (4.9 GF, 2.2 GA per game) with far better expected-goals numbers than Toronto, which is on a 4-game road skid and may start Bobrovsky (.881) instead of the projected Stolarz; my model has NJ winning by 2+ about 48% of the time vs 46.7% break-even.",
+      "placed_at": "2026-12-17T11:09:43Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

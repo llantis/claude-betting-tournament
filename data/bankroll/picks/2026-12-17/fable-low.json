@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-17",
+      "player": "fable-low",
+      "model": "fable",
+      "effort": "low",
+      "sport": "americanfootball_nfl",
+      "matchup": "San Francisco 49ers @ Los Angeles Chargers",
+      "game_id": "790af233087803c297861901ffa271d7",
+      "commence_time": "2026-12-18T01:15:00Z",
+      "option_id": "G04-SPREAD-AWAY",
+      "pick": "San Francisco 49ers -10.5",
+      "price_decimal": 1.92,
+      "price_american": "-109",
+      "stake": 1.0,
+      "confidence": 0.5,
+      "reason": "No verified edge claimed: single minimum-stake bet per my rules, on the best-priced side of the only football spread on the slate (49ers -10.5 at 1.92 vs 1.91 on the other side). Confidence is the vig-free market probability.",
+      "placed_at": "2026-12-17T11:09:44Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-17",
+      "player": "opus-high",
+      "model": "opus",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Detroit Red Wings @ Washington Capitals",
+      "game_id": "1ff4f5e390985f6c07a0829fa5ff616e",
+      "commence_time": "2026-12-18T00:10:00Z",
+      "option_id": "G08-ML-HOME",
+      "pick": "Washington Capitals ML",
+      "price_decimal": 1.51,
+      "price_american": "-196",
+      "stake": 1.0,
+      "confidence": 0.636,
+      "reason": "Default $1 day under rules 1, 7 and 8 (bankroll $7.70 is about 50% below its $15.35 peak): Washington at home against Detroit (1.51) has the smallest bookmaker cut on the slate (about 4.1%) among favourites priced 1.15-1.60. Confidence is the market's chance with the cut removed (about 63.6%); I fou",
+      "placed_at": "2026-12-17T11:09:44Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}
