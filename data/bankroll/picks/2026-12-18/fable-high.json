@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-18",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "New York Islanders @ Vegas Golden Knights",
+      "game_id": "231cef77d1401706afff447bf9c025f5",
+      "commence_time": "2026-12-19T03:10:00Z",
+      "option_id": "G23-ML-HOME",
+      "pick": "Vegas Golden Knights ML",
+      "price_decimal": 1.54,
+      "price_american": "-185",
+      "stake": 1.0,
+      "confidence": 0.63,
+      "reason": "Shortest-priced favourite in my 1.40-1.80 range without a red flag (skipped Wild 1.52: Kaprizov on IR and back-to-back goalie doubt; Penguins 1.54: on a back-to-back, outshot 46-14 last night; Suns 1.42: NBA road favourite, my leak). Verified via NHL API/ESPN: Vegas 19-8-8 (+15 GD, 10-4-4 home) is n",
+      "placed_at": "2026-12-18T11:08:38Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

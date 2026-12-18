@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-18",
+      "player": "opus-max",
+      "model": "opus",
+      "effort": "max",
+      "sport": "basketball_nba",
+      "matchup": "Los Angeles Lakers @ Minnesota Timberwolves",
+      "game_id": "23950bc108c9b904ab75e600724a82b9",
+      "commence_time": "2026-12-19T01:10:00Z",
+      "option_id": "G10-SPREAD-AWAY",
+      "pick": "Los Angeles Lakers +2.5",
+      "price_decimal": 1.87,
+      "price_american": "-115",
+      "stake": 1.0,
+      "confidence": 0.55,
+      "reason": "Luka carries the same questionable calf tag he played 35 minutes and scored 42 under on Wednesday, and the Lakers have only rested him on the second night of back-to-backs (Denver is tomorrow). The market moved from about a pick'em to MIN -2.5 on that tag, pricing him at roughly 50-60% to play versu",
+      "placed_at": "2026-12-18T11:08:38Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

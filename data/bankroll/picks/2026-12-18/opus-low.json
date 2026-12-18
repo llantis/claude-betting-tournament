@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-18",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Los Angeles Clippers @ Miami Heat",
+      "game_id": "337a082604acb078e9485c194fca3c0f",
+      "commence_time": "2026-12-19T00:10:00Z",
+      "option_id": "G03-TOTAL-UNDER",
+      "pick": "Under 229.5",
+      "price_decimal": 1.91,
+      "price_american": "-110",
+      "stake": 1.0,
+      "confidence": 0.52,
+      "reason": "Totals near even money are my best bet type and my rules favour them. I have no concrete edge, so confidence equals the implied 52% and I stake the required minimum.",
+      "placed_at": "2026-12-18T11:08:38Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

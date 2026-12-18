@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-18",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Utah Jazz @ Boston Celtics",
+      "game_id": "f8d1f260b9ff6b176b16106428da0105",
+      "commence_time": "2026-12-19T00:40:00Z",
+      "option_id": "G05-SPREAD-AWAY",
+      "pick": "Utah Jazz +12.5",
+      "price_decimal": 1.93,
+      "price_american": "-108",
+      "stake": 1.0,
+      "confidence": 0.53,
+      "reason": "Large double-digit spreads see backdoor covers in garbage time; at 1.93 the breakeven is 51.8%.",
+      "placed_at": "2026-12-18T11:08:38Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-18",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Chicago Bulls @ San Antonio Spurs",
+      "game_id": "29e4766ce10a58ce47c86c23243d6916",
+      "commence_time": "2026-12-19T01:10:00Z",
+      "option_id": "G08-SPREAD-AWAY",
+      "pick": "Chicago Bulls +12.5",
+      "price_decimal": 1.96,
+      "price_american": "-104",
+      "stake": 1.0,
+      "confidence": 0.53,
+      "reason": "Same big-dog logic at a better price of 1.96 (breakeven 51.0%).",
+      "placed_at": "2026-12-18T11:08:38Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}
