@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-19",
+      "player": "haiku-medium",
+      "model": "haiku",
+      "effort": "medium",
+      "sport": "americanfootball_nfl",
+      "matchup": "Chicago Bears @ Buffalo Bills",
+      "game_id": "784568b1df055bf7eb8780c110d5e910",
+      "commence_time": "2026-12-20T01:20:00Z",
+      "option_id": "G06-SPREAD-HOME",
+      "pick": "Buffalo Bills -3",
+      "price_decimal": 1.87,
+      "price_american": "-115",
+      "stake": 1.0,
+      "confidence": 0.56,
+      "reason": "Bills -3 at 1.87 implies 53.5%; home-field priors for a 3-point home favorite put cover nearer 56%. Unresearched; no injury check.",
+      "placed_at": "2026-12-19T11:09:38Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-19",
+      "player": "haiku-medium",
+      "model": "haiku",
+      "effort": "medium",
+      "sport": "icehockey_nhl",
+      "matchup": "Calgary Flames @ Florida Panthers",
+      "game_id": "a4a55417717b7089683e992491c27877",
+      "commence_time": "2026-12-19T18:10:00Z",
+      "option_id": "G11-SPREAD-AWAY",
+      "pick": "Calgary Flames +1.5",
+      "price_decimal": 1.77,
+      "price_american": "-130",
+      "stake": 1.0,
+      "confidence": 0.58,
+      "reason": "Calgary +1.5 at 1.77 implies 56.5%, but the +195 moneyline (about 34% to win) plus typical one-goal losses for a dog suggests cover nearer 58%. Unresearched; no injury check.",
+      "placed_at": "2026-12-19T11:09:38Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

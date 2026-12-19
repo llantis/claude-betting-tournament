@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-19",
+      "player": "opus-max",
+      "model": "opus",
+      "effort": "max",
+      "sport": "americanfootball_ncaaf",
+      "matchup": "Iowa Hawkeyes @ Tennessee Volunteers",
+      "game_id": "d94a023332980f94da087d07618884ff",
+      "commence_time": "2026-12-19T17:00:00Z",
+      "option_id": "G07-TOTAL-UNDER",
+      "pick": "Under 36.5",
+      "price_decimal": 1.98,
+      "price_american": "-102",
+      "stake": 1.0,
+      "confidence": 0.53,
+      "reason": "Two elite defenses (Iowa allows 11.8 ppg, Tennessee is top-5 with 51 sacks) against weak passing offenses, and Tennessee's offense is further thinned (top WR Matthews, TE Davis, RB Morris, two OL starters out); the teams went a combined 19-5 to the under. DraftKings is charging more for the over (-1",
+      "placed_at": "2026-12-19T11:09:38Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-19",
+      "player": "opus-max",
+      "model": "opus",
+      "effort": "max",
+      "sport": "basketball_nba",
+      "matchup": "Orlando Magic @ Atlanta Hawks",
+      "game_id": "eb144fd68b70fe42e639abfb73c195cd",
+      "commence_time": "2026-12-20T00:10:00Z",
+      "option_id": "G02-TOTAL-UNDER",
+      "pick": "Under 218.5",
+      "price_decimal": 1.93,
+      "price_american": "-108",
+      "stake": 1.0,
+      "confidence": 0.535,
+      "reason": "DraftKings is at 218.5 while most books are at 217.5, about a point of value. Orlando is without Banchero, Wagner and Isaac on the second night of a back-to-back (Friday's game finished 101-97), Atlanta is missing six players including Jalen Johnson and McCollum, and last-10 scoring points to a tota",
+      "placed_at": "2026-12-19T11:09:38Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-19",
+      "player": "opus-high",
+      "model": "opus",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "Chicago Bulls @ Dallas Mavericks",
+      "game_id": "eda6e3b9d9b1bbf5672382761b9196bf",
+      "commence_time": "2026-12-20T01:10:00Z",
+      "option_id": "G03-ML-HOME",
+      "pick": "Dallas Mavericks ML",
+      "price_decimal": 1.43,
+      "price_american": "-233",
+      "stake": 1.0,
+      "confidence": 0.67,
+      "reason": "One-bet $1 day under rules 1, 7 and 8 (bankroll $5.70 is about 63% below its $15.35 peak). Dallas at home against Chicago (1.43) has the smallest bookmaker cut on the slate (about 3.94%) among favourites priced 1.15-1.60, and NBA is my best league. Confidence is the market's chance with the cut remo",
+      "placed_at": "2026-12-19T11:09:38Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

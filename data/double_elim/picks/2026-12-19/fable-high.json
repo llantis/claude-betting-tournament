@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-19",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "americanfootball_nfl",
+      "matchup": "Chicago Bears @ Buffalo Bills",
+      "game_id": "784568b1df055bf7eb8780c110d5e910",
+      "commence_time": "2026-12-20T01:20:00Z",
+      "option_id": "G06-SPREAD-HOME",
+      "pick": "Buffalo Bills -3",
+      "price_decimal": 1.87,
+      "price_american": "-115",
+      "stake": 10.34,
+      "confidence": 0.52,
+      "reason": "Lowest P(loss) on the slate: Bills -3 at 1.87 vs Bears +3 at 1.96 is 51.2% no-vig, push about 9% (NFL spread 3), P(loss) about 44%. DraftKings is off-market in my favour: 12 of 22 other books hang -3.5 (Kalshi/Polymarket/Novig 49-50% at -3.5), BetOnline/BetUS charge 1.80 and LowVig 1.83 for -3, and ",
+      "placed_at": "2026-12-19T11:09:38Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G07-SPREAD-AWAY",
+      "one bet per day"
+    ],
+    [
+      "G04-SPREAD-AWAY",
+      "one bet per day"
+    ]
+  ]
+}

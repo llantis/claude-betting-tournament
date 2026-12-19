@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-19",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Calgary Flames @ Florida Panthers",
+      "game_id": "a4a55417717b7089683e992491c27877",
+      "commence_time": "2026-12-19T18:10:00Z",
+      "option_id": "G11-ML-HOME",
+      "pick": "Florida Panthers ML",
+      "price_decimal": 1.42,
+      "price_american": "-238",
+      "stake": 1.0,
+      "confidence": 0.68,
+      "reason": "Shortest-priced favourite in my 1.40-1.80 range outside my leak leagues (skipped Bournemouth 1.41: three-way EPL market; Mavericks 1.43: NBA). Verified via NHL API/ESPN: Florida (20-10-5, +14 GD, 9-4-0 home) is rested since 12/15 with Markstrom (.903) probable, hosting 14-18-4 Calgary (-38 GD, 7-10-",
+      "placed_at": "2026-12-19T11:09:38Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

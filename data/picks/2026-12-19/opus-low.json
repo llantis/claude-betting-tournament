@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-19",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "soccer_epl",
+      "matchup": "Tottenham Hotspur @ Liverpool",
+      "game_id": "6a21bda9a4928a268d1cf1c325cc4c2e",
+      "commence_time": "2026-12-19T17:30:00Z",
+      "option_id": "G23-ML-DRAW",
+      "pick": "Draw ML",
+      "price_decimal": 3.85,
+      "price_american": "+285",
+      "stake": 1.0,
+      "confidence": 0.27,
+      "reason": "Draw at 3.85 implies ~26%; matches between top Premier League sides often draw slightly more often than that.",
+      "placed_at": "2026-12-19T11:09:38Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-19",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "Montr\u00e9al Canadiens @ Minnesota Wild",
+      "game_id": "2a96bfba1ace40135964bb5556365fd4",
+      "commence_time": "2026-12-20T00:00:00Z",
+      "option_id": "G13-ML-AWAY",
+      "pick": "Montr\u00e9al Canadiens ML",
+      "price_decimal": 2.3,
+      "price_american": "+130",
+      "stake": 1.0,
+      "confidence": 0.45,
+      "reason": "Montreal at 2.30 implies ~43.5% in a close hockey matchup; I think Minnesota's home edge is slightly overpriced.",
+      "placed_at": "2026-12-19T11:09:38Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

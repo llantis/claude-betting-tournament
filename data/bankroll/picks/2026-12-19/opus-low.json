@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-19",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Portland Trail Blazers @ Charlotte Hornets",
+      "game_id": "6fd275fee7cbf5509870e05b57267375",
+      "commence_time": "2026-12-19T23:10:00Z",
+      "option_id": "G01-TOTAL-UNDER",
+      "pick": "Under 212.5",
+      "price_decimal": 1.93,
+      "price_american": "-108",
+      "stake": 1.0,
+      "confidence": 0.52,
+      "reason": "Totals near even money are my only profitable bet type and my rules favour them. I have no concrete edge, so confidence equals the implied 52% and I stake the required minimum.",
+      "placed_at": "2026-12-19T11:09:38Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}
