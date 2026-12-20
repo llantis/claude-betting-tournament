@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-20",
+      "player": "opus-max",
+      "model": "opus",
+      "effort": "max",
+      "sport": "basketball_nba",
+      "matchup": "Detroit Pistons @ Boston Celtics",
+      "game_id": "e58faf763286daa4529f08c169a0f70a",
+      "commence_time": "2026-12-21T01:10:00Z",
+      "option_id": "G08-SPREAD-HOME",
+      "pick": "Boston Celtics -7.5",
+      "price_decimal": 1.97,
+      "price_american": "-103",
+      "stake": 1.0,
+      "confidence": 0.52,
+      "reason": "Detroit is only about +1 per game in 12 games without Cade Cunningham (6-6, lost 3 of 4 before Friday) and Duren is questionable, while Boston (+9.6 net, best defense, 10-2 at home, nine straight wins including 117-103 at DET without Cade) rates about 9 points better at home after regression. The -1",
+      "placed_at": "2026-12-20T11:10:02Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

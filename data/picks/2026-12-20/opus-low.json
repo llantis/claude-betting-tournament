@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-20",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "americanfootball_nfl",
+      "matchup": "Indianapolis Colts @ Tennessee Titans",
+      "game_id": "3b696c07ff6a1ef461d023a73db17584",
+      "commence_time": "2026-12-20T18:00:00Z",
+      "option_id": "G17-SPREAD-AWAY",
+      "pick": "Indianapolis Colts -1.5",
+      "price_decimal": 2.02,
+      "price_american": "+102",
+      "stake": 1.0,
+      "confidence": 0.51,
+      "reason": "Close division game (moneylines nearly even); at 2.02 the price is above fair and the margin sits on the home side, so a near coin-flip spread has a small edge.",
+      "placed_at": "2026-12-20T11:10:02Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-20",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "americanfootball_nfl",
+      "matchup": "Cleveland Browns @ New York Giants",
+      "game_id": "1cb23c83ae4af84cffcdae6b31d06e83",
+      "commence_time": "2026-12-20T18:00:00Z",
+      "option_id": "G14-SPREAD-AWAY",
+      "pick": "Cleveland Browns +2.5",
+      "price_decimal": 2.0,
+      "price_american": "+100",
+      "stake": 1.0,
+      "confidence": 0.51,
+      "reason": "At 2.00 against 1.83 on the other side, the margin is heavily on the Giants; two weak teams make a fair spread close to 50/50, which beats break-even.",
+      "placed_at": "2026-12-20T11:10:02Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

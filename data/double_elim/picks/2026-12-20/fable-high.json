@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-20",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "americanfootball_nfl",
+      "matchup": "Cincinnati Bengals @ Carolina Panthers",
+      "game_id": "000fc688beb4fc004ecdad115d9adb1c",
+      "commence_time": "2026-12-20T18:00:00Z",
+      "option_id": "G13-SPREAD-AWAY",
+      "pick": "Cincinnati Bengals -3",
+      "price_decimal": 1.86,
+      "price_american": "-116",
+      "stake": 14.84,
+      "confidence": 0.52,
+      "reason": "Lowest P(loss) on the slate: Bengals -3 at 1.86 vs Panthers +3 at 1.97 is 51.4% no-vig, push about 9% (NFL spread 3), P(loss) about 44%. DraftKings is off-market in my favour: 20 of 24 other books hang -3.5 near even money, and Kalshi (by 3+ 56.5c, by 4+ 46.5c) gives win 46.5 / push 10 / loss 43.5, ",
+      "placed_at": "2026-12-20T11:10:02Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G21-SPREAD-HOME",
+      "one bet per day"
+    ],
+    [
+      "G22-SPREAD-AWAY",
+      "one bet per day"
+    ]
+  ]
+}

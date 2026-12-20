@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-20",
+      "player": "opus-high",
+      "model": "opus",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "San Antonio Spurs @ New Orleans Pelicans",
+      "game_id": "7368856be3f6d4491e4926d982f05ff8",
+      "commence_time": "2026-12-21T00:10:00Z",
+      "option_id": "G07-ML-AWAY",
+      "pick": "San Antonio Spurs ML",
+      "price_decimal": 1.24,
+      "price_american": "-417",
+      "stake": 1.0,
+      "confidence": 0.77,
+      "reason": "One $1 bet under rules 1, 7 and 8 (bankroll $6.13 is about 60% below its $15.35 peak; 15% of bankroll is under the $1 minimum). The Spurs at New Orleans (1.24) have the smallest bookmaker cut (about 3.90%) of any non-NFL bet priced 1.15-1.60, and NBA is my best league. Confidence is the market's cha",
+      "placed_at": "2026-12-20T11:10:02Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-20",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Sacramento Kings @ Miami Heat",
+      "game_id": "4d243c3c96b31d13fc381239e6cec042",
+      "commence_time": "2026-12-20T23:10:00Z",
+      "option_id": "G05-TOTAL-UNDER",
+      "pick": "Under 233.5",
+      "price_decimal": 1.91,
+      "price_american": "-110",
+      "stake": 1.0,
+      "confidence": 0.52,
+      "reason": "Totals near even money are my only profitable bet type, and this game's two Total sides are both priced at 1.91, so the margin is fair. I have no concrete edge, so confidence equals the implied 52% and I stake the required minimum.",
+      "placed_at": "2026-12-20T11:10:02Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

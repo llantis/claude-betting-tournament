@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-20",
+      "player": "fable-low",
+      "model": "fable",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "Anaheim Ducks @ Edmonton Oilers",
+      "game_id": "06068cec02adbdc76deb0ffdaf3ed39c",
+      "commence_time": "2026-12-21T00:10:00Z",
+      "option_id": "G28-TOTAL-UNDER",
+      "pick": "Under 6.5",
+      "price_decimal": 1.91,
+      "price_american": "-110",
+      "stake": 1.44,
+      "confidence": 0.5,
+      "reason": "Half-stake day, rule 4: Under 6.5 ANA@EDM at 1.91 vs Over at 1.91 gives no-vig 50.0%, half-point total so no push; no claimed edge over the market. Web search returned headlines only with nothing to veto, and line movement since open could not be verified.",
+      "placed_at": "2026-12-20T11:10:02Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G20-TOTAL-UNDER",
+      "one bet per day"
+    ],
+    [
+      "G28-TOTAL-OVER",
+      "second pick on same game"
+    ]
+  ]
+}
