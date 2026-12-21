@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-21",
+      "player": "fable-low",
+      "model": "fable",
+      "effort": "low",
+      "sport": "americanfootball_ncaaf",
+      "matchup": "Appalachian State Mountaineers @ Middle Tennessee Blue Raiders",
+      "game_id": "8bf72d4cb8d7d39f79e05702829dedd9",
+      "commence_time": "2026-12-21T16:00:00Z",
+      "option_id": "G12-TOTAL-UNDER",
+      "pick": "Under 51.5",
+      "price_decimal": 1.91,
+      "price_american": "-110",
+      "stake": 2.1,
+      "confidence": 0.5,
+      "reason": "Half-stake day, rule 4: Under 51.5 APP@MTSU at 1.91 vs Over at 1.91 gives no-vig 50.0%, half-point total so no push; totals are my best segment and I claim no edge over the market. Rule 2 broken: no research was done today, so nothing was checked for a veto and line movement since open is unverified",
+      "placed_at": "2026-12-21T11:03:44Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G17-SPREAD-HOME",
+      "one bet per day"
+    ],
+    [
+      "G08-TOTAL-UNDER",
+      "one bet per day"
+    ]
+  ]
+}

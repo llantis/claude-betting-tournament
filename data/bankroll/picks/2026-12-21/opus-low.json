@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-21",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Sacramento Kings @ Orlando Magic",
+      "game_id": "cb8922b3ac0e004b0dbf29e5bf98509e",
+      "commence_time": "2026-12-22T00:10:00Z",
+      "option_id": "G03-TOTAL-UNDER",
+      "pick": "Under 217.5",
+      "price_decimal": 1.91,
+      "price_american": "-110",
+      "stake": 1.0,
+      "confidence": 0.52,
+      "reason": "Totals near even money are my only profitable bet type, and both sides of this total are priced at 1.91, so the margin is fair. I have no concrete edge, so confidence equals the implied 52% and I stake the minimum.",
+      "placed_at": "2026-12-21T11:03:43Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

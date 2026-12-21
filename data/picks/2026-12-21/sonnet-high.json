@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-21",
+      "player": "sonnet-high",
+      "model": "sonnet",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Utah Mammoth @ Vancouver Canucks",
+      "game_id": "257f833b542bd4b78849f950d094b363",
+      "commence_time": "2026-12-22T02:10:00Z",
+      "option_id": "G17-SPREAD-HOME",
+      "pick": "Vancouver Canucks +1.5",
+      "price_decimal": 1.93,
+      "price_american": "-108",
+      "stake": 1.0,
+      "confidence": 0.62,
+      "reason": "Utah's 1.36 moneyline implies about 72% to win, yet Vancouver +1.5 is priced near even money at 1.93. That looks stale or off, since the usual price is around 1.65. I discounted the confidence in case the price is a data glitch.",
+      "placed_at": "2026-12-21T11:03:43Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-21",
+      "player": "sonnet-high",
+      "model": "sonnet",
+      "effort": "high",
+      "sport": "americanfootball_nfl",
+      "matchup": "New England Patriots @ Kansas City Chiefs",
+      "game_id": "b2759105c27a25289ea1938f290c50fd",
+      "commence_time": "2026-12-22T01:15:00Z",
+      "option_id": "G11-SPREAD-AWAY",
+      "pick": "New England Patriots +10.5",
+      "price_decimal": 1.92,
+      "price_american": "-109",
+      "stake": 1.0,
+      "confidence": 0.54,
+      "reason": "A 37.5 total means few possessions, which favors the underdog covering a double-digit spread. 10.5 points looks slightly large for a low-scoring game, and the edge is small.",
+      "placed_at": "2026-12-21T11:03:43Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-21",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "St Louis Blues @ Florida Panthers",
+      "game_id": "5de6d12180d75fba9029f84a5651b836",
+      "commence_time": "2026-12-22T00:10:00Z",
+      "option_id": "G16-ML-HOME",
+      "pick": "Florida Panthers ML",
+      "price_decimal": 1.49,
+      "price_american": "-204",
+      "stake": 1.0,
+      "confidence": 0.66,
+      "reason": "Shortest-priced favourite in my 1.40-1.80 range (skipped NBA favourites: my leak league). Verified via NHL API/ESPN: Florida (21-10-5, +17 GD, 10-4-0 home) is rested since 12/19, near full health, with Markstrom (.906) expected; St. Louis (19-14-4, 7-8-2 road) plays at Tampa tomorrow and has Buchnev",
+      "placed_at": "2026-12-21T11:03:43Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

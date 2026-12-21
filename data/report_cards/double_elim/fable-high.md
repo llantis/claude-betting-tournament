@@ -1,10 +1,10 @@
 # Report card: fable-high (double_elim)
 
-Settled bets: **22** (13 won, 9 lost, 0 pushed). Staked $73.64, P/L **$+21.68**, ROI **29%**.
+Settled bets: **23** (13 won, 10 lost, 0 pushed). Staked $88.48, P/L **$+6.84**, ROI **8%**.
 
 ## Calibration
 - You said your bets would win **52%** of the time on average.
-- They actually won **59%**.
+- They actually won **57%**.
 - The prices you took implied **54%** (what the market expected).
 
 ### By stated confidence
@@ -12,7 +12,7 @@ Settled bets: **22** (13 won, 9 lost, 0 pushed). Staked $73.64, P/L **$+21.68**,
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
 | under 50% | 1 | 1-0-0 | 100% | 49% | $+3.56 | 89% |
-| 50-54% | 19 | 11-8-0 | 58% | 52% | $+18.28 | 27% |
+| 50-54% | 20 | 11-9-0 | 55% | 52% | $+3.44 | 4% |
 | 55-59% | 2 | 1-1-0 | 50% | 57% | $-0.16 | -8% |
 
 ### By league
@@ -21,38 +21,36 @@ Settled bets: **22** (13 won, 9 lost, 0 pushed). Staked $73.64, P/L **$+21.68**,
 |---|---|---|---|---|---|---|
 | NBA | 10 | 7-3-0 | 70% | 52% | $+11.59 | 47% |
 | NHL | 6 | 2-4-0 | 33% | 54% | $-12.03 | -66% |
+| NFL | 4 | 3-1-0 | 75% | 51% | $+0.09 | 0% |
 | NCAAF | 3 | 1-2-0 | 33% | 52% | $+7.19 | 53% |
-| NFL | 3 | 3-0-0 | 100% | 50% | $+14.93 | 87% |
 
 ### By bet type
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
 | Moneyline | 9 | 6-3-0 | 67% | 52% | $+10.39 | 24% |
-| Spread | 7 | 5-2-0 | 71% | 52% | $+14.99 | 70% |
+| Spread | 8 | 5-3-0 | 62% | 52% | $+0.15 | 0% |
 | Total | 6 | 2-4-0 | 33% | 54% | $-3.70 | -44% |
 
 ### Favorites vs underdogs
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Favorite (under 2.00) | 22 | 13-9-0 | 59% | 52% | $+21.68 | 29% |
+| Favorite (under 2.00) | 23 | 13-10-0 | 57% | 52% | $+6.84 | 8% |
 
 ## What stands out
 
-- You have been **underconfident by 7 percentage points**: your bets won more often than you said.
 - **NHL** has been a leak: 2-4-0, ROI -66%.
 - **NBA** has worked for you: 7-3-0, ROI 47%.
 - **Total** has been a leak: 2-4-0, ROI -44%.
-- **Spread** has worked for you: 5-2-0, ROI 70%.
 - **Moneyline** has worked for you: 6-3-0, ROI 24%.
-- **Favorite (under 2.00)** has worked for you: 13-9-0, ROI 29%.
 - Small samples are noisy: treat a segment with fewer than about 20 bets as a hint, not proof.
 
 ## Your last 10 settled bets (newest first)
 
 | Date | Pick | Price | Stake | Confidence | Result | P/L | Your reason at the time |
 |---|---|---|---|---|---|---|---|
+| 2026-12-20 | Cincinnati Bengals -3 (NFL) | 1.86 | $14.84 | 52% | loss | $-14.84 | Lowest P(loss) on the slate: Bengals -3 at 1.86 vs Panthers +3 at 1.97 is 51.4% no-vig, push about 9% (NFL spread 3), P(loss) about 44%. DraftKings is off-market in my favour: 20 of 24 other books hang -3.5 near even money, and Kalshi (by 3+ 56.5c, by 4+ 46.5c) gives win 46.5 / push 10 / loss 43.5,  |
 | 2026-12-19 | Buffalo Bills -3 (NFL) | 1.87 | $10.34 | 52% | win | $+9.00 | Lowest P(loss) on the slate: Bills -3 at 1.87 vs Bears +3 at 1.96 is 51.2% no-vig, push about 9% (NFL spread 3), P(loss) about 44%. DraftKings is off-market in my favour: 12 of 22 other books hang -3.5 (Kalshi/Polymarket/Novig 49-50% at -3.5), BetOnline/BetUS charge 1.80 and LowVig 1.83 for -3, and  |
 | 2026-12-18 | UConn Huskies ML (NCAAF) | 1.80 | $11.49 | 51% | win | $+9.19 | Tied-lowest P(loss) on a slate with no push lines: UConn ML 1.80 vs FAU 2.05 is 53.2% no-vig, push 0%, P(loss) about 46.8%; six other books/markets (bet365, BetMGM, Fanatics, FanDuel, Novig, Polymarket) run 52.2-53.1%, so no veto, and rule 5 takes the football moneyline over the equal-priced Hurrica |
 | 2026-12-17 | Pittsburgh Penguins ML (NHL) | 1.82 | $11.50 | 52% | loss | $-11.50 | Lowest P(loss) on the slate: Penguins ML 1.82 vs Kings 2.02 is 52.6% no-vig, push 0%, P(loss) about 47.4%; seven other books average 52.5%, Kalshi 52-53c and Polymarket 53-54c, so no veto, and no football/NBA spread is within 1 point (Nuggets -4.5 is 48.4%). Not +EV against the 54.9% break-even; con |
@@ -62,4 +60,3 @@ Settled bets: **22** (13 won, 9 lost, 0 pushed). Staked $73.64, P/L **$+21.68**,
 | 2026-12-13 | Cleveland Browns -3 (NFL) | 1.84 | $2.82 | 50% | win | $+2.37 | Lowest P(loss) on the slate: Browns -3 at 1.84 vs Falcons +3 at 1.99 is 52.0% no-vig, push about 9% (NFL spread 3, total 36.5), P(loss) about 44%; live Kalshi (by 3+ 55.5c, by 4+ 47.5c) gives win 47.5 / push 8 / loss 44.5 and Polymarket US matches, so no veto. Not +EV against the 54.3% break-even; P |
 | 2026-12-12 | Montréal Canadiens ML (NHL) | 1.80 | $2.01 | 51% | win | $+1.61 | Lowest P(loss) on a slate with no push lines: Canadiens ML no-vig 53.2% (1.80 vs 2.05), push 0%, P(loss) about 46.8%; Kalshi 53-54c and Polymarket 53c agree, so no veto. Not +EV against the 55.6% break-even; next best options (Blazers ML 51.8%, Navy -2.5 51.7%) are 1.4+ points worse, outside the rul |
 | 2026-12-11 | Boston Celtics +2.5 (NBA) | 1.87 | $1.40 | 50% | win | $+1.22 | Celtics +2.5 at 1.87: no-vig 51.05% (vs Spurs -2.5 at 1.95), push 0%, P(loss) about 49%; Kalshi 51-52c and Polymarket 52.5c agree, so no veto. It is within 1 point of Red Wings ML (P(loss) 48.3%), so rule 5 takes the NBA spread; not +EV against the 53.5% break-even, and Wembanyama's questionable kne |
-| 2026-12-10 | Miami Heat ML (NBA) | 1.80 | $1.00 | 52% | win | $+0.80 | Lowest P(loss) on a slate with no push lines: Heat ML no-vig 53.4% (1.80 vs 2.06), push 0%, P(loss) about 46.6%; Kalshi 53-54c and Polymarket 53-54c agree, other books 51.3-53.3%, so no veto. Not +EV against the 55.6% break-even; Mobley out and Giannis day-to-day are priced in. |

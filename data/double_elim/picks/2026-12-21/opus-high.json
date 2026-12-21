@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-21",
+      "player": "opus-high",
+      "model": "opus",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "St Louis Blues @ Florida Panthers",
+      "game_id": "5de6d12180d75fba9029f84a5651b836",
+      "commence_time": "2026-12-22T00:10:00Z",
+      "option_id": "G16-TOTAL-UNDER",
+      "pick": "Under 6.5",
+      "price_decimal": 1.83,
+      "price_american": "-120",
+      "stake": 8.63,
+      "confidence": 0.52,
+      "reason": "I can't show an edge, so I'm taking the slate's most likely winner: Under 6.5 in Blues @ Panthers at 1.83 against 2.00 is about 52.2% with the margin removed, within 0.5 points of Caps @ Leafs Under 6.5 (52.6%). Rule 7 tiebreak: SportBusy has Caps-Leafs Under at -106/+106 (~51.5%, moved from -110 to",
+      "placed_at": "2026-12-21T11:03:44Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G14-TOTAL-UNDER",
+      "one bet per day"
+    ],
+    [
+      "G11-TOTAL-UNDER",
+      "one bet per day"
+    ]
+  ]
+}

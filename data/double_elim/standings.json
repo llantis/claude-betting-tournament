@@ -1,11 +1,11 @@
 {
   "opus-high": {
-    "bankroll": 12.32,
-    "riding": 6.16,
+    "bankroll": 17.25,
+    "riding": 8.63,
     "last": "win",
-    "next_stake": 6.16,
-    "peak": 12.32,
-    "settled_bets": 10,
+    "next_stake": 8.63,
+    "peak": 17.25,
+    "settled_bets": 11,
     "out": false,
     "out_date": null
   },
@@ -60,22 +60,22 @@
     "out_date": "2026-12-11"
   },
   "fable-high": {
-    "bankroll": 29.68,
+    "bankroll": 14.84,
     "riding": 14.84,
-    "last": "win",
+    "last": "loss",
     "next_stake": 14.84,
     "peak": 29.68,
-    "settled_bets": 10,
+    "settled_bets": 11,
     "out": false,
     "out_date": null
   },
   "fable-low": {
-    "bankroll": 2.88,
-    "riding": 1.44,
+    "bankroll": 4.19,
+    "riding": 2.1,
     "last": "win",
-    "next_stake": 1.44,
-    "peak": 3.92,
-    "settled_bets": 10,
+    "next_stake": 2.1,
+    "peak": 4.19,
+    "settled_bets": 11,
     "out": false,
     "out_date": null
   }
