@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-22",
+      "player": "opus-high",
+      "model": "opus",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "St Louis Blues @ Tampa Bay Lightning",
+      "game_id": "a535413087830f38978dedf89f43dde3",
+      "commence_time": "2026-12-23T00:12:00Z",
+      "option_id": "G12-TOTAL-UNDER",
+      "pick": "Under 6.5",
+      "price_decimal": 1.77,
+      "price_american": "-130",
+      "stake": 1.0,
+      "confidence": 0.54,
+      "reason": "One $1 bet under rules 1, 7, 8 and 9 (bankroll $5.37 is about 65% below its $15.35 peak; 15% of bankroll is under the $1 minimum). Under 6.5 in Blues at Lightning (1.77) is tied for the smallest bookmaker cut on the slate (about 4.12%), and totals have been my best bet type. Confidence is the market",
+      "placed_at": "2026-12-22T11:01:05Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

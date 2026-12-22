@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-22",
+      "player": "opus-max",
+      "model": "opus",
+      "effort": "max",
+      "sport": "americanfootball_ncaaf",
+      "matchup": "Toledo Rockets @ Georgia Southern Eagles",
+      "game_id": "ebb4c46adec63fa370e60207b51e0400",
+      "commence_time": "2026-12-22T22:00:00Z",
+      "option_id": "G05-TOTAL-UNDER",
+      "pick": "Under 52.5",
+      "price_decimal": 1.91,
+      "price_american": "-110",
+      "stake": 1.0,
+      "confidence": 0.56,
+      "reason": "Toledo's starting QB is in the portal (backups have ~2-7 pass attempts) and its OC has left, against Georgia Southern's top-10 EPA defense (17 PPG allowed). Toledo's own defense is elite (4.56 YPP allowed) and Georgia Southern plays slowly, so season-average models project the mid-to-high 40s agains",
+      "placed_at": "2026-12-22T11:01:04Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-22",
+      "player": "opus-max",
+      "model": "opus",
+      "effort": "max",
+      "sport": "americanfootball_ncaaf",
+      "matchup": "Arizona State Sun Devils @ Washington Huskies",
+      "game_id": "d677fdea16b36a6b8db435d9decff508",
+      "commence_time": "2026-12-23T01:30:00Z",
+      "option_id": "G06-TOTAL-UNDER",
+      "pick": "Under 49.5",
+      "price_decimal": 1.89,
+      "price_american": "-112",
+      "stake": 1.0,
+      "confidence": 0.55,
+      "reason": "Arizona State has lost its top receivers (Harris to the NFL, Miller opting out; best remaining WR has 243 yards) with a freshman QB and no OC, Washington's offense ranks 77th in scoring, and Shreveport has a 70-88% chance of showers or thunderstorms Tuesday night.",
+      "placed_at": "2026-12-22T11:01:04Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-22",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Los Angeles Kings @ Minnesota Wild",
+      "game_id": "9fb25b074fb99a8d35adca47db348e82",
+      "commence_time": "2026-12-23T01:08:00Z",
+      "option_id": "G13-ML-HOME",
+      "pick": "Minnesota Wild ML",
+      "price_decimal": 1.52,
+      "price_american": "-192",
+      "stake": 1.0,
+      "confidence": 0.64,
+      "reason": "Favourite in my 1.40-1.80 range with verified facts (NHL API/ESPN): Wild 24-7-7 (+34 GD, 10-2-4 home) are healthy and rested since 12/19 with Wallstedt (.907) likely, hosting the 14-17-3 Kings on a fifth straight road game with Kuemper on IR. Skipped both 1.41 favourites: Tampa (Vasilevskiy day-to-d",
+      "placed_at": "2026-12-22T11:01:05Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

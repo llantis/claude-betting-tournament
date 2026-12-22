@@ -1,10 +1,10 @@
 # Report card: fable-high (bankroll)
 
-Settled bets: **60** (32 won, 28 lost, 0 pushed). Staked $69.21, P/L **$-10.25**, ROI **-15%**.
+Settled bets: **61** (32 won, 29 lost, 0 pushed). Staked $70.21, P/L **$-11.25**, ROI **-16%**.
 
 ## Calibration
 - You said your bets would win **59%** of the time on average.
-- They actually won **53%**.
+- They actually won **52%**.
 - The prices you took implied **59%** (what the market expected).
 
 ### By stated confidence
@@ -14,13 +14,13 @@ Settled bets: **60** (32 won, 28 lost, 0 pushed). Staked $69.21, P/L **$-10.25**
 | under 50% | 4 | 0-4-0 | 0% | 42% | $-4.15 | -100% |
 | 50-54% | 10 | 6-4-0 | 60% | 54% | $+0.23 | 2% |
 | 55-59% | 19 | 7-12-0 | 37% | 56% | $-8.26 | -32% |
-| 60% or more | 27 | 19-8-0 | 70% | 66% | $+1.93 | 7% |
+| 60% or more | 28 | 19-9-0 | 68% | 66% | $+0.93 | 3% |
 
 ### By league
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| NHL | 28 | 18-10-0 | 64% | 62% | $-0.59 | -2% |
+| NHL | 29 | 18-11-0 | 62% | 62% | $-1.59 | -5% |
 | NBA | 14 | 7-7-0 | 50% | 59% | $-3.85 | -23% |
 | NCAAF | 11 | 6-5-0 | 55% | 57% | $+0.33 | 2% |
 | NFL | 3 | 0-3-0 | 0% | 55% | $-3.55 | -100% |
@@ -31,7 +31,7 @@ Settled bets: **60** (32 won, 28 lost, 0 pushed). Staked $69.21, P/L **$-10.25**
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Moneyline | 40 | 22-18-0 | 55% | 61% | $-5.91 | -14% |
+| Moneyline | 41 | 22-19-0 | 54% | 62% | $-6.91 | -16% |
 | Spread | 14 | 7-7-0 | 50% | 55% | $-2.60 | -14% |
 | Total | 6 | 3-3-0 | 50% | 55% | $-1.74 | -23% |
 
@@ -39,12 +39,12 @@ Settled bets: **60** (32 won, 28 lost, 0 pushed). Staked $69.21, P/L **$-10.25**
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Favorite (under 2.00) | 56 | 32-24-0 | 57% | 61% | $-6.10 | -9% |
+| Favorite (under 2.00) | 57 | 32-25-0 | 56% | 61% | $-7.10 | -11% |
 | Underdog (2.00+) | 4 | 0-4-0 | 0% | 42% | $-4.15 | -100% |
 
 ## What stands out
 
-- You have been **overconfident by 6 percentage points**: your confidence has run ahead of your results, so demand a clearer reason before you claim an edge.
+- You have been **overconfident by 7 percentage points**: your confidence has run ahead of your results, so demand a clearer reason before you claim an edge.
 - Your bets have won **less often than the prices implied**, so far your picks have done worse than simply trusting the market.
 - **NBA** has been a leak: 7-7-0, ROI -23%.
 - **Total** has been a leak: 3-3-0, ROI -23%.
@@ -55,6 +55,7 @@ Settled bets: **60** (32 won, 28 lost, 0 pushed). Staked $69.21, P/L **$-10.25**
 
 | Date | Pick | Price | Stake | Confidence | Result | P/L | Your reason at the time |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21 | Florida Panthers ML (NHL) | 1.49 | $1.00 | 66% | loss | $-1.00 | Shortest-priced favourite in my 1.40-1.80 range (skipped NBA favourites: my leak league). Verified via NHL API/ESPN: Florida (21-10-5, +17 GD, 10-4-0 home) is rested since 12/19, near full health, with Markstrom (.906) expected; St. Louis (19-14-4, 7-8-2 road) plays at Tampa tomorrow and has Buchnev |
 | 2026-12-20 | Buffalo Sabres ML (NHL) | 1.62 | $1.00 | 60% | win | $+0.62 | Favourite in my 1.40-1.80 range with a verified rest/goalie gap (NHL API/ESPN): the Kings are on a road back-to-back after a 6-5 shootout loss at Columbus last night (third game in four nights), Kuemper went on IR 12/18 and Forsberg played all 65 minutes, so it is a tired Forsberg or backup George;  |
 | 2026-12-19 | Florida Panthers ML (NHL) | 1.42 | $1.00 | 68% | win | $+0.42 | Shortest-priced favourite in my 1.40-1.80 range outside my leak leagues (skipped Bournemouth 1.41: three-way EPL market; Mavericks 1.43: NBA). Verified via NHL API/ESPN: Florida (20-10-5, +14 GD, 9-4-0 home) is rested since 12/15 with Markstrom (.903) probable, hosting 14-18-4 Calgary (-38 GD, 7-10- |
 | 2026-12-18 | Vegas Golden Knights ML (NHL) | 1.54 | $1.00 | 63% | loss | $-1.00 | Shortest-priced favourite in my 1.40-1.80 range without a red flag (skipped Wild 1.52: Kaprizov on IR and back-to-back goalie doubt; Penguins 1.54: on a back-to-back, outshot 46-14 last night; Suns 1.42: NBA road favourite, my leak). Verified via NHL API/ESPN: Vegas 19-8-8 (+15 GD, 10-4-4 home) is n |
@@ -64,4 +65,3 @@ Settled bets: **60** (32 won, 28 lost, 0 pushed). Staked $69.21, P/L **$-10.25**
 | 2026-12-14 | Ottawa Senators ML (NHL) | 1.57 | $1.00 | 63% | loss | $-1.00 | Favourite in my 1.40-1.80 range with verified facts (NHL API): Ottawa (22-9-4, +20 GD, 12-3-3 home) hosts 14-13-5 Buffalo (-7 GD); Ullmark (17-3-1, .932) played 12/12 with Ottawa off until 12/18 so is the likely starter, against Buffalo goalies at .876-.897 with a back-to-back tomorrow. Skipped the  |
 | 2026-12-13 | New York Rangers ML (NHL) | 1.70 | $1.00 | 57% | win | $+0.70 | Favourite in my 1.40-1.80 range with a verified rest gap (NHL API): Columbus lost 5-2 at home to Montreal yesterday with Talbot playing nearly the full game, so it is on a road back-to-back with Greaves (.893) the likely starter, while the Rangers (11-5-1 at home) have been off since 12/11. Rangers  |
 | 2026-12-12 | Florida Panthers ML (NHL) | 1.52 | $1.00 | 65% | win | $+0.52 | Favourite in my 1.40-1.80 range with a verified rest gap (NHL API): Detroit (10-17-4, -22 GD, 2-7-1 L10, six straight losses) lost in OT at home to the Rangers last night with Tarasov playing the full game, so it is on a back-to-back with Gibson (.861) the likely starter; Florida (19-10-3, +15 GD) h |
-| 2026-12-11 | Philadelphia Flyers ML (NHL) | 1.52 | $1.00 | 64% | win | $+0.52 | Shortest-priced favourite in my 1.40-1.80 range with a verified rest gap (NHL API): Calgary played at the Islanders last night and is on a road back-to-back with Wolf having played the full game, while the Flyers have been off since 12/8. Flyers are weak themselves (10-17-6, L5, Vladar on IR), so mi |

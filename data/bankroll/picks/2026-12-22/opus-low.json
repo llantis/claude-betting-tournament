@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-22",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Detroit Pistons @ Oklahoma City Thunder",
+      "game_id": "e7cb4b3b5396a6dc9d3a7a3507fde0c9",
+      "commence_time": "2026-12-23T01:10:00Z",
+      "option_id": "G02-TOTAL-UNDER",
+      "pick": "Under 218.5",
+      "price_decimal": 1.92,
+      "price_american": "-109",
+      "stake": 1.0,
+      "confidence": 0.52,
+      "reason": "Totals near even money are my only profitable bet type, and this one is near fair (1.90/1.92). I have no concrete edge, so confidence equals the implied 52% and I stake the required minimum after a losing day.",
+      "placed_at": "2026-12-22T11:01:05Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

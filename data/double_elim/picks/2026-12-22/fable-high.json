@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-22",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "San Jose Sharks @ Seattle Kraken",
+      "game_id": "98ab16981c6f18cf5ff529680ce03413",
+      "commence_time": "2026-12-23T02:40:00Z",
+      "option_id": "G17-ML-AWAY",
+      "pick": "San Jose Sharks ML",
+      "price_decimal": 1.82,
+      "price_american": "-122",
+      "stake": 14.03,
+      "confidence": 0.53,
+      "reason": "Sharks ML 1.82 vs Kraken 2.02 is 52.6% no-vig, push 0%, P(loss) about 47.4%, within 1 point of the slate-low Blues +1.5 (46.8%), so rule 5 takes the moneyline over the NHL puck line. No veto: Pinnacle 53.9%, Kalshi/Polymarket 54.4% and the 20-book average of about 53.7% sit above DraftKings' number,",
+      "placed_at": "2026-12-22T11:01:05Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G12-SPREAD-AWAY",
+      "one bet per day"
+    ],
+    [
+      "G16-ML-AWAY",
+      "one bet per day"
+    ]
+  ]
+}

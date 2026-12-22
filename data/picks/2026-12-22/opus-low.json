@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-22",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "Boston Bruins @ New York Islanders",
+      "game_id": "61b08628b7c2ab5ac507beb7b2991ff8",
+      "commence_time": "2026-12-23T00:08:00Z",
+      "option_id": "G08-ML-HOME",
+      "pick": "New York Islanders ML",
+      "price_decimal": 1.91,
+      "price_american": "-110",
+      "stake": 1.0,
+      "confidence": 0.53,
+      "reason": "Pick'em price at 1.91 each side; slight lean to the Islanders at home with strong goaltending against a Bruins team that has been inconsistent on the road.",
+      "placed_at": "2026-12-22T11:01:04Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-22",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "Toronto Maple Leafs @ Detroit Red Wings",
+      "game_id": "0c2638b54e1604842923cc6c8940997a",
+      "commence_time": "2026-12-23T00:09:00Z",
+      "option_id": "G09-TOTAL-UNDER",
+      "pick": "Under 5.5",
+      "price_decimal": 2.05,
+      "price_american": "+105",
+      "stake": 1.0,
+      "confidence": 0.5,
+      "reason": "Plus-money under at 2.05 needs only 48.8%; these totals land close to a coin flip, so the price gives a small edge.",
+      "placed_at": "2026-12-22T11:01:04Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}
