@@ -1,10 +1,10 @@
 # Report card: fable-high (double_elim)
 
-Settled bets: **24** (14 won, 10 lost, 0 pushed). Staked $103.32, P/L **$+20.05**, ROI **19%**.
+Settled bets: **25** (15 won, 10 lost, 0 pushed). Staked $117.35, P/L **$+31.55**, ROI **27%**.
 
 ## Calibration
 - You said your bets would win **52%** of the time on average.
-- They actually won **58%**.
+- They actually won **60%**.
 - The prices you took implied **54%** (what the market expected).
 
 ### By stated confidence
@@ -12,7 +12,7 @@ Settled bets: **24** (14 won, 10 lost, 0 pushed). Staked $103.32, P/L **$+20.05*
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
 | under 50% | 2 | 2-0-0 | 100% | 49% | $+16.77 | 89% |
-| 50-54% | 20 | 11-9-0 | 55% | 52% | $+3.44 | 4% |
+| 50-54% | 21 | 12-9-0 | 57% | 52% | $+14.94 | 15% |
 | 55-59% | 2 | 1-1-0 | 50% | 57% | $-0.16 | -8% |
 
 ### By league
@@ -20,7 +20,7 @@ Settled bets: **24** (14 won, 10 lost, 0 pushed). Staked $103.32, P/L **$+20.05*
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
 | NBA | 10 | 7-3-0 | 70% | 52% | $+11.59 | 47% |
-| NHL | 6 | 2-4-0 | 33% | 54% | $-12.03 | -66% |
+| NHL | 7 | 3-4-0 | 43% | 54% | $-0.53 | -2% |
 | NCAAF | 4 | 2-2-0 | 50% | 52% | $+20.40 | 72% |
 | NFL | 4 | 3-1-0 | 75% | 51% | $+0.09 | 0% |
 
@@ -28,32 +28,32 @@ Settled bets: **24** (14 won, 10 lost, 0 pushed). Staked $103.32, P/L **$+20.05*
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
+| Moneyline | 10 | 7-3-0 | 70% | 52% | $+21.89 | 38% |
 | Spread | 9 | 6-3-0 | 67% | 52% | $+13.36 | 26% |
-| Moneyline | 9 | 6-3-0 | 67% | 52% | $+10.39 | 24% |
 | Total | 6 | 2-4-0 | 33% | 54% | $-3.70 | -44% |
 
 ### Favorites vs underdogs
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Favorite (under 2.00) | 24 | 14-10-0 | 58% | 52% | $+20.05 | 19% |
+| Favorite (under 2.00) | 25 | 15-10-0 | 60% | 52% | $+31.55 | 27% |
 
 ## What stands out
 
-- You have been **underconfident by 6 percentage points**: your bets won more often than you said.
-- **NHL** has been a leak: 2-4-0, ROI -66%.
+- You have been **underconfident by 8 percentage points**: your bets won more often than you said.
 - **NCAAF** has worked for you: 2-2-0, ROI 72%.
 - **NBA** has worked for you: 7-3-0, ROI 47%.
 - **Total** has been a leak: 2-4-0, ROI -44%.
 - **Spread** has worked for you: 6-3-0, ROI 26%.
-- **Moneyline** has worked for you: 6-3-0, ROI 24%.
-- **Favorite (under 2.00)** has worked for you: 14-10-0, ROI 19%.
+- **Moneyline** has worked for you: 7-3-0, ROI 38%.
+- **Favorite (under 2.00)** has worked for you: 15-10-0, ROI 27%.
 - Small samples are noisy: treat a segment with fewer than about 20 bets as a hint, not proof.
 
 ## Your last 10 settled bets (newest first)
 
 | Date | Pick | Price | Stake | Confidence | Result | P/L | Your reason at the time |
 |---|---|---|---|---|---|---|---|
+| 2026-12-22 | San Jose Sharks ML (NHL) | 1.82 | $14.03 | 53% | win | $+11.50 | Sharks ML 1.82 vs Kraken 2.02 is 52.6% no-vig, push 0%, P(loss) about 47.4%, within 1 point of the slate-low Blues +1.5 (46.8%), so rule 5 takes the moneyline over the NHL puck line. No veto: Pinnacle 53.9%, Kalshi/Polymarket 54.4% and the 20-book average of about 53.7% sit above DraftKings' number, |
 | 2026-12-21 | Appalachian State Mountaineers -7 (NCAAF) | 1.89 | $14.84 | 49% | win | $+13.21 | Lowest P(loss) on the slate: App State -7 at 1.89 vs Middle Tennessee +7 at 1.93 is 50.5% no-vig, push about 5% (football spread 7), P(loss) about 47.0%, 1.5+ points better than any NBA spread and half-point totals are excluded. Eleven other books at -7 average 49.9% and Kalshi/Polymarket -7.5 sit a |
 | 2026-12-20 | Cincinnati Bengals -3 (NFL) | 1.86 | $14.84 | 52% | loss | $-14.84 | Lowest P(loss) on the slate: Bengals -3 at 1.86 vs Panthers +3 at 1.97 is 51.4% no-vig, push about 9% (NFL spread 3), P(loss) about 44%. DraftKings is off-market in my favour: 20 of 24 other books hang -3.5 near even money, and Kalshi (by 3+ 56.5c, by 4+ 46.5c) gives win 46.5 / push 10 / loss 43.5,  |
 | 2026-12-19 | Buffalo Bills -3 (NFL) | 1.87 | $10.34 | 52% | win | $+9.00 | Lowest P(loss) on the slate: Bills -3 at 1.87 vs Bears +3 at 1.96 is 51.2% no-vig, push about 9% (NFL spread 3), P(loss) about 44%. DraftKings is off-market in my favour: 12 of 22 other books hang -3.5 (Kalshi/Polymarket/Novig 49-50% at -3.5), BetOnline/BetUS charge 1.80 and LowVig 1.83 for -3, and  |
@@ -63,4 +63,3 @@ Settled bets: **24** (14 won, 10 lost, 0 pushed). Staked $103.32, P/L **$+20.05*
 | 2026-12-15 | Denver Nuggets ML (NBA) | 1.83 | $5.78 | 51% | win | $+4.80 | Nuggets ML at 1.83 vs Blazers 2.02: no-vig 52.5%, push 0%, P(loss) about 47.5%, within 1 point of Stars ML and Blue Jackets +1.5 (47.4%), so rule 5 takes the non-NHL moneyline. Kalshi 54-55c and Polymarket 54-55c sit above DraftKings' number, so no veto; not +EV against the 54.6% break-even, and Por |
 | 2026-12-14 | Jacksonville Jaguars -6 (NFL) | 1.89 | $4.00 | 49% | win | $+3.56 | Jaguars -6 at 1.89 vs Steelers +6 at 1.93: no-vig 50.5%, push about 4% (Kalshi by 6+ 52.5c, by 7+ 48.5c; Polymarket 53.5c/48.5c), P(loss) about 47.5%. Within 1 point of Tottenham ML (P(loss) about 47%), so rule 5 takes the football spread; three of seven books hang -6.5, so no veto. Not +EV against  |
 | 2026-12-13 | Cleveland Browns -3 (NFL) | 1.84 | $2.82 | 50% | win | $+2.37 | Lowest P(loss) on the slate: Browns -3 at 1.84 vs Falcons +3 at 1.99 is 52.0% no-vig, push about 9% (NFL spread 3, total 36.5), P(loss) about 44%; live Kalshi (by 3+ 55.5c, by 4+ 47.5c) gives win 47.5 / push 8 / loss 44.5 and Polymarket US matches, so no veto. Not +EV against the 54.3% break-even; P |
-| 2026-12-12 | Montréal Canadiens ML (NHL) | 1.80 | $2.01 | 51% | win | $+1.61 | Lowest P(loss) on a slate with no push lines: Canadiens ML no-vig 53.2% (1.80 vs 2.05), push 0%, P(loss) about 46.8%; Kalshi 53-54c and Polymarket 53c agree, so no veto. Not +EV against the 55.6% break-even; next best options (Blazers ML 51.8%, Navy -2.5 51.7%) are 1.4+ points worse, outside the rul |

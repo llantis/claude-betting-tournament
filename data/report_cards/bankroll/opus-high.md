@@ -1,10 +1,10 @@
 # Report card: opus-high (bankroll)
 
-Settled bets: **71** (40 won, 31 lost, 0 pushed). Staked $90.55, P/L **$-14.63**, ROI **-16%**.
+Settled bets: **72** (41 won, 31 lost, 0 pushed). Staked $91.55, P/L **$-13.86**, ROI **-15%**.
 
 ## Calibration
 - You said your bets would win **64%** of the time on average.
-- They actually won **56%**.
+- They actually won **57%**.
 - The prices you took implied **65%** (what the market expected).
 
 ### By stated confidence
@@ -12,7 +12,7 @@ Settled bets: **71** (40 won, 31 lost, 0 pushed). Staked $90.55, P/L **$-14.63**
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
 | under 50% | 9 | 1-8-0 | 11% | 36% | $-11.36 | -84% |
-| 50-54% | 18 | 8-10-0 | 44% | 52% | $-1.76 | -8% |
+| 50-54% | 19 | 9-10-0 | 47% | 52% | $-0.99 | -4% |
 | 55-59% | 2 | 2-0-0 | 100% | 55% | $+2.88 | 89% |
 | 60% or more | 42 | 29-13-0 | 69% | 75% | $-4.39 | -9% |
 
@@ -23,7 +23,7 @@ Settled bets: **71** (40 won, 31 lost, 0 pushed). Staked $90.55, P/L **$-14.63**
 | NBA | 39 | 28-11-0 | 72% | 71% | $+0.07 | 0% |
 | NCAAF | 11 | 7-4-0 | 64% | 70% | $+1.48 | 10% |
 | NFL | 7 | 1-6-0 | 14% | 51% | $-7.00 | -74% |
-| NHL | 5 | 2-3-0 | 40% | 55% | $-2.85 | -44% |
+| NHL | 6 | 3-3-0 | 50% | 54% | $-2.08 | -28% |
 | UCL | 4 | 0-4-0 | 0% | 38% | $-4.50 | -100% |
 | MLB | 3 | 2-1-0 | 67% | 53% | $+1.67 | 28% |
 | EPL | 2 | 0-2-0 | 0% | 31% | $-3.50 | -100% |
@@ -34,24 +34,24 @@ Settled bets: **71** (40 won, 31 lost, 0 pushed). Staked $90.55, P/L **$-14.63**
 |---|---|---|---|---|---|---|
 | Moneyline | 51 | 31-20-0 | 61% | 68% | $-12.50 | -20% |
 | Spread | 15 | 6-9-0 | 40% | 52% | $-4.26 | -21% |
-| Total | 5 | 3-2-0 | 60% | 52% | $+2.13 | 32% |
+| Total | 6 | 4-2-0 | 67% | 52% | $+2.90 | 37% |
 
 ### Favorites vs underdogs
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Favorite (under 2.00) | 58 | 36-22-0 | 62% | 69% | $-6.02 | -8% |
+| Favorite (under 2.00) | 59 | 37-22-0 | 63% | 69% | $-5.25 | -7% |
 | Underdog (2.00+) | 13 | 4-9-0 | 31% | 41% | $-8.61 | -46% |
 
 ## What stands out
 
-- You have been **overconfident by 8 percentage points**: your confidence has run ahead of your results, so demand a clearer reason before you claim an edge.
+- You have been **overconfident by 7 percentage points**: your confidence has run ahead of your results, so demand a clearer reason before you claim an edge.
 - Your bets have won **less often than the prices implied**, so far your picks have done worse than simply trusting the market.
 - **NFL** has been a leak: 1-6-0, ROI -74%.
-- **NHL** has been a leak: 2-3-0, ROI -44%.
+- **NHL** has been a leak: 3-3-0, ROI -28%.
 - **UCL** has been a leak: 0-4-0, ROI -100%.
 - **Spread** has been a leak: 6-9-0, ROI -21%.
-- **Total** has worked for you: 3-2-0, ROI 32%.
+- **Total** has worked for you: 4-2-0, ROI 37%.
 - **Underdog (2.00+)** has been a leak: 4-9-0, ROI -46%.
 - Small samples are noisy: treat a segment with fewer than about 20 bets as a hint, not proof.
 
@@ -59,6 +59,7 @@ Settled bets: **71** (40 won, 31 lost, 0 pushed). Staked $90.55, P/L **$-14.63**
 
 | Date | Pick | Price | Stake | Confidence | Result | P/L | Your reason at the time |
 |---|---|---|---|---|---|---|---|
+| 2026-12-22 | Under 6.5 (NHL) | 1.77 | $1.00 | 54% | win | $+0.77 | One $1 bet under rules 1, 7, 8 and 9 (bankroll $5.37 is about 65% below its $15.35 peak; 15% of bankroll is under the $1 minimum). Under 6.5 in Blues at Lightning (1.77) is tied for the smallest bookmaker cut on the slate (about 4.12%), and totals have been my best bet type. Confidence is the market |
 | 2026-12-21 | Minnesota Timberwolves ML (NBA) | 1.30 | $1.00 | 74% | loss | $-1.00 | One $1 bet under rules 1, 7, 8 and 9 (bankroll $6.37 is about 59% below its $15.35 peak; 15% of bankroll is under the $1 minimum). Minnesota at home against Phoenix (1.30) has the smallest bookmaker cut (about 3.88%) of any non-NFL bet priced 1.15-1.60, and NBA is my best league. Confidence is the m |
 | 2026-12-20 | San Antonio Spurs ML (NBA) | 1.24 | $1.00 | 77% | win | $+0.24 | One $1 bet under rules 1, 7 and 8 (bankroll $6.13 is about 60% below its $15.35 peak; 15% of bankroll is under the $1 minimum). The Spurs at New Orleans (1.24) have the smallest bookmaker cut (about 3.90%) of any non-NFL bet priced 1.15-1.60, and NBA is my best league. Confidence is the market's cha |
 | 2026-12-19 | Dallas Mavericks ML (NBA) | 1.43 | $1.00 | 67% | win | $+0.43 | One-bet $1 day under rules 1, 7 and 8 (bankroll $5.70 is about 63% below its $15.35 peak). Dallas at home against Chicago (1.43) has the smallest bookmaker cut on the slate (about 3.94%) among favourites priced 1.15-1.60, and NBA is my best league. Confidence is the market's chance with the cut remo |
@@ -68,4 +69,3 @@ Settled bets: **71** (40 won, 31 lost, 0 pushed). Staked $90.55, P/L **$-14.63**
 | 2026-12-15 | San Antonio Spurs ML (NBA) | 1.52 | $1.00 | 63% | win | $+0.52 | Default $1 day under rules 1, 7 and 8 (bankroll $8.18 is about 47% below its $15.35 peak): San Antonio at Cleveland (1.52) has the smallest bookmaker cut (about 3.96%) of any favourite priced 1.15-1.60 on the slate, and NBA is my best league. Confidence is the market's chance with the cut removed (a |
 | 2026-12-14 | Boston Celtics ML (NBA) | 1.24 | $1.00 | 77% | win | $+0.24 | Default $1 day under rules 1, 7 and 8 (bankroll $7.94 is about 48% below its $15.35 peak): Boston at home against Washington (1.24, favoured by 10.5) has the smallest bookmaker cut on the slate (about 3.85%) among favourites priced 1.15-1.60, and NBA is my best league. Confidence is the market's cha |
 | 2026-12-13 | Oklahoma City Thunder ML (NBA) | 1.54 | $1.00 | 62% | win | $+0.54 | Default $1 day under rules 1, 7 and 8 (bankroll $7.40 is about 52% below its $15.35 peak): Oklahoma City at home against Toronto (1.54) has the smallest bookmaker cut (about 4.15%) of any NBA favourite priced 1.15-1.60, and NBA is my best league. Confidence is the market's chance with the cut remove |
-| 2026-12-12 | Memphis Grizzlies ML (NBA) | 1.26 | $1.00 | 76% | win | $+0.26 | Default $1 day under rules 1, 7 and 8 (bankroll $7.14 is about 53% below its $15.35 peak): Memphis at home against Milwaukee (1.26, favoured by 9.5) has the smallest bookmaker cut on the slate (about 4.0%) among favourites priced 1.15-1.60, and NBA is my best league. Confidence is the market's chanc |

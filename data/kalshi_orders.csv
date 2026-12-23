@@ -517,13 +517,29 @@ date,competition,player,option_id,pick,ticker,side,price,count,cost,order_id,sta
 2026-12-21,double_elim,fable-low,G12-TOTAL-UNDER,Under 51.5,KXNCAAFTOTAL-26DEC21APPMTU-52,no,0.52,4,2.08,01a29845-f010-7458-b1dd-142d57970386,executed,4,loss,-2.08,,2026-12-21T11:03:57Z
 2026-12-22,flat,opus-max,G05-TOTAL-UNDER,Under 52.5,KXNCAAFTOTAL-26DEC22TOLGASO-53,no,1.0,,,,,,,,no usable ask (1.0),2026-12-22T11:01:17Z
 2026-12-22,flat,opus-max,G06-TOTAL-UNDER,Under 49.5,KXNCAAFTOTAL-26DEC22ASUWASH-50,no,1.0,,,,,,,,no usable ask (1.0),2026-12-22T11:01:17Z
-2026-12-22,flat,opus-low,G08-ML-HOME,New York Islanders ML,KXNHLGAME-26DEC22BOSNYI-NYI,yes,0.5,2,1.0,01a29d69-ac30-7c48-a148-89fd260df085,executed,2,,,,2026-12-22T11:01:17Z
+2026-12-22,flat,opus-low,G08-ML-HOME,New York Islanders ML,KXNHLGAME-26DEC22BOSNYI-NYI,yes,0.5,2,1.0,01a29d69-ac30-7c48-a148-89fd260df085,executed,2,win,1.00,,2026-12-22T11:01:17Z
 2026-12-22,flat,opus-low,G09-TOTAL-UNDER,Under 5.5,KXNHLTOTAL-26DEC22TORDET-6,no,1.0,,,,,,,,no usable ask (1.0),2026-12-22T11:01:17Z
-2026-12-22,flat,sonnet-high,G12-SPREAD-AWAY,St Louis Blues +1.5,KXNHLSPREAD-26DEC22STLTB-TB2,no,0.56,1,0.56,01a29d69-b018-7989-99d3-c674e43ad69d,executed,1,,,,2026-12-22T11:01:17Z
-2026-12-22,flat,sonnet-high,G07-ML-AWAY,New Jersey Devils ML,KXNHLGAME-26DEC22NJNYR-NJ,yes,0.62,1,0.62,01a29d69-b7e8-781f-b1ff-bc447fa33240,executed,1,,,,2026-12-22T11:01:17Z
-2026-12-22,flat,sonnet-high,G03-SPREAD-HOME,Golden State Warriors -3.5,KXNBASPREAD-26DEC22DALGSW-GSW4,yes,0.49,2,0.98,01a29d69-bfb8-7713-b96a-18b9777f30bf,executed,2,,,,2026-12-22T11:01:17Z
-2026-12-22,flat,sonnet-high,G02-SPREAD-HOME,Oklahoma City Thunder -2.5,KXNBASPREAD-26DEC22DETOKC-OKC3,yes,0.51,1,0.51,01a29d69-c788-7b69-92a0-336e1c97a168,executed,1,,,,2026-12-22T11:01:17Z
+2026-12-22,flat,sonnet-high,G12-SPREAD-AWAY,St Louis Blues +1.5,KXNHLSPREAD-26DEC22STLTB-TB2,no,0.56,1,0.56,01a29d69-b018-7989-99d3-c674e43ad69d,executed,1,win,0.44,,2026-12-22T11:01:17Z
+2026-12-22,flat,sonnet-high,G07-ML-AWAY,New Jersey Devils ML,KXNHLGAME-26DEC22NJNYR-NJ,yes,0.62,1,0.62,01a29d69-b7e8-781f-b1ff-bc447fa33240,executed,1,loss,-0.62,,2026-12-22T11:01:17Z
+2026-12-22,flat,sonnet-high,G03-SPREAD-HOME,Golden State Warriors -3.5,KXNBASPREAD-26DEC22DALGSW-GSW4,yes,0.49,2,0.98,01a29d69-bfb8-7713-b96a-18b9777f30bf,executed,2,loss,-0.98,,2026-12-22T11:01:17Z
+2026-12-22,flat,sonnet-high,G02-SPREAD-HOME,Oklahoma City Thunder -2.5,KXNBASPREAD-26DEC22DETOKC-OKC3,yes,0.51,1,0.51,01a29d69-c788-7b69-92a0-336e1c97a168,executed,1,loss,-0.51,,2026-12-22T11:01:17Z
 2026-12-22,flat,sonnet-high,G06-TOTAL-UNDER,Under 49.5,KXNCAAFTOTAL-26DEC22ASUWASH-50,no,1.0,,,,,,,,no usable ask (1.0),2026-12-22T11:01:17Z
 2026-12-22,double_elim,fable-high,G17-ML-AWAY,San Jose Sharks ML,KXNHLGAME-26DEC22SJSEA-SJ,yes,1.0,,,,,,,,no usable ask (1.0),2026-12-22T11:01:17Z
 2026-12-22,double_elim,opus-high,G09-TOTAL-OVER,Over 5.5,KXNHLTOTAL-26DEC22TORDET-6,yes,1.0,,,,,,,,no usable ask (1.0),2026-12-22T11:01:17Z
 2026-12-22,double_elim,fable-low,G08-TOTAL-UNDER,Under 6.5,KXNHLTOTAL-26DEC22BOSNYI-7,no,1.0,,,,,,,,no usable ask (1.0),2026-12-22T11:01:17Z
+2026-12-23,flat,opus-max,G07-SPREAD-AWAY,Houston Rockets -6.5,KXNBASPREAD-26DEC23HOUPHI-HOU7,yes,0.5,2,1.0,01a2a28d-9b18-7baf-8898-bad7e2ac0fea,executed,2,,,,2026-12-23T10:58:38Z
+2026-12-23,flat,opus-max,G15-SPREAD-AWAY,Golden State Warriors -5.5,KXNBASPREAD-26DEC23GSWLAC-GSW6,yes,0.5,2,1.0,01a2a28d-9f00-7135-b4e0-ebf1750c0fc8,executed,2,,,,2026-12-23T10:58:38Z
+2026-12-23,flat,opus-max,G16-TOTAL-UNDER,Under 48.5,KXNCAAFTOTAL-26DEC23ULLJVST-49,no,0.49,2,0.98,01a2a28d-a6d0-7673-9d31-15552bf3f781,executed,2,,,,2026-12-23T10:58:38Z
+2026-12-23,flat,opus-max,G17-TOTAL-UNDER,Under 54.5,KXNCAAFTOTAL-26DEC23UTSAAFA-55,no,1.0,,,,,,,,no usable ask (1.0),2026-12-23T10:58:38Z
+2026-12-23,flat,opus-low,G11-ML-HOME,New Orleans Pelicans ML,KXNBAGAME-26DEC23OKCNOP-NOP,yes,0.51,1,0.51,01a2a28d-aea0-7e77-aad3-879fa37b0313,executed,1,,,,2026-12-23T10:58:38Z
+2026-12-23,flat,opus-low,G18-ML-AWAY,Stanford Cardinal ML,KXNCAAFGAME-26DEC23STANORST-STAN,yes,0.47,2,0.94,01a2a28d-b288-74c2-add9-930f8f5e8d11,executed,2,,,,2026-12-23T10:58:38Z
+2026-12-23,flat,sonnet-high,G11-ML-AWAY,Oklahoma City Thunder ML,KXNBAGAME-26DEC23OKCNOP-OKC,yes,0.51,1,0.51,01a2a28d-ba58-729b-9f7d-72683a441d92,executed,1,,,,2026-12-23T10:58:38Z
+2026-12-23,flat,sonnet-high,G17-TOTAL-UNDER,Under 54.5,KXNCAAFTOTAL-26DEC23UTSAAFA-55,no,1.0,,,,,,,,no usable ask (1.0),2026-12-23T10:58:38Z
+2026-12-23,flat,sonnet-high,G07-SPREAD-AWAY,Houston Rockets -6.5,KXNBASPREAD-26DEC23HOUPHI-HOU7,yes,0.5,2,1.0,01a2a28d-c228-7ffb-a1c2-987fa66462ef,executed,2,,,,2026-12-23T10:58:38Z
+2026-12-23,flat,sonnet-high,G15-SPREAD-AWAY,Golden State Warriors -5.5,KXNBASPREAD-26DEC23GSWLAC-GSW6,yes,0.5,2,1.0,01a2a28d-c610-7ab3-880f-9e2ed326b319,executed,2,,,,2026-12-23T10:58:38Z
+2026-12-23,flat,sonnet-high,G19-TOTAL-UNDER,Under 43.5,KXNCAAFTOTAL-26DEC23LIBUNM-44,no,1.0,,,,,,,,no usable ask (1.0),2026-12-23T10:58:38Z
+2026-12-23,flat,haiku-medium,G19-SPREAD-AWAY,Liberty Flames -3.5,KXNCAAFSPREAD-26DEC23LIBUNM-LIB4,yes,1.0,,,,,,,,no usable ask (1.0),2026-12-23T10:58:38Z
+2026-12-23,flat,haiku-medium,G10-SPREAD-AWAY,Minnesota Timberwolves -10.5,KXNBASPREAD-26DEC23MINMIL-MIN11,yes,0.51,1,0.51,01a2a28d-cde0-7537-be1b-309ab2633cea,executed,1,,,,2026-12-23T10:58:38Z
+2026-12-23,flat,haiku-medium,G16-SPREAD-HOME,Jacksonville State Gamecocks +3,,,,,,,,,,,no Kalshi spread at 3.0,2026-12-23T10:58:38Z
+2026-12-23,double_elim,fable-high,G16-SPREAD-AWAY,Louisiana Ragin Cajuns -3,,,,,,,,,,,no Kalshi spread at 3.0,2026-12-23T10:58:38Z
+2026-12-23,double_elim,opus-high,G01-ML-HOME,Atlanta Hawks ML,KXNBAGAME-26DEC23DETATL-ATL,yes,0.55,14,7.7,01a2a28d-d5b0-75bc-95ef-f164d538c36d,executed,14,,,,2026-12-23T10:58:38Z

@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-23",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "americanfootball_ncaaf",
+      "matchup": "Louisiana Ragin Cajuns @ Jacksonville State Gamecocks",
+      "game_id": "f035cad2bdb8b19bf0938d18f4915676",
+      "commence_time": "2026-12-23T19:00:00Z",
+      "option_id": "G16-SPREAD-AWAY",
+      "pick": "Louisiana Ragin Cajuns -3",
+      "price_decimal": 1.85,
+      "price_american": "-118",
+      "stake": 19.78,
+      "confidence": 0.51,
+      "reason": "Lowest P(loss) on the slate: Louisiana -3 at 1.85 vs Jacksonville State +3 at 1.98 is 51.7% no-vig, push about 7% (NCAAF spread 3), P(loss) about 44.9%. Kalshi (by 3+ 57.5c, by 4+ 49.5c) gives win 49.5 / push 8 / loss 42.5 and some books hang -3.5 (Hard Rock +105, FanDuel +3.5 -115), so no veto and ",
+      "placed_at": "2026-12-23T10:58:29Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G17-SPREAD-HOME",
+      "one bet per day"
+    ],
+    [
+      "G01-ML-HOME",
+      "one bet per day"
+    ]
+  ]
+}

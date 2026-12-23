@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-23",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "Denver Nuggets @ Los Angeles Lakers",
+      "game_id": "1331ce0cfba4f97459eee111124cdf66",
+      "commence_time": "2026-12-24T03:10:00Z",
+      "option_id": "G14-ML-HOME",
+      "pick": "Los Angeles Lakers ML",
+      "price_decimal": 1.54,
+      "price_american": "-185",
+      "stake": 1.0,
+      "confidence": 0.63,
+      "reason": "Home favourite in my 1.40-1.80 range with verified facts (ESPN API): Lakers 23-6 are healthy (only Thiero day-to-day; Doncic played 36 min and scored 39 on 12/21), rest is equal, and they beat Denver 114-106 on the road on 12/19 without Doncic. Skipped the shorter Rockets 1.40 and Mavericks 1.46 as ",
+      "placed_at": "2026-12-23T10:58:29Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

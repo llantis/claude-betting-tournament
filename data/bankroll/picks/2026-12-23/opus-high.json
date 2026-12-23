@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-23",
+      "player": "opus-high",
+      "model": "opus",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "Utah Jazz @ New York Knicks",
+      "game_id": "f1da6293477b9faa2c3a31ffa5fbf3f4",
+      "commence_time": "2026-12-24T00:40:00Z",
+      "option_id": "G08-ML-HOME",
+      "pick": "New York Knicks ML",
+      "price_decimal": 1.33,
+      "price_american": "-303",
+      "stake": 1.0,
+      "confidence": 0.72,
+      "reason": "One $1 bet under rules 1, 7, 8 and 9 (bankroll $6.14 is about 60% below its $15.35 peak; 15% of bankroll is under the $1 minimum). Knicks at home against Utah (1.33) are tied for the smallest bookmaker cut on the slate (about 4.01%) and sit in my 1.15-1.60 favourite range in my best league. Confiden",
+      "placed_at": "2026-12-23T10:58:28Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

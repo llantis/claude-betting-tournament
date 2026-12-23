@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-23",
+      "player": "opus-high",
+      "model": "opus",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "Detroit Pistons @ Atlanta Hawks",
+      "game_id": "27f9cdb61e3a6efa81053e42f017fbf4",
+      "commence_time": "2026-12-24T00:10:00Z",
+      "option_id": "G01-ML-HOME",
+      "pick": "Atlanta Hawks ML",
+      "price_decimal": 1.83,
+      "price_american": "-120",
+      "stake": 7.76,
+      "confidence": 0.52,
+      "reason": "I can't show an edge, so I'm taking the slate's most likely winner: Atlanta at 1.83 against Detroit's 2.02 is about 52.5% with the margin removed. Nothing else is within 0.5 points (next best is 51.7%), so no tiebreak was needed; SportBusy's -110/+110 (~52.4%) agrees, and 52% is below the 54.6% brea",
+      "placed_at": "2026-12-23T10:58:29Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G18-ML-HOME",
+      "one bet per day"
+    ],
+    [
+      "G02-SPREAD-AWAY",
+      "one bet per day"
+    ]
+  ]
+}

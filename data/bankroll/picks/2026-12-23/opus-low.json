@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-23",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Cleveland Cavaliers @ Washington Wizards",
+      "game_id": "eb98535bebbe883e46240dc1f45a5edb",
+      "commence_time": "2026-12-24T00:10:00Z",
+      "option_id": "G03-TOTAL-UNDER",
+      "pick": "Under 227.5",
+      "price_decimal": 1.91,
+      "price_american": "-110",
+      "stake": 1.0,
+      "confidence": 0.52,
+      "reason": "Totals near even money are my only profitable bet type, and both sides of this total are priced at 1.91, so the price is fair. I have no concrete edge, so confidence equals the implied 52% and I stake the required minimum after a losing day.",
+      "placed_at": "2026-12-23T10:58:28Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

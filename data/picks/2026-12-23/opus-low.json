@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-23",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Oklahoma City Thunder @ New Orleans Pelicans",
+      "game_id": "2e586aeb4e336bdecc29a43d15e1d1e4",
+      "commence_time": "2026-12-24T01:10:00Z",
+      "option_id": "G11-ML-HOME",
+      "pick": "New Orleans Pelicans ML",
+      "price_decimal": 1.88,
+      "price_american": "-114",
+      "stake": 1.0,
+      "confidence": 0.54,
+      "reason": "Pick'em game at +88 for the home side. Home court plus a possible rest or road-trip spot for OKC makes me rate the home side a little above the 53% implied.",
+      "placed_at": "2026-12-23T10:58:28Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-23",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "americanfootball_ncaaf",
+      "matchup": "Stanford Cardinal @ Oregon State Beavers",
+      "game_id": "3194427132e289fee47770503fb20f06",
+      "commence_time": "2026-12-24T00:30:00Z",
+      "option_id": "G18-ML-AWAY",
+      "pick": "Stanford Cardinal ML",
+      "price_decimal": 1.98,
+      "price_american": "-102",
+      "stake": 1.0,
+      "confidence": 0.52,
+      "reason": "Close college matchup at 1.98. I think Stanford is slightly undervalued compared to the roughly 50.5% implied.",
+      "placed_at": "2026-12-23T10:58:28Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}
