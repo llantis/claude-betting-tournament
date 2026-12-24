@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-24",
+      "player": "opus-high",
+      "model": "opus",
+      "effort": "high",
+      "sport": "americanfootball_nfl",
+      "matchup": "Houston Texans @ Philadelphia Eagles",
+      "game_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+      "commence_time": "2026-12-25T01:15:00Z",
+      "option_id": "G01-ML-AWAY",
+      "pick": "Houston Texans ML",
+      "price_decimal": 1.3,
+      "price_american": "-333",
+      "stake": 1.0,
+      "confidence": 0.74,
+      "reason": "One $1 bet under rules 1, 5, 7 and 8 (bankroll $5.14 is about 67% below its $15.35 peak; 15% of bankroll is under the $1 minimum). Texans ML at 1.30 has the smallest bookmaker cut on the slate (3.80%) and is the only favourite priced 1.15-1.60. The Eagles' backup-QB and Barkley news is already in th",
+      "placed_at": "2026-12-24T10:56:05Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-24",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "americanfootball_ncaaf",
+      "matchup": "San Diego State Aztecs @ UNLV Rebels",
+      "game_id": "6fd97de30fbff4a569670f4fd117c34f",
+      "commence_time": "2026-12-25T00:00:00Z",
+      "option_id": "G03-SPREAD-HOME",
+      "pick": "UNLV Rebels -3",
+      "price_decimal": 1.89,
+      "price_american": "-112",
+      "stake": 28.18,
+      "confidence": 0.5,
+      "reason": "Lowest P(loss) on the slate: UNLV -3 at 1.89 vs San Diego State +3 at 1.93 is 50.5% no-vig, push about 7% (NCAAF spread 3), P(loss) about 46%. No veto: Kalshi (by 3+ 56.5c, by 4+ 48.5c) gives win 48.5 / push 8 / loss 43.5, Polymarket 55.5c/48.5c agrees, and Fanatics/BetMGM hang -3 -110; DraftKings i",
+      "placed_at": "2026-12-24T10:56:06Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G01-SPREAD-HOME",
+      "one bet per day"
+    ],
+    [
+      "G02-SPREAD-HOME",
+      "one bet per day"
+    ]
+  ]
+}

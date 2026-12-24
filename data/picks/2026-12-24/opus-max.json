@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-24",
+      "player": "opus-max",
+      "model": "opus",
+      "effort": "max",
+      "sport": "americanfootball_ncaaf",
+      "matchup": "San Diego State Aztecs @ UNLV Rebels",
+      "game_id": "6fd97de30fbff4a569670f4fd117c34f",
+      "commence_time": "2026-12-25T00:00:00Z",
+      "option_id": "G03-TOTAL-UNDER",
+      "pick": "Under 50.5",
+      "price_decimal": 1.98,
+      "price_american": "-102",
+      "stake": 1.0,
+      "confidence": 0.55,
+      "reason": "San Diego State's offense (freshman QB, 15.5 ppg over its last two games) is now without its top two WRs, starting TE and LG and its All-American returner, its last five games all finished at 46 or fewer points, and 16 mph trade winds are forecast. I make the fair total about 48, not 50.5, and the b",
+      "placed_at": "2026-12-24T10:56:05Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-24",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "americanfootball_ncaaf",
+      "matchup": "San Diego State Aztecs @ UNLV Rebels",
+      "game_id": "6fd97de30fbff4a569670f4fd117c34f",
+      "commence_time": "2026-12-25T00:00:00Z",
+      "option_id": "G03-ML-HOME",
+      "pick": "UNLV Rebels ML",
+      "price_decimal": 1.65,
+      "price_american": "-154",
+      "stake": 1.0,
+      "confidence": 0.59,
+      "reason": "Only favourite on the slate in my 1.40-1.80 range (Texans 1.30 is NFL, which I avoid; Wyoming 1.85 is outside the range). Verified: SDSU (6-7) is missing leading receiver Jaylon Hawkins, WR Napier and TE Ford to the portal plus WR Emanuel injured, while UNLV (8-4) loses only DE Rudolph; minimum stak",
+      "placed_at": "2026-12-24T10:56:05Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

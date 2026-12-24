@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-24",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "americanfootball_nfl",
+      "matchup": "Houston Texans @ Philadelphia Eagles",
+      "game_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+      "commence_time": "2026-12-25T01:15:00Z",
+      "option_id": "G01-SPREAD-HOME",
+      "pick": "Philadelphia Eagles +7",
+      "price_decimal": 1.89,
+      "price_american": "-112",
+      "stake": 1.0,
+      "confidence": 0.55,
+      "reason": "With a 35.5 total, a 7-point spread is a large share of expected scoring; a home team getting a full touchdown in a low-scoring game should cover more often than the 52.9% this price needs to break even.",
+      "placed_at": "2026-12-24T10:56:05Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

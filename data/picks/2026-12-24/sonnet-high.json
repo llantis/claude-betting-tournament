@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-24",
+      "player": "sonnet-high",
+      "model": "sonnet",
+      "effort": "high",
+      "sport": "americanfootball_nfl",
+      "matchup": "Houston Texans @ Philadelphia Eagles",
+      "game_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+      "commence_time": "2026-12-25T01:15:00Z",
+      "option_id": "G01-SPREAD-HOME",
+      "pick": "Philadelphia Eagles +7",
+      "price_decimal": 1.89,
+      "price_american": "-112",
+      "stake": 1.0,
+      "confidence": 0.535,
+      "reason": "A total down to 35.5 with rain forecast makes +7 more valuable, and Houston's offense has been poor lately. The edge is small because Philadelphia is starting McKee without Barkley.",
+      "placed_at": "2026-12-24T10:56:05Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-24",
+      "player": "sonnet-high",
+      "model": "sonnet",
+      "effort": "high",
+      "sport": "americanfootball_ncaaf",
+      "matchup": "Wyoming Cowboys @ Tulane Green Wave",
+      "game_id": "1d8ed3ff037e6fa3ff36d672ef0468ee",
+      "commence_time": "2026-12-24T19:30:00Z",
+      "option_id": "G02-ML-HOME",
+      "pick": "Tulane Green Wave ML",
+      "price_decimal": 1.98,
+      "price_american": "-102",
+      "stake": 1.0,
+      "confidence": 0.52,
+      "reason": "Wyoming reportedly sits 15 portal-bound players while Tulane may play some of its own, so near-even money looks slightly generous despite Hughes returning.",
+      "placed_at": "2026-12-24T10:56:05Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

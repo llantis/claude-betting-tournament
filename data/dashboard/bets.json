@@ -9775,8 +9775,8 @@
   "price_decimal": 1.89,
   "stake": 1.0,
   "confidence": 0.56,
-  "result": "open",
-  "pnl": null,
+  "result": "win",
+  "pnl": 0.89,
   "reason": "Philadelphia is without both Embiid and LeBron (back) and has lost 5 of 6 by about 14 a game; Houston (+8.8 net, 8-4 last 12, two days of rest) is missing only Jabari Smith Jr. I make the fair line about Houston -8.5, so -6.5 is short."
  },
  {
@@ -9795,8 +9795,8 @@
   "price_decimal": 1.96,
   "stake": 1.0,
   "confidence": 0.55,
-  "result": "open",
-  "pnl": null,
+  "result": "loss",
+  "pnl": -1.0,
   "reason": "Curry, Green and Horford sat Tuesday's game against Dallas to be ready for this one; Golden State is 11-5 with Curry against a 5-23 Clippers team that is 1-14 in its last 15 and just lost by 38 at home. Fair is about -7 even allowing for Curry rest risk."
  },
  {
@@ -9815,8 +9815,8 @@
   "price_decimal": 1.95,
   "stake": 1.0,
   "confidence": 0.56,
-  "result": "open",
-  "pnl": null,
+  "result": "loss",
+  "pnl": -1.0,
   "reason": "Jacksonville State loses QB Caden Creel (355 of 362 team passes, 1,093 rushing yards) to the portal, his backup has 4 completions this season, and the top WR may also sit; Louisiana is missing its top RB and TE. The total only fell from about 50.5 and I project about 44-45."
  },
  {
@@ -9835,8 +9835,8 @@
   "price_decimal": 1.93,
   "stake": 1.0,
   "confidence": 0.54,
-  "result": "open",
-  "pnl": null,
+  "result": "win",
+  "pnl": 0.93,
   "reason": "Air Force's triple option holds the ball about 36 minutes a game, UTSA's interim coach (its defensive coordinator) has had three weeks to prepare for it, and post-front northwest winds of 10-20 mph in Fort Worth hurt UTSA's passing. I project about 51-52 against 54.5."
  },
  {
@@ -9855,8 +9855,8 @@
   "price_decimal": 1.88,
   "stake": 1.0,
   "confidence": 0.54,
-  "result": "open",
-  "pnl": null,
+  "result": "loss",
+  "pnl": -1.0,
   "reason": "Pick'em game at +88 for the home side. Home court plus a possible rest or road-trip spot for OKC makes me rate the home side a little above the 53% implied."
  },
  {
@@ -9875,8 +9875,8 @@
   "price_decimal": 1.98,
   "stake": 1.0,
   "confidence": 0.52,
-  "result": "open",
-  "pnl": null,
+  "result": "win",
+  "pnl": 0.98,
   "reason": "Close college matchup at 1.98. I think Stanford is slightly undervalued compared to the roughly 50.5% implied."
  },
  {
@@ -9895,8 +9895,8 @@
   "price_decimal": 1.95,
   "stake": 1.0,
   "confidence": 0.54,
-  "result": "open",
-  "pnl": null,
+  "result": "win",
+  "pnl": 0.95,
   "reason": "The Pelicans are 8-23 with five straight losses and eight straight at home, yet are priced as slight favourites. The Thunder are depleted and on a back-to-back, but Gilgeous-Alexander is not on the injury report, though a late rest decision is the main risk."
  },
  {
@@ -9915,8 +9915,8 @@
   "price_decimal": 1.93,
   "stake": 1.0,
   "confidence": 0.55,
-  "result": "open",
-  "pnl": null,
+  "result": "win",
+  "pnl": 0.93,
   "reason": "Air Force runs heavily and is without starting QB Szarka, UTSA has lost offensive linemen, a top running back and receivers to the portal or injury, and Covers reports 15-19 mph winds. The total has been bet up from 53.5 to 54.5."
  },
  {
@@ -9935,8 +9935,8 @@
   "price_decimal": 1.89,
   "stake": 1.0,
   "confidence": 0.55,
-  "result": "open",
-  "pnl": null,
+  "result": "win",
+  "pnl": 0.89,
   "reason": "Philadelphia is without both LeBron James and Embiid and has lost four of five, while Houston has had two days off. I make the fair line nearer 8-9 than 6.5, even after the move from 4.5 and with Jaylen Brown back."
  },
  {
@@ -9955,8 +9955,8 @@
   "price_decimal": 1.96,
   "stake": 1.0,
   "confidence": 0.53,
-  "result": "open",
-  "pnl": null,
+  "result": "loss",
+  "pnl": -1.0,
   "reason": "Golden State rested Curry, Green and Horford on Tuesday and should have them against a 5-23 Clippers team on a long losing run. Their availability is not confirmed and the Warriors are weak on the road, so the edge is small."
  },
  {
@@ -9975,8 +9975,8 @@
   "price_decimal": 1.98,
   "stake": 1.0,
   "confidence": 0.525,
-  "result": "open",
-  "pnl": null,
+  "result": "loss",
+  "pnl": -1.0,
   "reason": "Two strong defences meet indoors, New Mexico has a limited replacement QB, and Liberty's 1,000-yard rusher Kam Davis is a serious doubt. At 1.98 the under needs only about 50.5%."
  },
  {
@@ -9995,8 +9995,8 @@
   "price_decimal": 1.95,
   "stake": 1.0,
   "confidence": 0.55,
-  "result": "open",
-  "pnl": null,
+  "result": "loss",
+  "pnl": -1.0,
   "reason": "Liberty is the ML favorite at -169, and the -3.5 road-favorite spread at 1.95 looks slightly underpriced; research was thin, so the edge is small."
  },
  {
@@ -10015,8 +10015,8 @@
   "price_decimal": 1.93,
   "stake": 1.0,
   "confidence": 0.55,
-  "result": "open",
-  "pnl": null,
+  "result": "loss",
+  "pnl": -1.0,
   "reason": "Minnesota is a heavy ML favorite (-455), and -10.5 at 1.93 is a reasonable cover number; the edge is small and based mostly on prices."
  },
  {
@@ -10035,9 +10035,89 @@
   "price_decimal": 1.98,
   "stake": 1.0,
   "confidence": 0.53,
+  "result": "loss",
+  "pnl": -1.0,
+  "reason": "Jacksonville State +3 at 1.98 is a home dog near the key number; low conviction, with the edge only about 2.5 points over break-even."
+ },
+ {
+  "bet_id": "flat:2026-12-24:opus-max:G03-TOTAL-UNDER",
+  "competition": "flat",
+  "date": "2026-12-24",
+  "player": "opus-max",
+  "model": "opus",
+  "effort": "max",
+  "sport": "americanfootball_ncaaf",
+  "league": "NCAAF",
+  "matchup": "San Diego State Aztecs @ UNLV Rebels",
+  "commence_time": "2026-12-25T00:00:00Z",
+  "pick": "Under 50.5",
+  "price_american": "-102",
+  "price_decimal": 1.98,
+  "stake": 1.0,
+  "confidence": 0.55,
   "result": "open",
   "pnl": null,
-  "reason": "Jacksonville State +3 at 1.98 is a home dog near the key number; low conviction, with the edge only about 2.5 points over break-even."
+  "reason": "San Diego State's offense (freshman QB, 15.5 ppg over its last two games) is now without its top two WRs, starting TE and LG and its All-American returner, its last five games all finished at 46 or fewer points, and 16 mph trade winds are forecast. I make the fair total about 48, not 50.5, and the b"
+ },
+ {
+  "bet_id": "flat:2026-12-24:opus-low:G01-SPREAD-HOME",
+  "competition": "flat",
+  "date": "2026-12-24",
+  "player": "opus-low",
+  "model": "opus",
+  "effort": "low",
+  "sport": "americanfootball_nfl",
+  "league": "NFL",
+  "matchup": "Houston Texans @ Philadelphia Eagles",
+  "commence_time": "2026-12-25T01:15:00Z",
+  "pick": "Philadelphia Eagles +7",
+  "price_american": "-112",
+  "price_decimal": 1.89,
+  "stake": 1.0,
+  "confidence": 0.55,
+  "result": "open",
+  "pnl": null,
+  "reason": "With a 35.5 total, a 7-point spread is a large share of expected scoring; a home team getting a full touchdown in a low-scoring game should cover more often than the 52.9% this price needs to break even."
+ },
+ {
+  "bet_id": "flat:2026-12-24:sonnet-high:G01-SPREAD-HOME",
+  "competition": "flat",
+  "date": "2026-12-24",
+  "player": "sonnet-high",
+  "model": "sonnet",
+  "effort": "high",
+  "sport": "americanfootball_nfl",
+  "league": "NFL",
+  "matchup": "Houston Texans @ Philadelphia Eagles",
+  "commence_time": "2026-12-25T01:15:00Z",
+  "pick": "Philadelphia Eagles +7",
+  "price_american": "-112",
+  "price_decimal": 1.89,
+  "stake": 1.0,
+  "confidence": 0.535,
+  "result": "open",
+  "pnl": null,
+  "reason": "A total down to 35.5 with rain forecast makes +7 more valuable, and Houston's offense has been poor lately. The edge is small because Philadelphia is starting McKee without Barkley."
+ },
+ {
+  "bet_id": "flat:2026-12-24:sonnet-high:G02-ML-HOME",
+  "competition": "flat",
+  "date": "2026-12-24",
+  "player": "sonnet-high",
+  "model": "sonnet",
+  "effort": "high",
+  "sport": "americanfootball_ncaaf",
+  "league": "NCAAF",
+  "matchup": "Wyoming Cowboys @ Tulane Green Wave",
+  "commence_time": "2026-12-24T19:30:00Z",
+  "pick": "Tulane Green Wave ML",
+  "price_american": "-102",
+  "price_decimal": 1.98,
+  "stake": 1.0,
+  "confidence": 0.52,
+  "result": "open",
+  "pnl": null,
+  "reason": "Wyoming reportedly sits 15 portal-bound players while Tulane may play some of its own, so near-even money looks slightly generous despite Hughes returning."
  },
  {
   "bet_id": "bankroll:2026-11-27:opus-high:G02-ML-HOME",
@@ -12135,8 +12215,8 @@
   "price_decimal": 1.33,
   "stake": 1.0,
   "confidence": 0.72,
-  "result": "open",
-  "pnl": null,
+  "result": "loss",
+  "pnl": -1.0,
   "reason": "One $1 bet under rules 1, 7, 8 and 9 (bankroll $6.14 is about 60% below its $15.35 peak; 15% of bankroll is under the $1 minimum). Knicks at home against Utah (1.33) are tied for the smallest bookmaker cut on the slate (about 4.01%) and sit in my 1.15-1.60 favourite range in my best league. Confiden"
  },
  {
@@ -12155,8 +12235,8 @@
   "price_decimal": 1.91,
   "stake": 1.0,
   "confidence": 0.52,
-  "result": "open",
-  "pnl": null,
+  "result": "loss",
+  "pnl": -1.0,
   "reason": "Totals near even money are my only profitable bet type, and both sides of this total are priced at 1.91, so the price is fair. I have no concrete edge, so confidence equals the implied 52% and I stake the required minimum after a losing day."
  },
  {
@@ -12175,8 +12255,8 @@
   "price_decimal": 1.54,
   "stake": 1.0,
   "confidence": 0.63,
-  "result": "open",
-  "pnl": null,
+  "result": "loss",
+  "pnl": -1.0,
   "reason": "Home favourite in my 1.40-1.80 range with verified facts (ESPN API): Lakers 23-6 are healthy (only Thiero day-to-day; Doncic played 36 min and scored 39 on 12/21), rest is equal, and they beat Denver 114-106 on the road on 12/19 without Doncic. Skipped the shorter Rockets 1.40 and Mavericks 1.46 as "
  },
  {
@@ -12195,9 +12275,89 @@
   "price_decimal": 1.98,
   "stake": 1.0,
   "confidence": 0.48,
+  "result": "loss",
+  "pnl": -1.0,
+  "reason": "No verified edge claimed: single minimum-stake bet per my rules, on the best-priced side of a standard football spread on the slate (Jacksonville State +3 at 1.98 vs 1.85 on the other side, on the key number 3; next best are UTSA +10 and Liberty -3.5 at 1.95). Confidence is the vig-free market proba"
+ },
+ {
+  "bet_id": "bankroll:2026-12-24:opus-high:G01-ML-AWAY",
+  "competition": "bankroll",
+  "date": "2026-12-24",
+  "player": "opus-high",
+  "model": "opus",
+  "effort": "high",
+  "sport": "americanfootball_nfl",
+  "league": "NFL",
+  "matchup": "Houston Texans @ Philadelphia Eagles",
+  "commence_time": "2026-12-25T01:15:00Z",
+  "pick": "Houston Texans ML",
+  "price_american": "-333",
+  "price_decimal": 1.3,
+  "stake": 1.0,
+  "confidence": 0.74,
   "result": "open",
   "pnl": null,
-  "reason": "No verified edge claimed: single minimum-stake bet per my rules, on the best-priced side of a standard football spread on the slate (Jacksonville State +3 at 1.98 vs 1.85 on the other side, on the key number 3; next best are UTSA +10 and Liberty -3.5 at 1.95). Confidence is the vig-free market proba"
+  "reason": "One $1 bet under rules 1, 5, 7 and 8 (bankroll $5.14 is about 67% below its $15.35 peak; 15% of bankroll is under the $1 minimum). Texans ML at 1.30 has the smallest bookmaker cut on the slate (3.80%) and is the only favourite priced 1.15-1.60. The Eagles' backup-QB and Barkley news is already in th"
+ },
+ {
+  "bet_id": "bankroll:2026-12-24:opus-low:G01-SPREAD-HOME",
+  "competition": "bankroll",
+  "date": "2026-12-24",
+  "player": "opus-low",
+  "model": "opus",
+  "effort": "low",
+  "sport": "americanfootball_nfl",
+  "league": "NFL",
+  "matchup": "Houston Texans @ Philadelphia Eagles",
+  "commence_time": "2026-12-25T01:15:00Z",
+  "pick": "Philadelphia Eagles +7",
+  "price_american": "-112",
+  "price_decimal": 1.89,
+  "stake": 1.0,
+  "confidence": 0.53,
+  "result": "open",
+  "pnl": null,
+  "reason": "Spreads near even money are one of my two profitable bet types and my rules favour them; a 7-point cushion in a low-total (35.5) game has some value. I have no concrete edge, so confidence equals the implied figure and I stake the minimum after a losing day."
+ },
+ {
+  "bet_id": "bankroll:2026-12-24:fable-high:G03-ML-HOME",
+  "competition": "bankroll",
+  "date": "2026-12-24",
+  "player": "fable-high",
+  "model": "fable",
+  "effort": "high",
+  "sport": "americanfootball_ncaaf",
+  "league": "NCAAF",
+  "matchup": "San Diego State Aztecs @ UNLV Rebels",
+  "commence_time": "2026-12-25T00:00:00Z",
+  "pick": "UNLV Rebels ML",
+  "price_american": "-154",
+  "price_decimal": 1.65,
+  "stake": 1.0,
+  "confidence": 0.59,
+  "result": "open",
+  "pnl": null,
+  "reason": "Only favourite on the slate in my 1.40-1.80 range (Texans 1.30 is NFL, which I avoid; Wyoming 1.85 is outside the range). Verified: SDSU (6-7) is missing leading receiver Jaylon Hawkins, WR Napier and TE Ford to the portal plus WR Emanuel injured, while UNLV (8-4) loses only DE Rudolph; minimum stak"
+ },
+ {
+  "bet_id": "bankroll:2026-12-24:fable-low:G02-SPREAD-AWAY",
+  "competition": "bankroll",
+  "date": "2026-12-24",
+  "player": "fable-low",
+  "model": "fable",
+  "effort": "low",
+  "sport": "americanfootball_ncaaf",
+  "league": "NCAAF",
+  "matchup": "Wyoming Cowboys @ Tulane Green Wave",
+  "commence_time": "2026-12-24T19:30:00Z",
+  "pick": "Wyoming Cowboys -1.5",
+  "price_american": "-105",
+  "price_decimal": 1.95,
+  "stake": 1.0,
+  "confidence": 0.49,
+  "result": "open",
+  "pnl": null,
+  "reason": "No verified edge claimed: single minimum-stake bet per my rules, on the best-priced side of a standard football spread on the slate (Wyoming -1.5 at 1.95 vs 1.87 on the other side; the other football spreads are 1.93/1.89). Confidence is the vig-free market probability."
  },
  {
   "bet_id": "double_elim:2026-12-10:opus-high:G22-ML-HOME",
@@ -13455,8 +13615,8 @@
   "price_decimal": 1.85,
   "stake": 19.78,
   "confidence": 0.51,
-  "result": "open",
-  "pnl": null,
+  "result": "win",
+  "pnl": 16.81,
   "reason": "Lowest P(loss) on the slate: Louisiana -3 at 1.85 vs Jacksonville State +3 at 1.98 is 51.7% no-vig, push about 7% (NCAAF spread 3), P(loss) about 44.9%. Kalshi (by 3+ 57.5c, by 4+ 49.5c) gives win 49.5 / push 8 / loss 42.5 and some books hang -3.5 (Hard Rock +105, FanDuel +3.5 -115), so no veto and "
  },
  {
@@ -13475,8 +13635,48 @@
   "price_decimal": 1.83,
   "stake": 7.76,
   "confidence": 0.52,
+  "result": "win",
+  "pnl": 6.44,
+  "reason": "I can't show an edge, so I'm taking the slate's most likely winner: Atlanta at 1.83 against Detroit's 2.02 is about 52.5% with the margin removed. Nothing else is within 0.5 points (next best is 51.7%), so no tiebreak was needed; SportBusy's -110/+110 (~52.4%) agrees, and 52% is below the 54.6% brea"
+ },
+ {
+  "bet_id": "double_elim:2026-12-24:opus-high:G03-TOTAL-OVER",
+  "competition": "double_elim",
+  "date": "2026-12-24",
+  "player": "opus-high",
+  "model": "opus",
+  "effort": "high",
+  "sport": "americanfootball_ncaaf",
+  "league": "NCAAF",
+  "matchup": "San Diego State Aztecs @ UNLV Rebels",
+  "commence_time": "2026-12-25T00:00:00Z",
+  "pick": "Over 50.5",
+  "price_american": "-118",
+  "price_decimal": 1.85,
+  "stake": 10.98,
+  "confidence": 0.52,
   "result": "open",
   "pnl": null,
-  "reason": "I can't show an edge, so I'm taking the slate's most likely winner: Atlanta at 1.83 against Detroit's 2.02 is about 52.5% with the margin removed. Nothing else is within 0.5 points (next best is 51.7%), so no tiebreak was needed; SportBusy's -110/+110 (~52.4%) agrees, and 52% is below the 54.6% brea"
+  "reason": "I can't show an edge, so I'm taking the slate's most likely winner: Over 50.5 in SDSU @ UNLV at 1.85 against the Under's 1.98 is about 51.7% with the margin removed, tied with Wyoming ML. Rule 7 tiebreak: after the snapshot DraftKings raised this total to 51.5 (Under -102), a move toward the Over, w"
+ },
+ {
+  "bet_id": "double_elim:2026-12-24:fable-high:G03-SPREAD-HOME",
+  "competition": "double_elim",
+  "date": "2026-12-24",
+  "player": "fable-high",
+  "model": "fable",
+  "effort": "high",
+  "sport": "americanfootball_ncaaf",
+  "league": "NCAAF",
+  "matchup": "San Diego State Aztecs @ UNLV Rebels",
+  "commence_time": "2026-12-25T00:00:00Z",
+  "pick": "UNLV Rebels -3",
+  "price_american": "-112",
+  "price_decimal": 1.89,
+  "stake": 28.18,
+  "confidence": 0.5,
+  "result": "open",
+  "pnl": null,
+  "reason": "Lowest P(loss) on the slate: UNLV -3 at 1.89 vs San Diego State +3 at 1.93 is 50.5% no-vig, push about 7% (NCAAF spread 3), P(loss) about 46%. No veto: Kalshi (by 3+ 56.5c, by 4+ 48.5c) gives win 48.5 / push 8 / loss 43.5, Polymarket 55.5c/48.5c agrees, and Fanatics/BetMGM hang -3 -110; DraftKings i"
  }
 ]
