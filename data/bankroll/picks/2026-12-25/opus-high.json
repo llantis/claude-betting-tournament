@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-25",
+      "player": "opus-high",
+      "model": "opus",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "San Antonio Spurs @ New York Knicks",
+      "game_id": "a6555e8b7252dfb32f1817fc8c59ad83",
+      "commence_time": "2026-12-25T17:00:00Z",
+      "option_id": "G01-ML-AWAY",
+      "pick": "San Antonio Spurs ML",
+      "price_decimal": 1.47,
+      "price_american": "-213",
+      "stake": 1.0,
+      "confidence": 0.65,
+      "reason": "One $1 bet under rules 1, 7 and 8 (bankroll $5.44 is about 65% below its $15.35 peak; 15% of bankroll is under the $1 minimum). Spurs ML at New York (1.47) has the smallest bookmaker cut on the slate (about 3.87%) and is in my 1.15-1.60 favourite range in my best league; confidence is the market's c",
+      "placed_at": "2026-12-25T10:56:38Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

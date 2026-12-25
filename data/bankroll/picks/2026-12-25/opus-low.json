@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-25",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "americanfootball_nfl",
+      "matchup": "Buffalo Bills @ Denver Broncos",
+      "game_id": "126f27c71e8130ef87de0d137e833d9b",
+      "commence_time": "2026-12-25T21:30:00Z",
+      "option_id": "G07-SPREAD-HOME",
+      "pick": "Denver Broncos +3",
+      "price_decimal": 1.96,
+      "price_american": "-104",
+      "stake": 1.0,
+      "confidence": 0.52,
+      "reason": "Spreads near even money are my preferred bet type, and +3 at 1.96 is the best-priced spread on the slate; a field goal is the most common NFL margin. No concrete edge, so confidence is about the implied 51% and I stake the minimum.",
+      "placed_at": "2026-12-25T10:56:38Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

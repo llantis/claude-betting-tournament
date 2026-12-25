@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-25",
+      "player": "opus-max",
+      "model": "opus",
+      "effort": "max",
+      "sport": "basketball_nba",
+      "matchup": "Philadelphia 76ers @ Los Angeles Lakers",
+      "game_id": "dfd908bad3a3bfcae9e08bf128273b18",
+      "commence_time": "2026-12-25T22:00:00Z",
+      "option_id": "G03-SPREAD-HOME",
+      "pick": "Los Angeles Lakers +1.5",
+      "price_decimal": 1.88,
+      "price_american": "-114",
+      "stake": 1.0,
+      "confidence": 0.56,
+      "reason": "The line swung ~9 points (Lakers -7.5 on Dec 22 to 76ers -1.5) on Doncic's absence, more than his ~6-7 point value; Circa was a pick'em after the news and DraftKings is shaded toward heavy public Philly money. The Lakers are 4-1 without Doncic, while Embiid-less Philly is 1-4 in its last 5 with the ",
+      "placed_at": "2026-12-25T10:56:38Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-25",
+      "player": "opus-max",
+      "model": "opus",
+      "effort": "max",
+      "sport": "americanfootball_nfl",
+      "matchup": "Green Bay Packers @ Chicago Bears",
+      "game_id": "2828c07018dfafbe96aba205809cc7ac",
+      "commence_time": "2026-12-25T18:00:00Z",
+      "option_id": "G06-TOTAL-UNDER",
+      "pick": "Under 47.5",
+      "price_decimal": 1.95,
+      "price_american": "-105",
+      "stake": 1.0,
+      "confidence": 0.56,
+      "reason": "Soldier Field forecast is 29F with 19-20 mph sustained winds gusting to 30, which hurts passing and long kicks, yet the total has only dropped a point from 48.5; DraftKings is shading the over on public action.",
+      "placed_at": "2026-12-25T10:56:38Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

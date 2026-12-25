@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-25",
+      "player": "fable-low",
+      "model": "fable",
+      "effort": "low",
+      "sport": "americanfootball_nfl",
+      "matchup": "Green Bay Packers @ Chicago Bears",
+      "game_id": "2828c07018dfafbe96aba205809cc7ac",
+      "commence_time": "2026-12-25T18:00:00Z",
+      "option_id": "G06-SPREAD-HOME",
+      "pick": "Chicago Bears -3.5",
+      "price_decimal": 1.99,
+      "price_american": "-101",
+      "stake": 1.0,
+      "confidence": 0.48,
+      "reason": "No verified edge claimed: single minimum-stake bet per my rules, on the best-priced side of a standard football spread on the slate (Bears -3.5 at 1.99 vs 1.84 on the other side; next best are Broncos +3 at 1.96 and Rams +3.5 at 1.92). Confidence is the vig-free market probability.",
+      "placed_at": "2026-12-25T10:56:38Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

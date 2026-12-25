@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-25",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "Miami Heat @ Boston Celtics",
+      "game_id": "d60e7fc0690e4dff121a086395e24de4",
+      "commence_time": "2026-12-25T19:30:00Z",
+      "option_id": "G02-ML-HOME",
+      "pick": "Boston Celtics ML",
+      "price_decimal": 1.43,
+      "price_american": "-233",
+      "stake": 1.0,
+      "confidence": 0.68,
+      "reason": "Shortest-priced favourite in my 1.40-1.80 range outside the NFL, which I avoid. Verified via ESPN API: Celtics 22-8 (12-2 home, five straight home wins) are healthy apart from reserve Amari Williams, rest is equal, and the 20-10 Heat are 7-6 on the road after a 143-110 home loss to Chicago; minimum ",
+      "placed_at": "2026-12-25T10:56:38Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

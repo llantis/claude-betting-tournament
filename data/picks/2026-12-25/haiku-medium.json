@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-25",
+      "player": "haiku-medium",
+      "model": "haiku",
+      "effort": "medium",
+      "sport": "basketball_nba",
+      "matchup": "Philadelphia 76ers @ Los Angeles Lakers",
+      "game_id": "dfd908bad3a3bfcae9e08bf128273b18",
+      "commence_time": "2026-12-25T22:00:00Z",
+      "option_id": "G03-ML-AWAY",
+      "pick": "Philadelphia 76ers ML",
+      "price_decimal": 1.88,
+      "price_american": "-114",
+      "stake": 1.0,
+      "confidence": 0.55,
+      "reason": "Luka Doncic (quad) is out for the Lakers, but the Lakers still price near pick'em (ML 1.96, +1.5 at 1.88), leaving the 76ers at 1.88 (breakeven about 53%) with a thin edge. Low conviction, and the news may already be priced in.",
+      "placed_at": "2026-12-25T10:56:38Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

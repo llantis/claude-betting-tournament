@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-25",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Miami Heat @ Boston Celtics",
+      "game_id": "d60e7fc0690e4dff121a086395e24de4",
+      "commence_time": "2026-12-25T19:30:00Z",
+      "option_id": "G02-SPREAD-AWAY",
+      "pick": "Miami Heat +6.5",
+      "price_decimal": 1.91,
+      "price_american": "-110",
+      "stake": 1.0,
+      "confidence": 0.53,
+      "reason": "Miami has historically covered well as a road underdog at Boston and holiday games tend to be tight; slight value at 1.91.",
+      "placed_at": "2026-12-25T10:56:38Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-25",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "americanfootball_nfl",
+      "matchup": "Los Angeles Rams @ Seattle Seahawks",
+      "game_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+      "commence_time": "2026-12-26T01:15:00Z",
+      "option_id": "G08-TOTAL-UNDER",
+      "pick": "Under 38.5",
+      "price_decimal": 1.95,
+      "price_american": "-105",
+      "stake": 1.0,
+      "confidence": 0.53,
+      "reason": "Late-December divisional game in Seattle with likely weather and familiar defenses; under is priced at 1.95, above break-even.",
+      "placed_at": "2026-12-25T10:56:38Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

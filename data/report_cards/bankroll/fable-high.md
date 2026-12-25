@@ -1,10 +1,10 @@
 # Report card: fable-high (bankroll)
 
-Settled bets: **63** (32 won, 31 lost, 0 pushed). Staked $72.21, P/L **$-13.25**, ROI **-18%**.
+Settled bets: **64** (33 won, 31 lost, 0 pushed). Staked $73.21, P/L **$-12.60**, ROI **-17%**.
 
 ## Calibration
 - You said your bets would win **60%** of the time on average.
-- They actually won **51%**.
+- They actually won **52%**.
 - The prices you took implied **59%** (what the market expected).
 
 ### By stated confidence
@@ -13,7 +13,7 @@ Settled bets: **63** (32 won, 31 lost, 0 pushed). Staked $72.21, P/L **$-13.25**
 |---|---|---|---|---|---|---|
 | under 50% | 4 | 0-4-0 | 0% | 42% | $-4.15 | -100% |
 | 50-54% | 10 | 6-4-0 | 60% | 54% | $+0.23 | 2% |
-| 55-59% | 19 | 7-12-0 | 37% | 56% | $-8.26 | -32% |
+| 55-59% | 20 | 8-12-0 | 40% | 56% | $-7.61 | -29% |
 | 60% or more | 30 | 19-11-0 | 63% | 66% | $-1.07 | -3% |
 
 ### By league
@@ -22,7 +22,7 @@ Settled bets: **63** (32 won, 31 lost, 0 pushed). Staked $72.21, P/L **$-13.25**
 |---|---|---|---|---|---|---|
 | NHL | 30 | 18-12-0 | 60% | 62% | $-2.59 | -8% |
 | NBA | 15 | 7-8-0 | 47% | 60% | $-4.85 | -27% |
-| NCAAF | 11 | 6-5-0 | 55% | 57% | $+0.33 | 2% |
+| NCAAF | 12 | 7-5-0 | 58% | 57% | $+0.98 | 7% |
 | NFL | 3 | 0-3-0 | 0% | 55% | $-3.55 | -100% |
 | EPL | 2 | 0-2-0 | 0% | 40% | $-2.15 | -100% |
 | MLB | 2 | 1-1-0 | 50% | 60% | $-0.44 | -18% |
@@ -31,7 +31,7 @@ Settled bets: **63** (32 won, 31 lost, 0 pushed). Staked $72.21, P/L **$-13.25**
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Moneyline | 43 | 22-21-0 | 51% | 62% | $-8.91 | -19% |
+| Moneyline | 44 | 23-21-0 | 52% | 62% | $-8.26 | -17% |
 | Spread | 14 | 7-7-0 | 50% | 55% | $-2.60 | -14% |
 | Total | 6 | 3-3-0 | 50% | 55% | $-1.74 | -23% |
 
@@ -39,12 +39,12 @@ Settled bets: **63** (32 won, 31 lost, 0 pushed). Staked $72.21, P/L **$-13.25**
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Favorite (under 2.00) | 59 | 32-27-0 | 54% | 61% | $-9.10 | -13% |
+| Favorite (under 2.00) | 60 | 33-27-0 | 55% | 61% | $-8.45 | -12% |
 | Underdog (2.00+) | 4 | 0-4-0 | 0% | 42% | $-4.15 | -100% |
 
 ## What stands out
 
-- You have been **overconfident by 9 percentage points**: your confidence has run ahead of your results, so demand a clearer reason before you claim an edge.
+- You have been **overconfident by 8 percentage points**: your confidence has run ahead of your results, so demand a clearer reason before you claim an edge.
 - Your bets have won **less often than the prices implied**, so far your picks have done worse than simply trusting the market.
 - **NBA** has been a leak: 7-8-0, ROI -27%.
 - **Total** has been a leak: 3-3-0, ROI -23%.
@@ -55,6 +55,7 @@ Settled bets: **63** (32 won, 31 lost, 0 pushed). Staked $72.21, P/L **$-13.25**
 
 | Date | Pick | Price | Stake | Confidence | Result | P/L | Your reason at the time |
 |---|---|---|---|---|---|---|---|
+| 2026-12-24 | UNLV Rebels ML (NCAAF) | 1.65 | $1.00 | 59% | win | $+0.65 | Only favourite on the slate in my 1.40-1.80 range (Texans 1.30 is NFL, which I avoid; Wyoming 1.85 is outside the range). Verified: SDSU (6-7) is missing leading receiver Jaylon Hawkins, WR Napier and TE Ford to the portal plus WR Emanuel injured, while UNLV (8-4) loses only DE Rudolph; minimum stak |
 | 2026-12-23 | Los Angeles Lakers ML (NBA) | 1.54 | $1.00 | 63% | loss | $-1.00 | Home favourite in my 1.40-1.80 range with verified facts (ESPN API): Lakers 23-6 are healthy (only Thiero day-to-day; Doncic played 36 min and scored 39 on 12/21), rest is equal, and they beat Denver 114-106 on the road on 12/19 without Doncic. Skipped the shorter Rockets 1.40 and Mavericks 1.46 as  |
 | 2026-12-22 | Minnesota Wild ML (NHL) | 1.52 | $1.00 | 64% | loss | $-1.00 | Favourite in my 1.40-1.80 range with verified facts (NHL API/ESPN): Wild 24-7-7 (+34 GD, 10-2-4 home) are healthy and rested since 12/19 with Wallstedt (.907) likely, hosting the 14-17-3 Kings on a fifth straight road game with Kuemper on IR. Skipped both 1.41 favourites: Tampa (Vasilevskiy day-to-d |
 | 2026-12-21 | Florida Panthers ML (NHL) | 1.49 | $1.00 | 66% | loss | $-1.00 | Shortest-priced favourite in my 1.40-1.80 range (skipped NBA favourites: my leak league). Verified via NHL API/ESPN: Florida (21-10-5, +17 GD, 10-4-0 home) is rested since 12/19, near full health, with Markstrom (.906) expected; St. Louis (19-14-4, 7-8-2 road) plays at Tampa tomorrow and has Buchnev |
@@ -64,4 +65,3 @@ Settled bets: **63** (32 won, 31 lost, 0 pushed). Staked $72.21, P/L **$-13.25**
 | 2026-12-17 | New Jersey Devils ML (NHL) | 1.43 | $1.00 | 68% | win | $+0.43 | Shortest-priced favourite in my 1.40-1.80 range without a red flag (skipped Tampa at 1.42: 3-5-2 L10 and Vasilevskiy pulled after one period on 12/15). Verified via NHL API: Devils 25-9-0 (+44 GD, 14-4-0 home) host 12-17-6 Toronto (-14 GD) with Hellebuyck (15-2-0, .911) rested since 12/15 and no bac |
 | 2026-12-16 | Vegas Golden Knights ML (NHL) | 1.43 | $1.00 | 68% | loss | $-1.00 | Shortest-priced NHL favourite in my 1.40-1.80 range with verified facts (NHL API/ESPN): Vegas (19-8-7, +16 GD, 10-4-3 home) is near full health and rested since 12/12, hosting 16-18-3 San Jose (-36 GD, 6-11-2 road) whose goalies are at .886/.878. Skipped the Knicks at 1.41 (NBA road favourite missin |
 | 2026-12-15 | New Jersey Devils ML (NHL) | 1.44 | $1.00 | 67% | loss | $-1.00 | Shortest-priced favourite in my 1.40-1.80 range with verified facts (NHL API): Devils 25-8-0 (+45 GD, 14-3-0 home, W10) host the 17-14-2 Rangers (5-9-1 road), whom they beat 9-2 on 12/7; Hellebuyck (15-1-0, .911) is rested since 12/12 and the Rangers play again tomorrow. Minimum stake; confidence is |
-| 2026-12-14 | Ottawa Senators ML (NHL) | 1.57 | $1.00 | 63% | loss | $-1.00 | Favourite in my 1.40-1.80 range with verified facts (NHL API): Ottawa (22-9-4, +20 GD, 12-3-3 home) hosts 14-13-5 Buffalo (-7 GD); Ullmark (17-3-1, .932) played 12/12 with Ottawa off until 12/18 so is the likely starter, against Buffalo goalies at .876-.897 with a back-to-back tomorrow. Skipped the  |
