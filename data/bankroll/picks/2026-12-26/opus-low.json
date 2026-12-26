@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-26",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Detroit Pistons @ Chicago Bulls",
+      "game_id": "3301eda55963f5f3b07831c63daf38c8",
+      "commence_time": "2026-12-27T01:10:00Z",
+      "option_id": "G06-SPREAD-HOME",
+      "pick": "Chicago Bulls +3.5",
+      "price_decimal": 1.91,
+      "price_american": "-110",
+      "stake": 1.0,
+      "confidence": 0.52,
+      "reason": "Spreads near even money are one of my profitable bet types, and this one is priced fairly at 1.91 both sides. No concrete edge, so confidence equals the implied figure and I stake the required minimum after a losing day.",
+      "placed_at": "2026-12-26T10:59:57Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

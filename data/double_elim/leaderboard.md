@@ -2,8 +2,8 @@
 
 | # | Player | Model | Effort | Status | Bankroll | Next stake | Riding | Record (W-L-P) | Forfeits | Peak | Brier | Kalshi orders | Kalshi P/L |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | fable-high | fable | high | alive | $81.44 | $40.72 | $40.72 | 13-2-0 | 0 | $81.44 | 0.246 | 5 | $+22.84 |
-| 2 | opus-high | opus | high | alive | $31.29 | $15.65 | $15.65 | 12-3-0 | 0 | $31.29 | 0.233 | 4 | $+0.64 |
+| 1 | fable-high | fable | high | alive | $116.87 | $58.44 | $58.44 | 14-2-0 | 0 | $116.87 | 0.246 | 5 | $+22.84 |
+| 2 | opus-high | opus | high | alive | $44.44 | $22.22 | $22.22 | 13-3-0 | 0 | $44.44 | 0.233 | 4 | $+14.27 |
 | 3 | fable-low | fable | low | out 2026-12-22 | $0.00 | - | $0.00 | 7-6-0 | 0 | $4.19 | 0.246 | 5 | $-4.72 |
 | 4 | haiku-high | haiku | high | out 2026-12-15 | $0.00 | - | $0.00 | 4-2-0 | 0 | $8.09 | 0.230 | 3 | $-0.83 |
 | 5 | opus-low | opus | low | out 2026-12-15 | $0.00 | - | $0.00 | 3-3-0 | 0 | $3.63 | 0.250 | 3 | $-0.19 |

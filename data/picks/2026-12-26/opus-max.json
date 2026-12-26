@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-26",
+      "player": "opus-max",
+      "model": "opus",
+      "effort": "max",
+      "sport": "americanfootball_ncaaf",
+      "matchup": "Illinois Fighting Illini @ North Carolina Tar Heels",
+      "game_id": "81b0c9d71581164c4ad3a7649eb2eb90",
+      "commence_time": "2026-12-26T20:30:00Z",
+      "option_id": "G13-SPREAD-AWAY",
+      "pick": "Illinois Fighting Illini +7.5",
+      "price_decimal": 1.89,
+      "price_american": "-112",
+      "stake": 1.0,
+      "confidence": 0.535,
+      "reason": "DK has UNC -7.5, while the sharp market is -6.5/-7 (Circa -6.5 -115, BetMGM -7). DK's own betting splits showed 77% of money on UNC, so its line looks shaded by public action. Getting through the key number 7 is worth about 5% in cover probability, and the low total (46.5) makes the points worth mor",
+      "placed_at": "2026-12-26T10:59:56Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2026-12-26",
+      "player": "opus-max",
+      "model": "opus",
+      "effort": "max",
+      "sport": "soccer_epl",
+      "matchup": "Liverpool @ Hull City",
+      "game_id": "680ffa7384c1137e4ff2049506e55af2",
+      "commence_time": "2026-12-26T17:30:00Z",
+      "option_id": "G32-ML-DRAW",
+      "pick": "Draw ML",
+      "price_decimal": 5.0,
+      "price_american": "+400",
+      "stake": 1.0,
+      "confidence": 0.21,
+      "reason": "DK's 5.00 draw price is at or above the exchange (Smarkets 4.90), whose fair draw is about 20%. A Dixon-Coles model fitted to the market gives 20.5-21.5%. Hull are a low-possession, deep-defending side, unbeaten at home with 5 draws in 8, and Liverpool are missing van Dijk, Araujo, Gravenberch, Endo",
+      "placed_at": "2026-12-26T10:59:56Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

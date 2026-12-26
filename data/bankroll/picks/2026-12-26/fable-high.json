@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-26",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Winnipeg Jets @ Minnesota Wild",
+      "game_id": "7188f7b47ab2edcafc4395f30da31e56",
+      "commence_time": "2026-12-27T00:00:00Z",
+      "option_id": "G21-ML-HOME",
+      "pick": "Minnesota Wild ML",
+      "price_decimal": 1.49,
+      "price_american": "-204",
+      "stake": 1.0,
+      "confidence": 0.65,
+      "reason": "Shortest-priced favourite in my 1.40-1.80 range outside the leagues I avoid (skipped Portland 1.45: NBA road favourite; Liverpool 1.45: three-way EPL market). Verified via NHL API/ESPN: Wild 24-8-7 (10-3-4 home) are at full strength bar Trenin with Wallstedt (.904) probable, hosting 19-15-5 Winnipeg",
+      "placed_at": "2026-12-26T10:59:57Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}
