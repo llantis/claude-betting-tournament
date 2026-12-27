@@ -574,3 +574,27 @@ date,competition,player,option_id,pick,ticker,side,price,count,cost,order_id,sta
 2026-12-26,flat,sonnet-high,G14-SPREAD-AWAY,Marshall Thundering Herd -4,,,,,,,,,,,no Kalshi spread at 4.0,2026-12-26T11:00:06Z
 2026-12-26,double_elim,fable-high,G11-SPREAD-AWAY,Virginia Cavaliers +3,,,,,,,,,,,no Kalshi spread at 3.0,2026-12-26T11:00:06Z
 2026-12-26,double_elim,opus-high,G16-TOTAL-OVER,Over 5.5,KXNHLTOTAL-26DEC26TBFLA-6,yes,1.0,,,,,,,,no usable ask (1.0),2026-12-26T11:00:06Z
+2026-12-27,flat,opus-max,G30-ML-AWAY,Nottingham Forest ML,KXEPLGAME-26DEC27MUNNFO-NFO,yes,0.29,,,,,,,,cap reached,2026-12-27T11:03:07Z
+2026-12-27,flat,opus-max,G12-SPREAD-AWAY,Memphis Grizzlies +2.5,KXNBASPREAD-26DEC27MEMLAL-LAL3,no,0.52,,,,,,,,cap reached,2026-12-27T11:03:07Z
+2026-12-27,flat,opus-max,G01-SPREAD-HOME,Houston Rockets -16.5,,,,,,,,,,,no Kalshi spread at 16.5,2026-12-27T11:03:07Z
+2026-12-27,flat,opus-max,G21-SPREAD-AWAY,Jacksonville Jaguars -3.5,KXNFLSPREAD-26DEC27JACDAL-JAC4,yes,0.48,,,,,,,,cap reached,2026-12-27T11:03:07Z
+2026-12-27,flat,opus-low,G16-SPREAD-HOME,Pittsburgh Steelers +2.5,KXNFLSPREAD-26DEC27CARPIT-CAR3,no,0.46,,,,,,,,cap reached,2026-12-27T11:03:07Z
+2026-12-27,flat,opus-low,G14-TOTAL-UNDER,Under 40.5,KXNFLTOTAL-26DEC27TBATL-41,no,0.49,,,,,,,,cap reached,2026-12-27T11:03:07Z
+2026-12-27,flat,opus-low,G21-SPREAD-AWAY,Jacksonville Jaguars -3.5,KXNFLSPREAD-26DEC27JACDAL-JAC4,yes,0.48,,,,,,,,cap reached,2026-12-27T11:03:07Z
+2026-12-27,flat,opus-low,G06-SPREAD-AWAY,Utah Jazz -2.5,KXNBASPREAD-26DEC27UTASAC-UTA3,yes,0.49,,,,,,,,cap reached,2026-12-27T11:03:07Z
+2026-12-27,flat,sonnet-high,G13-SPREAD-AWAY,Arizona Cardinals +7,,,,,,,,,,,no Kalshi spread at 7.0,2026-12-27T11:03:07Z
+2026-12-27,flat,sonnet-high,G02-SPREAD-AWAY,Brooklyn Nets +11.5,KXNBASPREAD-26DEC27BKNNYK-NYK12,no,0.52,,,,,,,,cap reached,2026-12-27T11:03:07Z
+2026-12-27,flat,sonnet-high,G15-SPREAD-AWAY,Cleveland Browns +3,,,,,,,,,,,no Kalshi spread at 3.0,2026-12-27T11:03:07Z
+2026-12-27,flat,sonnet-high,G19-SPREAD-AWAY,Tennessee Titans +3,,,,,,,,,,,no Kalshi spread at 3.0,2026-12-27T11:03:07Z
+2026-12-27,flat,sonnet-high,G16-TOTAL-UNDER,Under 42.5,KXNFLTOTAL-26DEC27CARPIT-43,no,0.5,,,,,,,,cap reached,2026-12-27T11:03:07Z
+2026-12-27,flat,sonnet-high,G05-TOTAL-UNDER,Under 220.5,KXNBATOTAL-26DEC27MILORL-221,no,0.51,,,,,,,,cap reached,2026-12-27T11:03:07Z
+2026-12-27,flat,sonnet-high,G06-ML-HOME,Sacramento Kings ML,KXNBAGAME-26DEC27UTASAC-SAC,yes,0.46,,,,,,,,cap reached,2026-12-27T11:03:07Z
+2026-12-27,flat,sonnet-high,G10-ML-HOME,Golden State Warriors ML,KXNBAGAME-26DEC27MINGSW-GSW,yes,0.49,,,,,,,,cap reached,2026-12-27T11:03:07Z
+2026-12-27,flat,haiku-medium,G15-ML-HOME,Baltimore Ravens ML,KXNFLGAME-26DEC27CLEBAL-BAL,yes,0.6,,,,,,,,cap reached,2026-12-27T11:03:07Z
+2026-12-27,flat,haiku-medium,G29-ML-AWAY,Chelsea ML,KXEPLGAME-26DEC27COVCFC-CFC,yes,0.6,,,,,,,,cap reached,2026-12-27T11:03:07Z
+2026-12-27,flat,haiku-medium,G31-ML-AWAY,Arsenal ML,KXEPLGAME-26DEC27CRYARS-ARS,yes,0.71,,,,,,,,cap reached,2026-12-27T11:03:07Z
+2026-12-27,flat,haiku-medium,G22-ML-AWAY,Philadelphia Flyers ML,KXNHLGAME-26DEC27PHICHI-PHI,yes,1.0,,,,,,,,no usable ask (1.0),2026-12-27T11:03:07Z
+2026-12-27,flat,haiku-medium,G09-SPREAD-HOME,Denver Nuggets -9.5,KXNBASPREAD-26DEC27INDDEN-DEN10,yes,0.53,,,,,,,,cap reached,2026-12-27T11:03:07Z
+2026-12-27,flat,haiku-medium,G04-SPREAD-HOME,Cleveland Cavaliers -11.5,KXNBASPREAD-26DEC27WASCLE-CLE12,yes,0.51,,,,,,,,cap reached,2026-12-27T11:03:07Z
+2026-12-27,double_elim,opus-high,G27-TOTAL-OVER,Over 5.5,KXNHLTOTAL-26DEC27OTTNYI-6,yes,0.0,,,,,,,,no usable ask (0.0),2026-12-27T11:03:07Z
+2026-12-27,double_elim,fable-high,G20-SPREAD-HOME,Kansas City Chiefs +3,,,,,,,,,,,no Kalshi spread at 3.0,2026-12-27T11:03:07Z

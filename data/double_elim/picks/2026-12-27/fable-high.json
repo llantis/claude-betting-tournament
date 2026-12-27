@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-27",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "americanfootball_nfl",
+      "matchup": "San Francisco 49ers @ Kansas City Chiefs",
+      "game_id": "fc7cce3ae7c73cc7151357829e11b6d5",
+      "commence_time": "2026-12-27T21:25:00Z",
+      "option_id": "G20-SPREAD-HOME",
+      "pick": "Kansas City Chiefs +3",
+      "price_decimal": 1.85,
+      "price_american": "-118",
+      "stake": 58.43,
+      "confidence": 0.5,
+      "reason": "Lowest P(loss) on the slate: Chiefs +3 at 1.85 vs 49ers -3 at 1.98 is 51.7% no-vig, push about 9% (NFL spread 3), P(loss) about 44.0%. No veto: Kalshi and Polymarket (49ers by 3+ 52.5c, by 4+ 42.5c) give win 47.5 / push 10 / loss 42.5, FanDuel/bet365/Caesars/BetRivers hang 49ers -2.5 at -117 to -120",
+      "placed_at": "2026-12-27T11:02:56Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": [
+    [
+      "G19-SPREAD-AWAY",
+      "one bet per day"
+    ],
+    [
+      "G15-SPREAD-AWAY",
+      "one bet per day"
+    ]
+  ]
+}

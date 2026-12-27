@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2026-12-27",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Ottawa Senators @ New York Islanders",
+      "game_id": "fd30e84081191d7299710432b3f7ca7b",
+      "commence_time": "2026-12-28T00:10:00Z",
+      "option_id": "G27-ML-AWAY",
+      "pick": "Ottawa Senators ML",
+      "price_decimal": 1.51,
+      "price_american": "-196",
+      "stake": 1.0,
+      "confidence": 0.64,
+      "reason": "Shortest-priced favourite in my 1.40-1.80 range with verified facts (NHL API/ESPN): Islanders are on a back-to-back after a 5-2 loss at Boston, Sorokin (lower body) is unlikely to start and Varlamov (.890) was pulled last night, Horvat is on IR; Ottawa (23-10-5, 11-6-1 road) is rested since 12/20 wi",
+      "placed_at": "2026-12-27T11:02:56Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

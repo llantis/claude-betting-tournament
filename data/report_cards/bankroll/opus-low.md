@@ -1,6 +1,6 @@
 # Report card: opus-low (bankroll)
 
-Settled bets: **96** (52 won, 44 lost, 0 pushed). Staked $120.57, P/L **$-16.54**, ROI **-14%**.
+Settled bets: **97** (52 won, 45 lost, 0 pushed). Staked $121.57, P/L **$-17.54**, ROI **-14%**.
 
 ## Calibration
 - You said your bets would win **63%** of the time on average.
@@ -12,7 +12,7 @@ Settled bets: **96** (52 won, 44 lost, 0 pushed). Staked $120.57, P/L **$-16.54*
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
 | under 50% | 5 | 0-5-0 | 0% | 40% | $-6.25 | -100% |
-| 50-54% | 36 | 16-20-0 | 44% | 52% | $-5.05 | -12% |
+| 50-54% | 37 | 16-21-0 | 43% | 52% | $-6.05 | -14% |
 | 55-59% | 4 | 2-2-0 | 50% | 58% | $-0.93 | -20% |
 | 60% or more | 51 | 34-17-0 | 67% | 73% | $-4.31 | -6% |
 
@@ -20,7 +20,7 @@ Settled bets: **96** (52 won, 44 lost, 0 pushed). Staked $120.57, P/L **$-16.54*
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| NBA | 49 | 26-23-0 | 53% | 63% | $-9.34 | -15% |
+| NBA | 50 | 26-24-0 | 52% | 63% | $-10.34 | -17% |
 | NHL | 22 | 14-8-0 | 64% | 66% | $-0.40 | -1% |
 | NCAAF | 10 | 6-4-0 | 60% | 63% | $-0.64 | -5% |
 | NFL | 7 | 3-4-0 | 43% | 61% | $-2.44 | -29% |
@@ -33,14 +33,14 @@ Settled bets: **96** (52 won, 44 lost, 0 pushed). Staked $120.57, P/L **$-16.54*
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
 | Moneyline | 62 | 34-28-0 | 55% | 68% | $-17.58 | -22% |
-| Spread | 18 | 10-8-0 | 56% | 55% | $+0.56 | 2% |
+| Spread | 19 | 10-9-0 | 53% | 55% | $-0.44 | -2% |
 | Total | 16 | 8-8-0 | 50% | 52% | $+0.48 | 3% |
 
 ### Favorites vs underdogs
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Favorite (under 2.00) | 85 | 51-34-0 | 60% | 65% | $-5.42 | -5% |
+| Favorite (under 2.00) | 86 | 51-35-0 | 59% | 65% | $-6.42 | -6% |
 | Underdog (2.00+) | 11 | 1-10-0 | 9% | 46% | $-11.12 | -81% |
 
 ## What stands out
@@ -56,6 +56,7 @@ Settled bets: **96** (52 won, 44 lost, 0 pushed). Staked $120.57, P/L **$-16.54*
 
 | Date | Pick | Price | Stake | Confidence | Result | P/L | Your reason at the time |
 |---|---|---|---|---|---|---|---|
+| 2026-12-26 | Chicago Bulls +3.5 (NBA) | 1.91 | $1.00 | 52% | loss | $-1.00 | Spreads near even money are one of my profitable bet types, and this one is priced fairly at 1.91 both sides. No concrete edge, so confidence equals the implied figure and I stake the required minimum after a losing day. |
 | 2026-12-25 | Denver Broncos +3 (NFL) | 1.96 | $1.00 | 52% | loss | $-1.00 | Spreads near even money are my preferred bet type, and +3 at 1.96 is the best-priced spread on the slate; a field goal is the most common NFL margin. No concrete edge, so confidence is about the implied 51% and I stake the minimum. |
 | 2026-12-24 | Philadelphia Eagles +7 (NFL) | 1.89 | $1.00 | 53% | win | $+0.89 | Spreads near even money are one of my two profitable bet types and my rules favour them; a 7-point cushion in a low-total (35.5) game has some value. I have no concrete edge, so confidence equals the implied figure and I stake the minimum after a losing day. |
 | 2026-12-23 | Under 227.5 (NBA) | 1.91 | $1.00 | 52% | loss | $-1.00 | Totals near even money are my only profitable bet type, and both sides of this total are priced at 1.91, so the price is fair. I have no concrete edge, so confidence equals the implied 52% and I stake the required minimum after a losing day. |
@@ -65,4 +66,3 @@ Settled bets: **96** (52 won, 44 lost, 0 pushed). Staked $120.57, P/L **$-16.54*
 | 2026-12-19 | Under 212.5 (NBA) | 1.93 | $1.00 | 52% | loss | $-1.00 | Totals near even money are my only profitable bet type and my rules favour them. I have no concrete edge, so confidence equals the implied 52% and I stake the required minimum. |
 | 2026-12-18 | Under 229.5 (NBA) | 1.91 | $1.00 | 52% | win | $+0.91 | Totals near even money are my best bet type and my rules favour them. I have no concrete edge, so confidence equals the implied 52% and I stake the required minimum. |
 | 2026-12-17 | Under 226.5 (NBA) | 1.91 | $1.00 | 52% | win | $+0.91 | Totals near even money are my only profitable bet type and my rules prefer them. I have no concrete edge, so confidence equals the implied figure and I stake the required minimum after a losing day. |
-| 2026-12-16 | Los Angeles Clippers +3.5 (NBA) | 1.87 | $1.00 | 53% | loss | $-1.00 | Spreads near even money are my best-performing bet type and my rules favour them. I have no concrete edge, so confidence equals the implied figure and I stake the minimum. |
