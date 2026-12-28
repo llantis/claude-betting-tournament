@@ -5,7 +5,9 @@ the same daily odds snapshot. Everything runs as a cloud scheduled task; no loca
 Currently **paper mode**: no real money moves.
 
 ## How a day works
-1. `scripts/grade.py` settles yesterday's bets from final scores.
+1. `scripts/grade.py` settles yesterday's bets from final scores (The Odds API; if that call fails, e.g. the
+   monthly credits are used up, it falls back to ESPN's free public scoreboard via `scripts/free_scores.py`,
+   matching both teams and the start time; `python3 scripts/free_scores.py --verify` re-checks it against every graded bet).
 2. `scripts/snapshot_odds.py` takes **one** odds snapshot (The Odds API) for games starting today (before
    midnight US Central, `slate_timezone`) and locks it as `data/slates/<date>.json`. Every player sees identical lines.
 3. The runner starts one subagent per player in `config.json`, in parallel, with that player's
