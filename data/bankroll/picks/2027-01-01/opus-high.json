@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2027-01-01",
+      "player": "opus-high",
+      "model": "opus",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "Orlando Magic @ Detroit Pistons",
+      "game_id": "fd7f1e2627194d4c3aac56e52b2313f2",
+      "commence_time": "2027-01-02T00:40:00Z",
+      "option_id": "G02-ML-HOME",
+      "pick": "Detroit Pistons ML",
+      "price_decimal": 1.41,
+      "price_american": "-244",
+      "stake": 1.0,
+      "confidence": 0.68,
+      "reason": "One $1 bet under rules 1, 7, 8 and 9 (bankroll $4.91 is about 68% below its $15.35 peak; 15% of bankroll is under the $1 minimum). Detroit ML at home vs Orlando (1.41) has the smallest bookmaker cut (about 3.93%) of any favourite priced 1.15-1.60, in my best league (NBA); confidence is the market's ",
+      "placed_at": "2027-01-01T11:20:34Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

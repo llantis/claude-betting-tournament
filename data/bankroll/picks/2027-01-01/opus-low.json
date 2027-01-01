@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2027-01-01",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "Boston Bruins @ Chicago Blackhawks",
+      "game_id": "b602c18b40d6e46d9e9b4f1dff9b4d03",
+      "commence_time": "2027-01-01T20:10:00Z",
+      "option_id": "G11-ML-AWAY",
+      "pick": "Boston Bruins ML",
+      "price_decimal": 1.65,
+      "price_american": "-154",
+      "stake": 1.0,
+      "confidence": 0.61,
+      "reason": "Favorite in my preferred 1.50-1.80 range against a rebuilding Blackhawks side; no concrete edge, so confidence is at implied (~61%) and I stake the minimum per my rules.",
+      "placed_at": "2027-01-01T11:20:34Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

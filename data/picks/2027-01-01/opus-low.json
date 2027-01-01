@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    {
+      "date": "2027-01-01",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "basketball_nba",
+      "matchup": "Los Angeles Clippers @ Toronto Raptors",
+      "game_id": "4bf3ad85e25b0ca7e0a5a6931312fc6c",
+      "commence_time": "2027-01-02T00:40:00Z",
+      "option_id": "G03-SPREAD-AWAY",
+      "pick": "Los Angeles Clippers +8.5",
+      "price_decimal": 1.91,
+      "price_american": "-110",
+      "stake": 1.0,
+      "confidence": 0.535,
+      "reason": "Big road-dog spreads against mid-tier home favourites tend to cover slightly more than half the time; the Clippers' veteran experience keeps games close. I couldn't research this, so it's a slim edge.",
+      "placed_at": "2027-01-01T11:20:33Z",
+      "result": "",
+      "pnl": ""
+    },
+    {
+      "date": "2027-01-01",
+      "player": "opus-low",
+      "model": "opus",
+      "effort": "low",
+      "sport": "icehockey_nhl",
+      "matchup": "Florida Panthers @ Nashville Predators",
+      "game_id": "f40f7bd395573df6789eb2a286f9ea4f",
+      "commence_time": "2027-01-01T19:10:00Z",
+      "option_id": "G10-SPREAD-HOME",
+      "pick": "Nashville Predators +1.5",
+      "price_decimal": 1.42,
+      "price_american": "-238",
+      "stake": 1.0,
+      "confidence": 0.72,
+      "reason": "In an evenly priced hockey game the home underdog at +1.5 covers about 72% of the time, a bit above the 70.4% the 1.42 price needs.",
+      "placed_at": "2027-01-01T11:20:33Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

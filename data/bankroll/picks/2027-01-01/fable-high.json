@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2027-01-01",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "icehockey_nhl",
+      "matchup": "Minnesota Wild @ Pittsburgh Penguins",
+      "game_id": "ea45dd769f60f2e0e0770554f0f1d3fe",
+      "commence_time": "2027-01-01T23:10:00Z",
+      "option_id": "G14-ML-AWAY",
+      "pick": "Minnesota Wild ML",
+      "price_decimal": 1.49,
+      "price_american": "-204",
+      "stake": 1.0,
+      "confidence": 0.65,
+      "reason": "Favourite in my 1.40-1.80 range with a verified rest gap (ESPN API): Pittsburgh (15-22-3) is on a back-to-back after a 6-3 loss at Ottawa yesterday, its fourth straight loss with 25 goals conceded in those four, while Minnesota (25-9-7) has rested since 12/28 and misses only Trenin and Bogosian. Ski",
+      "placed_at": "2027-01-01T11:20:34Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}
