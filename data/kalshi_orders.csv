@@ -605,3 +605,12 @@ date,competition,player,option_id,pick,ticker,side,price,count,cost,order_id,sta
 2027-01-01,flat,sonnet-high,G04-SPREAD-AWAY,Philadelphia 76ers -11.5,KXNBASPREAD-27JAN01PHIMIL-PHI12,yes,0.51,,,,,,,,cap reached,2027-01-01T11:20:42Z
 2027-01-01,flat,sonnet-high,G14-ML-AWAY,Minnesota Wild ML,KXNHLGAME-27JAN01MINPIT-MIN,yes,1.0,,,,,,,,no usable ask (1.0),2027-01-01T11:20:42Z
 2027-01-01,flat,sonnet-high,G07-SPREAD-AWAY,Iowa Hawkeyes +10.5,KXNCAAFSPREAD-27JAN01IOWAND-ND11,no,0.52,,,,,,,,cap reached,2027-01-01T11:20:42Z
+2027-01-02,flat,opus-low,G37-ML-AWAY,Aston Villa ML,KXEPLGAME-27JAN02BOUAVL-AVL,yes,0.31,,,,,,,,cap reached,2027-01-02T10:57:11Z
+2027-01-02,flat,opus-low,G10-ML-AWAY,Boston Celtics ML,KXNBAGAME-27JAN02BOSPOR-BOS,yes,0.55,,,,,,,,cap reached,2027-01-02T10:57:11Z
+2027-01-02,flat,opus-low,G13-ML-HOME,Wisconsin Badgers ML,KXNCAAFGAME-27JAN02OKLAWIS-WIS,yes,0.48,,,,,,,,cap reached,2027-01-02T10:57:11Z
+2027-01-02,flat,sonnet-high,G14-TOTAL-UNDER,Under 54.5,KXNCAAFTOTAL-27JAN02MEMLT-55,no,1.0,,,,,,,,no usable ask (1.0),2027-01-02T10:57:11Z
+2027-01-02,flat,sonnet-high,G10-SPREAD-HOME,Portland Trail Blazers +1.5,KXNBASPREAD-27JAN02BOSPOR-BOS2,no,0.5,,,,,,,,cap reached,2027-01-02T10:57:11Z
+2027-01-02,flat,sonnet-high,G31-ML-HOME,Brighton and Hove Albion ML,KXEPLGAME-27JAN02BRIMUN-BRI,yes,0.55,,,,,,,,cap reached,2027-01-02T10:57:11Z
+2027-01-02,flat,sonnet-high,G27-ML-HOME,Los Angeles Kings ML,KXNHLGAME-27JAN02NJLA-LA,yes,0.51,,,,,,,,cap reached,2027-01-02T10:57:11Z
+2027-01-02,flat,sonnet-high,G02-SPREAD-HOME,Denver Nuggets -4.5,KXNBASPREAD-27JAN02NYKDEN-DEN5,yes,0.52,,,,,,,,cap reached,2027-01-02T10:57:11Z
+2027-01-02,flat,haiku-medium,G01-ML-AWAY,Cleveland Cavaliers ML,KXNBAGAME-27JAN02CLECHA-CLE,yes,0.58,,,,,,,,cap reached,2027-01-02T10:57:11Z

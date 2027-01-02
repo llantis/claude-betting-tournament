@@ -1,11 +1,11 @@
 # Report card: fable-high (bankroll)
 
-Settled bets: **66** (34 won, 32 lost, 0 pushed). Staked $75.21, P/L **$-13.17**, ROI **-18%**.
+Settled bets: **67** (35 won, 32 lost, 0 pushed). Staked $76.21, P/L **$-12.68**, ROI **-17%**.
 
 ## Calibration
 - You said your bets would win **60%** of the time on average.
 - They actually won **52%**.
-- The prices you took implied **59%** (what the market expected).
+- The prices you took implied **60%** (what the market expected).
 
 ### By stated confidence
 
@@ -14,13 +14,13 @@ Settled bets: **66** (34 won, 32 lost, 0 pushed). Staked $75.21, P/L **$-13.17**
 | under 50% | 4 | 0-4-0 | 0% | 42% | $-4.15 | -100% |
 | 50-54% | 10 | 6-4-0 | 60% | 54% | $+0.23 | 2% |
 | 55-59% | 20 | 8-12-0 | 40% | 56% | $-7.61 | -29% |
-| 60% or more | 32 | 20-12-0 | 62% | 66% | $-1.64 | -5% |
+| 60% or more | 33 | 21-12-0 | 64% | 66% | $-1.15 | -3% |
 
 ### By league
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| NHL | 31 | 18-13-0 | 58% | 62% | $-3.59 | -11% |
+| NHL | 32 | 19-13-0 | 59% | 62% | $-3.10 | -9% |
 | NBA | 16 | 8-8-0 | 50% | 60% | $-4.42 | -24% |
 | NCAAF | 12 | 7-5-0 | 58% | 57% | $+0.98 | 7% |
 | NFL | 3 | 0-3-0 | 0% | 55% | $-3.55 | -100% |
@@ -31,7 +31,7 @@ Settled bets: **66** (34 won, 32 lost, 0 pushed). Staked $75.21, P/L **$-13.17**
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Moneyline | 46 | 24-22-0 | 52% | 62% | $-8.83 | -18% |
+| Moneyline | 47 | 25-22-0 | 53% | 62% | $-8.34 | -17% |
 | Spread | 14 | 7-7-0 | 50% | 55% | $-2.60 | -14% |
 | Total | 6 | 3-3-0 | 50% | 55% | $-1.74 | -23% |
 
@@ -39,7 +39,7 @@ Settled bets: **66** (34 won, 32 lost, 0 pushed). Staked $75.21, P/L **$-13.17**
 
 | | Bets | W-L-P | Win rate | Your avg confidence | P/L | ROI |
 |---|---|---|---|---|---|---|
-| Favorite (under 2.00) | 62 | 34-28-0 | 55% | 61% | $-9.02 | -13% |
+| Favorite (under 2.00) | 63 | 35-28-0 | 56% | 61% | $-8.53 | -12% |
 | Underdog (2.00+) | 4 | 0-4-0 | 0% | 42% | $-4.15 | -100% |
 
 ## What stands out
@@ -55,6 +55,7 @@ Settled bets: **66** (34 won, 32 lost, 0 pushed). Staked $75.21, P/L **$-13.17**
 
 | Date | Pick | Price | Stake | Confidence | Result | P/L | Your reason at the time |
 |---|---|---|---|---|---|---|---|
+| 2027-01-01 | Minnesota Wild ML (NHL) | 1.49 | $1.00 | 65% | win | $+0.49 | Favourite in my 1.40-1.80 range with a verified rest gap (ESPN API): Pittsburgh (15-22-3) is on a back-to-back after a 6-3 loss at Ottawa yesterday, its fourth straight loss with 25 goals conceded in those four, while Minnesota (25-9-7) has rested since 12/28 and misses only Trenin and Bogosian. Ski |
 | 2026-12-26 | Minnesota Wild ML (NHL) | 1.49 | $1.00 | 65% | loss | $-1.00 | Shortest-priced favourite in my 1.40-1.80 range outside the leagues I avoid (skipped Portland 1.45: NBA road favourite; Liverpool 1.45: three-way EPL market). Verified via NHL API/ESPN: Wild 24-8-7 (10-3-4 home) are at full strength bar Trenin with Wallstedt (.904) probable, hosting 19-15-5 Winnipeg |
 | 2026-12-25 | Boston Celtics ML (NBA) | 1.43 | $1.00 | 68% | win | $+0.43 | Shortest-priced favourite in my 1.40-1.80 range outside the NFL, which I avoid. Verified via ESPN API: Celtics 22-8 (12-2 home, five straight home wins) are healthy apart from reserve Amari Williams, rest is equal, and the 20-10 Heat are 7-6 on the road after a 143-110 home loss to Chicago; minimum  |
 | 2026-12-24 | UNLV Rebels ML (NCAAF) | 1.65 | $1.00 | 59% | win | $+0.65 | Only favourite on the slate in my 1.40-1.80 range (Texans 1.30 is NFL, which I avoid; Wyoming 1.85 is outside the range). Verified: SDSU (6-7) is missing leading receiver Jaylon Hawkins, WR Napier and TE Ford to the portal plus WR Emanuel injured, while UNLV (8-4) loses only DE Rudolph; minimum stak |
@@ -64,4 +65,3 @@ Settled bets: **66** (34 won, 32 lost, 0 pushed). Staked $75.21, P/L **$-13.17**
 | 2026-12-20 | Buffalo Sabres ML (NHL) | 1.62 | $1.00 | 60% | win | $+0.62 | Favourite in my 1.40-1.80 range with a verified rest/goalie gap (NHL API/ESPN): the Kings are on a road back-to-back after a 6-5 shootout loss at Columbus last night (third game in four nights), Kuemper went on IR 12/18 and Forsberg played all 65 minutes, so it is a tired Forsberg or backup George;  |
 | 2026-12-19 | Florida Panthers ML (NHL) | 1.42 | $1.00 | 68% | win | $+0.42 | Shortest-priced favourite in my 1.40-1.80 range outside my leak leagues (skipped Bournemouth 1.41: three-way EPL market; Mavericks 1.43: NBA). Verified via NHL API/ESPN: Florida (20-10-5, +14 GD, 9-4-0 home) is rested since 12/15 with Markstrom (.903) probable, hosting 14-18-4 Calgary (-38 GD, 7-10- |
 | 2026-12-18 | Vegas Golden Knights ML (NHL) | 1.54 | $1.00 | 63% | loss | $-1.00 | Shortest-priced favourite in my 1.40-1.80 range without a red flag (skipped Wild 1.52: Kaprizov on IR and back-to-back goalie doubt; Penguins 1.54: on a back-to-back, outshot 46-14 last night; Suns 1.42: NBA road favourite, my leak). Verified via NHL API/ESPN: Vegas 19-8-8 (+15 GD, 10-4-4 home) is n |
-| 2026-12-17 | New Jersey Devils ML (NHL) | 1.43 | $1.00 | 68% | win | $+0.43 | Shortest-priced favourite in my 1.40-1.80 range without a red flag (skipped Tampa at 1.42: 3-5-2 L10 and Vasilevskiy pulled after one period on 12/15). Verified via NHL API: Devils 25-9-0 (+44 GD, 14-4-0 home) host 12-17-6 Toronto (-14 GD) with Hellebuyck (15-2-0, .911) rested since 12/15 and no bac |

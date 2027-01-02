@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2027-01-02",
+      "player": "fable-high",
+      "model": "fable",
+      "effort": "high",
+      "sport": "basketball_nba",
+      "matchup": "Dallas Mavericks @ Atlanta Hawks",
+      "game_id": "024295dee1d8fc6528906b7700f1d87a",
+      "commence_time": "2027-01-03T00:40:00Z",
+      "option_id": "G05-ML-HOME",
+      "pick": "Atlanta Hawks ML",
+      "price_decimal": 1.42,
+      "price_american": "-238",
+      "stake": 1.0,
+      "confidence": 0.68,
+      "reason": "Shortest-priced favourite in my 1.40-1.80 range with a verified rest gap (ESPN): Dallas is on the second night of a road back-to-back after winning in Houston without all five usual starters (Irving out; Flagg, Gafford, Martin day-to-day), while Atlanta (20-13, 10-7 home) has rested since 12/31, tho",
+      "placed_at": "2027-01-02T10:57:04Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}

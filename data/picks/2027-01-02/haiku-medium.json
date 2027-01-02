@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    {
+      "date": "2027-01-02",
+      "player": "haiku-medium",
+      "model": "haiku",
+      "effort": "medium",
+      "sport": "basketball_nba",
+      "matchup": "Cleveland Cavaliers @ Charlotte Hornets",
+      "game_id": "52c3d3c0342683f1f7798a376a252ea6",
+      "commence_time": "2027-01-02T18:10:00Z",
+      "option_id": "G01-ML-AWAY",
+      "pick": "Cleveland Cavaliers ML",
+      "price_decimal": 1.68,
+      "price_american": "-147",
+      "stake": 1.0,
+      "confidence": 0.61,
+      "reason": "Charlotte is missing Kon Knueppel and Coby White, per the Jan 1 report. Cleveland is the stronger side, though Allen and Tyson are questionable. At -147 (implied ~59.5%), I rate Cleveland slightly higher at ~61%.",
+      "placed_at": "2027-01-02T10:57:04Z",
+      "result": "",
+      "pnl": ""
+    }
+  ],
+  "rejected": []
+}
